@@ -1,0 +1,217 @@
+@page "/UrunDetay/davlumbaz-egzoz-sistemleri-otomasyonu"
+@{
+    ViewData["Title"] = "Davlumbaz Egzoz Sistemleri Otomasyonu";
+}
+
+@section Styles{
+<style>
+
+.auto-pro{
+  --ink:#0e1726; --muted:#64748b; --line:#e6e9ee; --paper:#fff; --bg:#f7f9fc;
+  --accent:#44D62C; --accent-2:#2db31d;
+  --radius:18px; --shadow:0 14px 34px rgba(14,23,38,.08);
+  --measure:84ch;
+  background:linear-gradient(180deg,#f8fbff 0%,#f6faf7 60%,#f8fbff 100%);
+}
+.auto-pro .ct{max-width:1200px;margin:auto;padding:0 22px}
+
+
+.mega{margin:18px 0 10px}
+.eyebrow{display:inline-block;padding:6px 10px;border-radius:999px;
+  background:rgba(68,214,44,.1);color:#165c12;font-weight:700;letter-spacing:.5px}
+.mega h1{
+  margin:10px 0 8px; font-weight:900; line-height:1.15; letter-spacing:.2px;
+  font-size:clamp(26px,3.2vw,40px); color:var(--ink);
+  background:linear-gradient(90deg,var(--ink),#1b2a44 60%);
+  -webkit-background-clip:text; background-clip:text; color:transparent;
+}
+.lead{margin:0;color:#2b3a52;line-height:1.85;max-width:var(--measure);font-size:clamp(15px,.3vw + .95rem,17px)}
+
+
+.toc{
+  position:sticky; top:10px; z-index:2; margin:14px 0 6px; overflow:auto hidden;
+  display:flex; gap:10px; padding:8px; border:1px solid var(--line); border-radius:999px;
+  background:#fff; box-shadow:var(--shadow)
+}
+.toc a{
+  flex:0 0 auto; padding:8px 14px; border-radius:999px; text-decoration:none;
+  color:#1b2a44; font-weight:700; letter-spacing:.2px; border:1px solid #e7ebf2;
+}
+.toc a:hover{background:#f4fff2;border-color:#dcf9d6}
+.toc a.active{background:linear-gradient(90deg,var(--accent),var(--accent-2)); color:#fff; border-color:transparent}
+
+
+.hero-figure{
+  margin:14px auto 12px; max-width:980px; border:1px solid var(--line);
+  border-radius:22px; overflow:hidden; background:#fff; box-shadow:var(--shadow);
+  display:flex; align-items:center; justify-content:center;
+}
+.hero-figure img{display:block;max-width:100%;height:auto;cursor:zoom-in}
+
+
+.card{
+  background:var(--paper); border:1px solid var(--line); border-radius:var(--radius);
+  box-shadow:var(--shadow); padding:18px; margin:18px 0; max-width:var(--measure);
+  scroll-margin-top:90px; 
+}
+.card h2{
+  margin:0 0 10px; font-size:clamp(18px,2.2vw,24px); letter-spacing:.2px; color:#0f1a2b;
+}
+.card .kicker{display:inline-block;margin-bottom:8px;font-weight:800;letter-spacing:.8px;color:#56607a;text-transform:uppercase}
+.card p{margin:10px 0;line-height:1.9;color:#2b3a52;font-size:clamp(15px,.28vw + .95rem,17px)}
+.card ul{margin:.4rem 0 0 1.2rem}
+.card li{margin:6px 0;line-height:1.75}
+
+
+.fig{
+  margin:12px auto; max-width:980px; border:1px solid var(--line); border-radius:16px;
+  overflow:hidden; background:#fff; box-shadow:0 12px 28px rgba(14,23,38,.06)
+}
+.fig img{display:block;width:100%;height:auto;cursor:zoom-in}
+.fig + .fig{margin-top:14px}
+
+
+.lb{border:none;padding:0;background:transparent}
+.lb::backdrop{background:rgba(0,0,0,.55)}
+.lb img{max-width:92vw;max-height:86vh;border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.lb .lb-x{position:fixed;top:22px;right:calc(5vw + 6px);width:40px;height:40px;border:none;
+         border-radius:999px;background:#fff;color:#111;font-size:24px;line-height:40px;cursor:pointer;
+         box-shadow:0 2px 8px rgba(0,0,0,.25)}
+
+
+@@media (max-width:560px){
+  .card{padding:14px}
+  .hero-figure{max-width:92vw}
+}
+</style>
+}
+
+<section class="auto-pro">
+  <div class="ct">
+
+    
+    <header class="mega">
+      <span class="eyebrow">Otomasyon</span>
+      <h1>Davlumbaz Egzoz Sistemleri Otomasyonu</h1>
+      <p class="lead">
+        MUTFAK HAVALANDIRMA SİSTEMİNİZ EN İYİ OTOMASYONU HAK EDİYOR. Davlumbazlardan egzoz edilip atılan hava her zaman oda sıcaklığından daha yukarı sıcaklıklardadır. Bu nedenle ısı geri kazanım için çok cazip yatırımlara uygundur. Elektrostatik filtre ve otomatik yıkama sistemimizle birlikte davlumbazdan ısı geri kazanım sistemlerinin verimlerinin yüksek kalır. Bakım aralıklarının uzar ve bakım maliyetlerinin düşer. Davlumbaz egzozundan geri kazanılan ısı istenirse kış aylarında taze havanın ısıtılması için, istenirse su kaynaklı ısı pompalarıyla kullanım sıcak suyu temini için çok farklı amaçlarda kullanılabilir. Pişirme tezgahında iş olmadığı durumlarda istenirse otomatik, istenirse manuel debi düşürülmesiyle egzoz hava sıcaklığı yüksek tutulur. Eş zamanlı olarak taze hava miktarı da ayarlanmalıdır. Her türlü ihtiyaç ve senaryonuz için otomatik kontrol sistemleriyle birlikte komple çözümler için yanındayız.
+      </p>
+    </header>
+
+    
+    <nav class="toc" aria-label="İçindekiler">
+      <a href="#makale" class="active">Makale</a>
+      <a href="#uygulama">Uygulama</a>
+      <a href="#sonuclar">Sonuçlar</a>
+      <a href="#tablolar">Tablolar</a>
+      <a href="#deger">Değerlendirmeler</a>
+    </nav>
+
+    
+    <figure class="hero-figure">
+      <img src="~/img/egsoz-sistemi.png"
+           alt="Davlumbaz egzoz otomasyonu şeması"
+           loading="lazy" decoding="async">
+    </figure>
+
+    
+    <section id="makale" class="card">
+      <span class="kicker">Makale</span>
+      <h2>DAVLUMBAZDAN ISI GERİ KAZANIM ÖRNEK PROJE DEĞERLENDİRMESİ</h2>
+      <p>Ankara’ da bir restoranda davlumbaz egzoz havası üzerinden ısı geri kazanım sistemi ve talebe göre değişken debili havalandırma sistemi kuruldu. Run around coil tipi havadan suya ısı geri kazanım sistemi seçildi. Isı geri kazanım serpantininden elde edilen ılık su üç ayrı serpantine dağıtıldı. İlk serpantin mutfak davlumbazları için taze hava klima santralleri ısıtma serpantini, ikinci serpantin yemek salonu taze hava klima santrali ön ısıtma serpantini ve üçüncü serpantin ofis ve personel odaları split kliması için ön ısıtma serpantinidir.</p>
+      <p>2014-2015 kış ayları boyunca sıcaklıklar takip edilmiştir ve kayıt edilmiştir. Mutfak taze hava klima santaralinde ikinci bir ısıtma serpantini olmamasına rağmen herhangi bir rahatsızlık yaşanmamıştır.</p>
+    </section>
+
+    
+    <section id="uygulama" class="card">
+      <h2>RESTORAN HAVALANDIRMASI UYGULAMASI</h2>
+      <p>Ankara için kış için dış hava sıcaklığı -12°C dir. Yaz ayları için dış hava sıcaklığı 34°C KT, and 18°C YT dir. Bu sıcaklıklarda Ankara’da evaporatif soğutma iyi sonuçlar vermektedir.</p>
+      <p>Ankara’da bir restoran mutfağında ısı geri kazanım, talebe bağlı hız kontrolü ve transfer havası kullanılarak bir havalandırma sistemi kuruldu. Taze hava klima santrali üzerine evaporatif soğutma modülü de eklenmiştir.</p>
+      <p>İki ana davlumbaz ( Bir tanesi mangal ocağı üzerinde, diğeri açık ocaklar üzerinde ) ve diğer irili ufaklı davlumbazlar tek bir egzoz siteminde toplandı.</p>
+      <p>Egzoz kanalları egzoz havası sıcaklığını korumak için ve kanal iç cidarı üzerinde yağ ve kurum birikmesini önlemek amaçlı olarak 25 mm. kalınlığında taş yünü ile izole edildi.</p>
+      <p>Tam yükte toplam davlumbaz egzoz debisi 15.000 m3/h olarak hesaplanmıştır. Combvento  2×75 / 175 HR model cihaz kullanılmıştır. Elektrostatik filtrenin verimini koruyabilmek amaçlı olarak bir otomatik yıkama sistemi oluşturulmuştur. Isı geri kazanım serpantininden elde edilen sıcak su bir in-line pompa ile taze hava cihazlarına dağıtılmıştır. Restoranın taze hava beslemesi için üç faklı cihaz ve kanal hattı oluşturulmuştur. Egzoz fanı ve mutfak taze hava klima santrali fanı frekans konvertörleriyle sürülmüştür.</p>
+      <p>Restorana taze hava veren üç cihazdan bir tanesi mutfak taze hava beslemesi yapan klima santralidir. 10.000 m3/h debili %100 dış havalı bu klima santrali bir ısıtma serpantini ve bir evaporatif soğutma hücresi ihtiva etmektedir.  Mutfak taze hava klima santrali egzoz tarafındaki ısı geri kazanım serpantininden elde edilen sıcak su ile kış aylarında taze havayı ısıtmıştır. Mutfak taze hava klima santralinde ikinci bir ısıtma serpantini yoktur. Mutfak taze hava santralinin fanı frekans konvertörü ile sürülmüştür. Mutfak taze havası davlumbaz alt seviyesinden 30 cm. yukarıdan 0,45 m/s hızla verilmiştir.</p>
+      <p>İkinci taze hava klima santrali yemek salonuna hizmet etmektedir. 10.000 m3/h debili bu klima santrali %50 oranında, 5.000 m3/h taze hava almaktadır. Yemek salonundan egzoz yapılmamakta, fazla verilen 5.000 m3/h taze hava mutfak-salon kapısından transfer havası olarak mutfağa alınmakta ve yemek salonu pozitif basınçta tutulmaktadır. Salon taze hava klima santralinde ısı geri kazanım serpantininden gelen sıcak su ile ön ısıtama yapan bir ön ısıtıcı serpantin ve kazandan beslenen bir son ısıtıcı serpantin vardır.</p>
+      <p>Üçüncü taze hava cihazı ofis ve personel odalarına hizmet eden kanallı tip bir split klima cihazıdır. Split klima cihazının hava debisi 3.000 m3/h tir. 2.000 m3/h taze hava dışarıdan alınmakta ve 1.000 m3/h dönüş havası kullanılmaktadır. Egzoz hattında bulunan ısı geri kazanım serpantininden elde edilen sıcak suyun bir kısmı bu split klima önüne yerleştirilen bir ön ısıtıcı serpantini ile kış ayalarında taze havanın ısıtılması için kullanılmıştır. Bu serpantin çıkışındaki hava sıcaklığı ölçülmemiş, takip edilmemiştir. Fakat split klimanın tüm kış boyunca en soğuk günlerde bile %70 oranında taze hava ile çalışabilmiş olması bu ön ısıtıcı serpantinden çıkış havasının istenileni sağladığını göstermektedir.</p>
+      <p>Davlumbaz egzoz fanı ve mutfak taze hava klima santrali fanı farklı frekans konvertörleriyle ortak kontrol voltajıyla kontrol edilmiştir. Davlumbazlardaki egzoz ihtiyaçlarına göre egzoz debisini ayarlayan çalışanlar otomatik olarak taze hava miktarını da ayarlamaktadırlar. Ortak kullanılan kontrol voltajı bir DDC de işlendikten sonra taze hava klima santrali frekans konvertörünü sürmektedir.</p>
+    </section>
+
+    
+    <section id="sonuclar" class="card">
+      <h2>DAVLUMBAZDAN ISI GERİ KAZANIM SONUÇLARI</h2>
+      <p>Dış hava sıcaklığı, egzoz havası davlumbazdan ısı geri kazanım serpantininden önce ve sonraki sıcaklıkları, ısı geri kazanım devresinde dönen suyun ısı geri kazananım serpantini giriş ve çıkış sıcaklıkları, taze hava klima santralleri hava çıkış sıcaklıkları ve frekans konvertörleri kontrol voltajları ölçülmüş ve kayıt edilmiştir. Ölçülen değerler aşağıdaki tabloda verilmiştir. Karşılaştırma kolaylığı olması açısından değerler dış hava sıcaklığına göre sıralanmıştır.</p>
+      <p>Tablo-1 de mutfak taze hava klima santrali ve davlumbaz egzoz fanı frekans konvertörleri voltajlarının sabit katsayılarla çarpılarak oranlanarak sürüldüğü zamanlardaki değerler listelenmiştir. Bir çok farklı çarpan basınç dengelerini sağlamak amaçlı denenmiştir.</p>
+      <p>Tablo-2 de mutfak taze hava klima santrali ve davlumbaz egzoz fanın farklı devirlerde farklı katsayılarla çarpılarak orantılanarak sürüldüğü sabit katsayıların kullanılmadığı zamanlardaki değerler listelenmiştir.</p>
+    </section>
+
+    
+    <div id="tablolar" class="card" style="background:#fefefe">
+      <h2>Analiz ve Tablolar</h2>
+
+      
+      <figure class="fig">
+        <img src="~/img/Products/Isi-Geri-Kazanim-Analiz.jpg"
+             alt="Isı geri kazanım analizi"
+             loading="lazy" decoding="async"
+             onerror="this.closest('figure').style.display='none'">
+      </figure>
+
+      <figure class="fig">
+        <img src="~/img/Products/Isi-Geir-Kazanim-Tablo-1-600x407.jpg"
+             alt="Isı geri kazanım Tablo-1" loading="lazy" decoding="async">
+      </figure>
+
+      <figure class="fig">
+        <img src="~/img/Products/Isi-Geir-Kazanim-Tablo-2-600x189.jpg"
+             alt="Isı geri kazanım Tablo-2" loading="lazy" decoding="async">
+      </figure>
+    </div>
+
+    
+    <section id="deger" class="card">
+      <h2>DAVLUMBAZDAN ISI GERİ KAZANIM DEĞERLENDİRMELER</h2>
+      <p>Tablo-1 deki değerler incelendiğinde dalgalanmalar görülür. Debi ve sıcaklık farklılıklarına baktığımızda ısı geri kazanımdan elde edilenden daha fazla bir ısıtma yapıldığı görünüyor. Bunun 2 sebebi olabilir: 1-Isı geri kazanım serpantininde bir miktar da gizli ısı kazanımı olmalı, 2– Taze hava debileri proje değerlerinden daha düşük. Gerçekten de kısmi yüklere göre taze hava klima santrali fan devri ayarlandığında tam yükte, tam yüke göre ayarlandığında ise kısmi yüklerde basınç dengesizlikleri olmuştur. Farklı devirlerde taze hava fanı ve egzoz fanı tepkileri paralel gitmediği için balans yapılamamıştır.</p>
+      <p>Tablo-2 de taze hava fanı kontrol voltajının farklı devirlerde farklı oranlarda sürülmesiyle elde edilen değerler verilmiştir. Taze hava fanı farklı devirlerde egzoz fanına göre değişik oranlarda sürülmüş, ara değerlerde ortalama çarpanlar kullanılmıştır. Tam yükte taze hava frekans konvertörü egzoz fan voltajının 0,83 le çarpımı kadarken kısmi yüklerde çarpım değeri 1 e yaklaşmıştır ve hatta tablodan görüleceği üzere 1 in üzerine de çıkmıştır. Frekans konvertörü kontrol voltajının bu şekilde ayarlanmasından sonra odalar ve dış hava ile restoran hava akışları dengelenmiştir ve ısı geri kazanım değerleriyle taze hava ısıtma değerleri birbirleriyle örtüşmeye başlamıştır. Sıcaklık ölçümü yapılmayan split klima ön ısıtıcısı da hesaba katıldığında halen bir miktar gizli ısı kazancı olduğu sonucu çıkmıştır. Bu sonuç serpantin seçim çıktılarıyla da örtüşmüştür. Serpantin seçim çıktılarında da ısı geri kazanım serpantininde bir miktar yoğuşma olduğu ve gizli ısı kazanımı olacağı görünmektedir.</p>
+      <p>Dalgalanmalara rağmen Tablo-1 den ilginç bir sonuç çıkmaktadır. Ölçümler öncesi yapılabilecek varsayımlardan birisi kısmı yük debilerinde taze hava serpantin çıkış sıcaklıklarının yükseleceğidir. Hava debisi düşeceği için gerekli ısıtma kapasitesi düşecek ve serpantin çıkış sıcaklığı yükselecekti. Fakat kısmi debilerde aynı egzoz havası sıcaklıklarında taze hava üfleme sıcaklıkları da aynı olmuştur. Aslında bu sonuç da serpantin seçim çıktılarıyla örtüşmektedir. Serpantin üzerinden geçen hava debisi düştükçe serpantin kapasiteleri de düşmektedir. Hava sıcaklıkları aynı olmasına rağmen kazanılan ısı miktarı düşmektedir.</p>
+      <p>En düşük mutfak taze hava üfleme sıcaklığı 11°C olmuştur. Egzoz havası sıcaklığının 40°C olacağı varsayılmıştı. Egzoz havası sıcaklığı hiçbir zaman 40°C ye kadar yükselmedi ve tasarım hedefi olan 16°C en düşük taze hava üfleme sıcaklığına ulaşılamamıştır. Gerçekleşen 11°C ve tasarım hedefi olan 16°C konfor üfleme sıcaklık değerlerinin altındadır. Fakat üfleme havası çok düşük hızlarda ve davlumbazlar önünden verildiği için soğuk havanın bir kısmı insan çalışma yüksekliğine inmeden davlumbazlar tarafından çekilmiştir. Tam yükte çok düşük hızlarla davlumbaz önüne verilen taze havanın hızı kısmi yüklerde çok çok düşük değerlere inmiştir. Çalışanlar seviyesinde sirküle eden hava yemek salonundan gelen transfer havasıyla da karıştığı için çalışanlar için konfor şartları sağlanmıştır.</p>
+      <p>Daha önce de belirttiğimiz gibi split klimanın Ankara kış aylarında %70 taze hava ile çalışabilmesi temel hedefti ve bu hedefe ulaşılmış olması tatminkârdır.</p>
+      <p>Kanal iç cidarlarında yağ ve kurum birikmesi oranı çok düşük kalmıştır. Kısmi yüklerdeki düşük kanal içi hızlar birikimi arttırmamıştır. Muhtemelen kanala ısı izolesi yapılması olumlu bir etki yapmıştır.</p>
+      <p>AHSRAE Standardı 92.1 de istenilen 3 sistemin ( Isı geri kazanım, talebe bağlı kontrol ve transfer havası kullanılması ) bir arada kullanılmasıyla mutfak taze havasının ısıtılması için ilave bir ısıtma yapılmamıştır. İşletme maliyetleri açısından çok faydalı olan sistem yatırım maliyetlerinde de düşüş sağlamıştır. Restoranda boyler sıcak su hazırlanması ve salon klima santrali son ısıtıcısı için toplam 100 kW kapasiteli yoğuşmalı duvar tipi kazan kullanılmıştır.</p>
+      <p>Tabolarda verilmemiş olmasına rağmen ek bilgi olarak vermekte fayda var. Yaz aylarında evaporatif soğutma sayesinde mutfak taze hava üfleme sıcaklığı dış hava sıcaklığından 10°C düşük olmuştur. Yüksek hava çevrimi sayısından dolayı mutfak içerisinde aşırı nem oluşmamıştır. Evaporatif soğutma mekanik soğutmanın yerini konfor olarak tutamamıştır. Buna rağmen yatırım ve işletme maliyetleri açısından karşılaştırıldığında bu çalışmadaki mutfak için çok faydalı olmuştur.</p>
+    </section>
+
+  </div>
+</section>
+
+
+<dialog id="lb" class="lb" aria-label="Görsel">
+  <button type="button" class="lb-x" aria-label="Kapat">×</button>
+  <img id="lbImg" alt="">
+</dialog>
+
+@section Scripts{
+<script>
+(() => {
+  
+  const dlg = document.getElementById('lb');
+  const big = document.getElementById('lbImg');
+  document.querySelectorAll('.hero-figure img, .fig img').forEach(img=>{
+    img.addEventListener('click',()=>{ big.src = img.currentSrc || img.src; big.alt = img.alt||""; dlg.showModal(); });
+  });
+  dlg.querySelector('.lb-x').addEventListener('click',()=>dlg.close());
+  dlg.addEventListener('click',e=>{ if(e.target===dlg) dlg.close(); });
+
+  
+  const links = Array.from(document.querySelectorAll('.toc a'));
+  const targets = links.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        links.forEach(l=>l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+      }
+    });
+  }, {rootMargin: "-40% 0px -55% 0px", threshold: 0.01});
+  targets.forEach(t=>io.observe(t));
+})();
+</script>
+}

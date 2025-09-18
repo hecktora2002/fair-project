@@ -1,0 +1,27 @@
+@page
+@model PageModel
+@{
+    ViewData["Title"] = "Teklif Al";
+}
+<section class="sec"><div class="ct">
+    <h1>Proje Teklifi Al</h1>
+    <form class="card form" onsubmit="fakeSubmit(event)">
+        <div class="grid two">
+            <input required name="firma" placeholder="Firma Adı" />
+            <input required name="yetkili" placeholder="İlgili Kişi" />
+        </div>
+        <div class="grid two">
+            <input required name="telefon" placeholder="Telefon" />
+            <input required type="email" name="email" placeholder="E-posta" />
+        </div>
+        <select name="ihtiyac">
+            <option>Duvar Tipi Davlumbaz</option>
+            <option>Ada Tipi Davlumbaz</option>
+            <option>Aspiratör & Kanal</option>
+            <option>Keşif & Projelendirme</option>
+        </select>
+        <textarea rows="4" name="detay" placeholder="Mutfak m², ocak sayısı/kapasite, özel istekler..."></textarea>
+        <button class="btn primary" type="submit">Teklif Talep Et</button>
+        <small class="muted">Demo form — e-posta/CRM entegrasyonu eklenecek.</small>
+    </form>
+</div></section>

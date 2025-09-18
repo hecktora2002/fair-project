@@ -1,0 +1,97 @@
+@page "/UrunDetay/{slug}"
+@{
+    ViewData["Title"] = "Ürün Detayı";
+}
+
+<section class="ct product">
+  <nav class="breadcrumb">
+    <a href="/">Ana Sayfa</a> › <a href="/Urunler">Ürünler</a> › <span id="bcTitle">Detay</span>
+  </nav>
+
+  <header class="head">
+    <h1 id="title">Ürün</h1>
+  </header>
+
+  <article class="content">
+    <p id="desc" class="lead muted">Açıklama yükleniyor…</p>
+
+    <div id="extra"></div>
+
+    <div class="actions">
+      <a class="btn" href="/Urunler">← Ürünlere Dön</a>
+    </div>
+  </article>
+
+  <p id="err" class="err" style="display:none">Ürün bulunamadı.</p>
+</section>
+
+@section Scripts {
+<script>
+(function(){
+  const slug = (location.pathname.split('/').pop() || '').toLowerCase();
+  const slugify = s => String(s).toLowerCase()
+    .replaceAll('ı','i').replaceAll('ğ','g').replaceAll('ü','u')
+    .replaceAll('ş','s').replaceAll('ö','o').replaceAll('ç','c')
+    .replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+
+  const $ = (s,r=document)=>r.querySelector(s);
+
+  function esc(s){return String(s??'')
+    .replaceAll('&','&amp;').replaceAll('<','&lt;')
+    .replaceAll('>','&gt;').replaceAll('"','&quot;');}
+  function isExternal(url){ return typeof url === 'string' && /^https?:\/\
+
+  async function load(){
+    try{
+      const res = await fetch('/api/products');
+      const list = await res.json();
+
+      const p = list.find(x => slugify(x.title) === slug) || null;
+      if(!p){ $("#err").style.display='block'; return; }
+
+      
+      if(isExternal(p.url)){
+        document.body.insertAdjacentHTML('beforeend', `
+          <div style="position:fixed;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.05);">
+            <div style="background:#fff;border:1px solid #e5e7eb;padding:14px 16px;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,.08);">
+              <strong>${esc(p.title)}</strong> sayfasına yönlendiriliyorsunuz…
+              <div style="margin-top:8px"><a class="btn" href="${esc(p.url)}">Hemen git</a></div>
+            </div>
+          </div>
+        `);
+        
+        setTimeout(()=> { window.location.href = p.url; }, 1000);
+        return;
+      }
+
+      
+      $("#title").textContent = p.title || "Ürün";
+      $("#bcTitle").textContent = p.title || "Detay";
+      $("#desc").textContent = p.description || "Açıklama yakında.";
+
+      $("#extra").innerHTML = p.url && !isExternal(p.url)
+        ? `<p><a class="btn btn--ghost" href="${esc(p.url)}">İlgili Bağlantı</a></p>`
+        : '';
+    }catch(_){
+      $("#err").style.display='block';
+    }
+  }
+  load();
+})();
+</script>
+}
+
+@section Styles {
+<style>
+.ct{max-width:1000px;margin:auto;padding:0 24px}
+.breadcrumb{margin:16px 0;color:#64748b}
+.breadcrumb a{color:inherit}
+.head{border-bottom:1px solid #e2e8f0;padding:6px 0 12px;margin-bottom:12px}
+.muted{color:#64748b}
+.lead{font-size:18px;line-height:1.6}
+.actions{margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid #e2e8f0;background:#fff;padding:8px 12px;border-radius:10px;text-decoration:none}
+.btn--ghost{background:#fff}
+.err{color:#b91c1c;margin-top:12px}
+</style>
+}

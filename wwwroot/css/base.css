@@ -1,0 +1,138 @@
+:root{
+  --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --paper:#ffffff;
+  --cta:#f97316; --cta2:#f59e0b;
+}
+
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#f8fafc;color:var(--ink);font-family:Manrope,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.ct{max-width:1200px;margin:auto;padding:0 24px}
+
+
+.sr-only{
+  position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
+  clip:rect(0,0,0,0); white-space:nowrap; border:0;
+}
+
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce){ html { scroll-behavior: auto; } }
+
+
+
+@media (min-width: 992px){
+  .topbar__row{ flex-wrap: nowrap; }
+  .topbar__left{ flex-wrap: nowrap; }
+  .topbar__item{ padding: 4px 8px; }
+  .topbar__soc{ width: 26px; height: 26px; }
+  .topbar__lang{ font-size: 12px; padding: 2px 6px; }
+}
+
+
+@media (min-width: 992px){
+  .stats-grid{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0,1fr));
+    gap: 18px;
+    align-items: center;
+  }
+}
+
+
+a, button, [role="button"],
+.dropbtn, .icon-btn, .hs-btn, .strip-btn, .flip-btn,
+.testi__btn, .reasons__btn, .hg__btn, .hg__more {
+  cursor: pointer !important;
+}
+
+
+html, body{ -webkit-user-select: text; user-select: text; }
+
+
+
+a, button, [role="button"],
+.dropbtn, .icon-btn, .hs-btn, .strip-btn, .flip-btn,
+.testi__btn, .reasons__btn, .hg__btn, .hg__more {
+  cursor: pointer;
+}
+
+
+
+.hd .ct{ position: relative; }
+.hd .ct::after{
+  
+  z-index: 2000;            
+  pointer-events: none;     
+}
+.dropdown-content{
+  z-index: 1500;            
+}
+
+
+
+.dropdown-content{
+  border-top: 1px solid #e2e8f0;   
+  margin-top: -1px;                
+}
+
+
+.menu a,
+.dropbtn{
+  position: relative;
+  z-index: 0;                    
+}
+.menu a::before,
+.dropbtn::before{
+  z-index: -1;                   
+  bottom: -3px;                  
+  height: 2px;
+}
+
+
+.dropdown:hover > .dropbtn::before,
+.dropdown:focus-within > .dropbtn::before{
+  opacity: 0;
+  transform: none;
+}
+
+
+.menu a:hover,
+.dropbtn:hover{ background: #f6f8fb; }
+
+
+.prod-title-link,
+.products-strip .prod-link,
+.stage .shot,
+.stage .shot-link {
+  cursor: pointer !important;
+}
+
+
+.prod-title-link {
+  text-decoration: none;
+  color: inherit;
+}
+.prod-title-link:hover { text-decoration: underline; }
+
+
+.menu a, .dropbtn, .dropdown-content a {
+  user-select: none;
+}
+
+
+
+
+
+a,
+a:where(:not(.no-pointer)),
+.shot-link,
+.shot-link img,
+.copy .title-link,
+.prod-link,
+.prod-link .thumb img,
+.strip-track a,
+.hg__item {
+  cursor: pointer !important;
+}

@@ -1,0 +1,621 @@
+@page "/Galeri"
+@{
+    ViewData["Title"] = "Portföy / Galeri";
+}
+
+@section Styles{
+<style>
+
+.folio-gallery{
+  --ink:#0e1726; --muted:#64748b; --line:#e7ebf2; --paper:#fff; --bg:#f7f9fc;
+  --accent:#44D62C; --accent2:#30b12a; --radius:16px; --shadow:0 14px 34px rgba(14,23,38,.08);
+  background:linear-gradient(180deg,#f8fbff 0%,#f6faf7 60%,#f8fbff 100%);
+}
+.folio-gallery .ct{max-width:1280px;margin:auto;padding:0 20px}
+
+.folio-head{margin:20px 0 8px}
+.folio-head h1{margin:0;color:#0f1a2b;font-weight:900;letter-spacing:.2px;font-size:clamp(26px,3vw,38px)}
+
+
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(clamp(160px,24vw,280px),1fr));
+  gap:14px;margin:14px 0 32px
+}
+@@media (min-width:768px){ .gallery-grid{ gap:16px; } }
+@@media (min-width:1024px){ .gallery-grid{ gap:18px; } }
+
+.card{
+  position:relative;background:var(--paper);border:1px solid var(--line);
+  border-radius:16px;overflow:hidden;box-shadow:var(--shadow)
+}
+.card figure{margin:0}
+.card .ph{aspect-ratio:16/10;background:#f3f5f9;overflow:hidden}
+.card img{
+  width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in;
+  transform:translateZ(0) scale(1);transition:transform .55s cubic-bezier(.22,.61,.36,1)
+}
+.card:hover img{transform:translateZ(0) scale(1.035)}
+.card figcaption{padding:10px 12px;border-top:1px solid var(--line)}
+.card .title{margin:0;font-weight:800;color:#0f1a2b;font-size:15.5px;line-height:1.3}
+.card .meta{margin:4px 0 0;color:#55627a;font-size:.94rem}
+
+
+.lb{border:none;padding:0;background:transparent}
+.lb::backdrop{background:rgba(0,0,0,.6);backdrop-filter:saturate(120%) blur(2px)}
+.lb-wrap{
+  position:relative;display:grid;place-items:center;min-width:min(92vw,980px);min-height:60vh;
+  padding:8px 8px 16px
+}
+.lb-img{
+  max-width:92vw;max-height:82vh;border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.38);
+  opacity:0;transform:translateX(var(--tx,0)) scale(.995);
+  transition:opacity .28s ease, transform .28s ease
+}
+.lb.show .lb-img{opacity:1;transform:none}
+.lb-cap{margin-top:10px;color:#fff;text-align:center;font-weight:700;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.lb-idx{margin-top:4px;color:#e6e9ee;font-size:.9rem;text-align:center}
+
+
+.lb-btn{
+  position:absolute;top:50%;transform:translateY(-50%);
+  width:48px;height:48px;border:none;border-radius:999px;background:#fff;color:#111;
+  box-shadow:0 8px 18px rgba(0,0,0,.25);cursor:pointer;display:grid;place-items:center;font-size:22px
+}
+.lb-btn:hover{opacity:.95}
+.lb-prev{left:10px}
+.lb-next{right:10px}
+.lb-close{
+  position:absolute;top:16px;right:16px;width:42px;height:42px;border:none;border-radius:999px;
+  background:#fff;color:#111;font-size:22px;box-shadow:0 6px 14px rgba(0,0,0,.22);cursor:pointer
+}
+
+
+@@media (max-width:560px){
+  .lb-wrap{min-width:88vw}
+  .lb-btn{width:44px;height:44px}
+  .lb-close{width:40px;height:40px}
+}
+</style>
+}
+
+<section class="folio-gallery">
+  <div class="ct">
+    <header class="folio-head">
+      <h1>Portföy</h1>
+      
+    </header>
+
+    <div id="grid" class="gallery-grid">
+
+      
+      <article class="card" data-i="0">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/Ekoloji-Unitesi-Otomatik-Yikamali.png" onclick="return openLb(this, 0, 'Ekoloji Ünitesi Otomatik Yıkamalı')">
+            <img src="~/img/Portfolio/Ekoloji-Unitesi-Otomatik-Yikamali.png" alt="Ekoloji Ünitesi Otomatik Yıkamalı" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Ekoloji Ünitesi Otomatik Yıkamalı</h3>
+            <p class="meta">Ürün</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="1">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/elektrostatik-filtre-3.png" onclick="return openLb(this, 1, 'Ekoloji Ünitesi Otomatik Yıkamalı')">
+            <img src="~/img/Portfolio/elektrostatik-filtre-3.png" alt="Ekoloji Ünitesi Otomatik Yıkamalı" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Ekoloji Ünitesi Otomatik Yıkamalı</h3>
+            <p class="meta">Alternatif görünüm</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="2">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/otomatik-yıkamalı-elektros-3.png" onclick="return openLb(this, 2, 'Otomatik Yıkamalı Elektrostatik Filtre')">
+            <img src="~/img/Portfolio/otomatik-yıkamalı-elektros-3.png" alt="Otomatik Yıkamalı Elektrostatik Filtre" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Otomatik Yıkamalı Elektrostatik Filtre</h3>
+            <p class="meta">Ürün</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="3">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/kartus-tip-3.png" onclick="return openLb(this, 3, 'Kartuş Tip Aktif Karbon')">
+            <img src="~/img/Portfolio/kartus-tip-3.png" alt="Kartuş Tip Aktif Karbon" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Kartuş Tip Aktif Karbon</h3>
+            <p class="meta">Ürün</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="4">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/Davlumbaz-Egzoz-Fani-3lu.png" onclick="return openLb(this, 4, 'Davlumbaz Egzoz Fanı')">
+            <img src="~/img/Portfolio/Davlumbaz-Egzoz-Fani-3lu.png" alt="Davlumbaz Egzoz Fanı" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Davlumbaz Egzoz Fanı</h3>
+            <p class="meta">Ürün</p>
+          </figcaption>
+        </figure>
+      </article>
+
+     
+
+      
+      <article class="card" data-i="7">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/Elektrostatik-Filtre.jpg" onclick="return openLb(this, 7, 'Elektrostatik Filtre')">
+            <img src="~/img/Portfolio/Elektrostatik-Filtre.jpg" alt="Elektrostatik Filtre" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Elektrostatik Filtre</h3>
+            <p class="meta">Ürün</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="8">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/Ecology-Units.jpg" onclick="return openLb(this, 8, 'Elektrostatik Filtre')">
+            <img src="~/img/Portfolio/Ecology-Units.jpg" alt="Elektrostatik Filtre" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Elektrostatik Filtre</h3>
+            <p class="meta">Saha</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="9">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/1.jpg" onclick="return openLb(this, 9, 'Elektrostatik Filtre')">
+            <img src="~/img/Portfolio/1.jpg" alt="Elektrostatik Filtre" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Elektrostatik Filtre</h3>
+            <p class="meta">Saha</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="10">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/12.jpg" onclick="return openLb(this, 10, 'Elektrostatik Filtre')">
+            <img src="~/img/Portfolio/12.jpg" alt="Elektrostatik Filtre" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Elektrostatik Filtre</h3>
+            <p class="meta">Saha</p>
+          </figcaption>
+        </figure>
+      </article>
+
+
+
+
+
+     
+      <article class="card" data-i="5">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/Elektrostatik-Fİltre-Kontrol-Paneli-Timboo-1.jpg" onclick="return openLb(this, 5, 'Mutfak Panosu')">
+            <img src="~/img/Portfolio/Elektrostatik-Fİltre-Kontrol-Paneli-Timboo-1.jpg" alt="Mutfak Panosu" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Mutfak Panosu</h3>
+            <p class="meta">Kontrol paneli</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="6">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/ekoloji-ünitesi-kumandası.jpeg" onclick="return openLb(this, 6, 'Elektrostatik paneli')">
+            <img src="~/img/Portfolio/ekoloji-ünitesi-kumandası.jpeg" alt="Elektrostatik paneli" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Elektrostatik paneli</h3>
+            <p class="meta">Kumanda</p>
+          </figcaption>
+        </figure>
+      </article>
+      
+      <article class="card" data-i="11">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/AK-elektrostatik-filtre-yıkama-otomatik.jpg" onclick="return openLb(this, 11, 'Otomatik yıkamalı')">
+            <img src="~/img/Portfolio/AK-elektrostatik-filtre-yıkama-otomatik.jpg" alt="Otomatik yıkamalı" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Otomatik yıkamalı</h3>
+            <p class="meta">Saha</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="12">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/121.jpg" onclick="return openLb(this, 12, 'Otomatik yıkamalı')">
+            <img src="~/img/Portfolio/121.jpg" alt="Otomatik yıkamalı" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Otomatik yıkamalı</h3>
+            <p class="meta">Saha</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="13">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/g5-2.jpg" onclick="return openLb(this, 13, 'Milan Fuarı')">
+            <img src="~/img/Portfolio/g5-2.jpg" alt="Milan Fuarı" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Milan Fuarı</h3>
+            <p class="meta">Fuar</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="14">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/g4-1-1.jpg" onclick="return openLb(this, 14, 'Fransa Sunum')">
+            <img src="~/img/Portfolio/g4-1-1.jpg" alt="Fransa Sunum" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Fransa Sunum</h3>
+            <p class="meta">Sunum</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="15">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/g6-1-2.jpg" onclick="return openLb(this, 15, 'Fransa Poster')">
+            <img src="~/img/Portfolio/g6-1-2.jpg" alt="Fransa Poster" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Fransa Poster</h3>
+            <p class="meta">Poster</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="16">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/ecology-unit-with-automatic-washing-system.jpg" onclick="return openLb(this, 16, 'Otomatik yıkamalı')">
+            <img src="~/img/Portfolio/ecology-unit-with-automatic-washing-system.jpg" alt="Otomatik yıkamalı" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Otomatik yıkamalı</h3>
+            <p class="meta">Ünite görünümü</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="17">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/DS-elektrostatik-filtre-temizlliği.jpg" onclick="return openLb(this, 17, 'Drenaj tavası')">
+            <img src="~/img/Portfolio/DS-elektrostatik-filtre-temizlliği.jpg" alt="Drenaj tavası" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Drenaj tavası</h3>
+            <p class="meta">Detay</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="18">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/ecology-unit-autowash.jpg" onclick="return openLb(this, 18, 'Ekoloji ünitesi')">
+            <img src="~/img/Portfolio/ecology-unit-autowash.jpg" alt="Ekoloji ünitesi" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Ekoloji ünitesi</h3>
+            <p class="meta">Oto. yıkama</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="19">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/elektrostatik-filtre-otomatik-temizliği.jpg" onclick="return openLb(this, 19, 'Filtre kombinasyonu')">
+            <img src="~/img/Portfolio/elektrostatik-filtre-otomatik-temizliği.jpg" alt="Filtre kombinasyonu" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Filtre kombinasyonu</h3>
+            <p class="meta">Saha uygulaması</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="20">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/elektrostatik-filtre-otomatik-yıkama.jpg" onclick="return openLb(this, 20, 'Filtre kurulumu')">
+            <img src="~/img/Portfolio/elektrostatik-filtre-otomatik-yıkama.jpg" alt="Filtre kurulumu" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Filtre kurulumu</h3>
+            <p class="meta">Entegre çözüm</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="21">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/elektrostatik-filtre-temizlik-otomasyonu.jpg" onclick="return openLb(this, 21, 'Kumanda paneli')">
+            <img src="~/img/Portfolio/elektrostatik-filtre-temizlik-otomasyonu.jpg" alt="Kumanda paneli" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Kumanda paneli</h3>
+            <p class="meta">Proses kontrol</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="22">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/esp-kontrol-panosu.jpg" onclick="return openLb(this, 22, 'Otomasyon panosu')">
+            <img src="~/img/Portfolio/esp-kontrol-panosu.jpg" alt="Otomasyon panosu" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Otomasyon panosu</h3>
+            <p class="meta">Elektrik/otomasyon</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="23">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/elektrostatik-filtre-grubu.jpg" onclick="return openLb(this, 23, 'Tavan içi ESP')">
+            <img src="~/img/Portfolio/elektrostatik-filtre-grubu.jpg" alt="Tavan içi ESP" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Tavan içi ESP</h3>
+            <p class="meta">Kurulu sistem</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="24">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/egzoz-fan-duvarı.jpg" onclick="return openLb(this, 24, 'Fan duvarı')">
+            <img src="~/img/Portfolio/egzoz-fan-duvarı.jpg" alt="Fan duvarı" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Fan duvarı</h3>
+            <p class="meta">Çoklu fan dizilimi</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="25">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/elektrostatik-filtre-kollektörü.jpg" onclick="return openLb(this, 25, 'ESP kollektör')">
+            <img src="~/img/Portfolio/elektrostatik-filtre-kollektörü.jpg" alt="ESP kollektör" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">ESP kollektör</h3>
+            <p class="meta">Parça detayı</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="26">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/S-elektrostatik-filtre-temizliği.jpg" onclick="return openLb(this, 26, 'Giriş rediksiyonu')">
+            <img src="~/img/Portfolio/S-elektrostatik-filtre-temizliği.jpg" alt="Giriş rediksiyonu" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Giriş rediksiyonu</h3>
+            <p class="meta">Saha detayı</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="27">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/elektrostatik-filtre-otomasyon-panosu.jpg" onclick="return openLb(this, 27, 'Yıkama kontrol')">
+            <img src="~/img/Portfolio/elektrostatik-filtre-otomasyon-panosu.jpg" alt="Yıkama kontrol" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Yıkama kontrol</h3>
+            <p class="meta">Kontrol kabini</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="28">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/otomatik-yıkama-panosu.jpg" onclick="return openLb(this, 28, 'Hız kontrolü')">
+            <img src="~/img/Portfolio/otomatik-yıkama-panosu.jpg" alt="Hız kontrolü" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Hız kontrolü</h3>
+            <p class="meta">Kontrol ve güç</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="29">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/tavuk-dünyası-elektrostatik-filtre-kontrol-paneli.jpg" onclick="return openLb(this, 29, 'Kumanda paneli')">
+            <img src="~/img/Portfolio/tavuk-dünyası-elektrostatik-filtre-kontrol-paneli.jpg" alt="Kumanda paneli" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Kumanda paneli</h3>
+            <p class="meta">Kontrol donanımı</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="30">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/tavuk-dünyası-elektrostatik-filtre-otomatik-yıkamalı.jpg" onclick="return openLb(this, 30, 'ESP montajı')">
+            <img src="~/img/Portfolio/tavuk-dünyası-elektrostatik-filtre-otomatik-yıkamalı.jpg" alt="ESP montajı" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">ESP montajı</h3>
+            <p class="meta">Otomatik yıkamalı</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="31">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/Timboo-elektrostatik-filtre-otomatik-yıkama.jpg" onclick="return openLb(this, 31, 'Yıkama sistemi')">
+            <img src="~/img/Portfolio/Timboo-elektrostatik-filtre-otomatik-yıkama.jpg" alt="Yıkama sistemi" loading="lazy">
+          </a>
+          <figcaption>
+            <h3 class="title">Yıkama sistemi</h3>
+            <p class="meta">Marka uygulaması</p>
+          </figcaption>
+        </figure>
+      </article>
+
+      
+      <article class="card" data-i="32">
+        <figure>
+          <a class="ph" href="~/img/Portfolio/tdünaysı-otomatik-yıkama-paneli.jpg" onclick="return openLb(this, 32, 'Elektrostatik kumanda')">
+            <img src="~/img/Portfolio/tdünaysı-otomatik-yıkama-paneli.jpg" alt="Elektrostatik kumanda" loading="lazy"
+                 onerror="this.onerror=null;this.src='/img/Portfolio/tduanysi-otomatik-yikama-paneli.jpg';">
+          </a>
+          <figcaption>
+            <h3 class="title">Elektrostatik kumanda</h3>
+            <p class="meta">Panel</p>
+          </figcaption>
+        </figure>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<dialog id="lb" class="lb" aria-label="Görsel">
+  <div class="lb-wrap">
+    <button type="button" class="lb-close" aria-label="Kapat" onclick="closeLb()">×</button>
+    <button type="button" class="lb-btn lb-prev" aria-label="Önceki" onclick="navLb(-1)">‹</button>
+    <img id="lbImg" class="lb-img" alt="">
+    <button type="button" class="lb-btn lb-next" aria-label="Sonraki" onclick="navLb(1)">›</button>
+    <div id="lbCap" class="lb-cap"></div>
+    <div id="lbIdx" class="lb-idx"></div>
+  </div>
+</dialog>
+
+@section Scripts{
+<script>
+
+const folioItems = [
+  {src:'/img/Portfolio/Ekoloji-Unitesi-Otomatik-Yikamali.png', cap:'Ekoloji Ünitesi Otomatik Yıkamalı'},
+  {src:'/img/Portfolio/elektrostatik-filtre-3.png', cap:'Ekoloji Ünitesi Otomatik Yıkamalı'},
+  {src:'/img/Portfolio/otomatik-yıkamalı-elektros-3.png', cap:'Otomatik Yıkamalı Elektrostatik Filtre'},
+  {src:'/img/Portfolio/kartus-tip-3.png', cap:'Kartuş Tip Aktif Karbon'},
+  {src:'/img/Portfolio/Davlumbaz-Egzoz-Fani-3lu.png', cap:'Davlumbaz Egzoz Fanı'},
+  {src:'/img/Portfolio/Elektrostatik-Fİltre-Kontrol-Paneli-Timboo-1.jpg', cap:'Mutfak Panosu'},
+  {src:'/img/Portfolio/ekoloji-ünitesi-kumandası.jpeg', cap:'Elektrostatik paneli'},
+  {src:'/img/Portfolio/Elektrostatik-Filtre.jpg', cap:'Elektrostatik Filtre'},
+  {src:'/img/Portfolio/Ecology-Units.jpg', cap:'Elektrostatik Filtre'},
+  {src:'/img/Portfolio/1.jpg', cap:'Elektrostatik Filtre'},
+  {src:'/img/Portfolio/12.jpg', cap:'Elektrostatik Filtre'},
+  {src:'/img/Portfolio/AK-elektrostatik-filtre-yıkama-otomatik.jpg', cap:'Otomatik yıkamalı'},
+  {src:'/img/Portfolio/121.jpg', cap:'Otomatik yıkamalı'},
+  {src:'/img/Portfolio/g5-2.jpg', cap:'Milan Fuarı'},
+  {src:'/img/Portfolio/g4-1-1.jpg', cap:'Fransa Sunum'},
+  {src:'/img/Portfolio/g6-1-2.jpg', cap:'Fransa Poster'},
+  {src:'/img/Portfolio/ecology-unit-with-automatic-washing-system.jpg', cap:'Otomatik yıkamalı'},
+  {src:'/img/Portfolio/DS-elektrostatik-filtre-temizlliği.jpg', cap:'Drenaj tavası'},
+  {src:'/img/Portfolio/ecology-unit-autowash.jpg', cap:'Ekoloji ünitesi'},
+  {src:'/img/Portfolio/elektrostatik-filtre-otomatik-temizliği.jpg', cap:'Filtre kombinasyonu'},
+  {src:'/img/Portfolio/elektrostatik-filtre-otomatik-yıkama.jpg', cap:'Filtre kurulumu'},
+  {src:'/img/Portfolio/elektrostatik-filtre-temizlik-otomasyonu.jpg', cap:'Kumanda paneli'},
+  {src:'/img/Portfolio/esp-kontrol-panosu.jpg', cap:'Otomasyon panosu'},
+  {src:'/img/Portfolio/elektrostatik-filtre-grubu.jpg', cap:'Tavan içi ESP'},
+  {src:'/img/Portfolio/egzoz-fan-duvarı.jpg', cap:'Fan duvarı'},
+  {src:'/img/Portfolio/elektrostatik-filtre-kollektörü.jpg', cap:'ESP kollektör'},
+  {src:'/img/Portfolio/S-elektrostatik-filtre-temizliği.jpg', cap:'Giriş rediksiyonu'},
+  {src:'/img/Portfolio/elektrostatik-filtre-otomasyon-panosu.jpg', cap:'Yıkama kontrol'},
+  {src:'/img/Portfolio/otomatik-yıkama-panosu.jpg', cap:'Hız kontrolü'},
+  {src:'/img/Portfolio/tavuk-dünyası-elektrostatik-filtre-kontrol-paneli.jpg', cap:'Kumanda paneli'},
+  {src:'/img/Portfolio/tavuk-dünyası-elektrostatik-filtre-otomatik-yıkamalı.jpg', cap:'ESP montajı'},
+  {src:'/img/Portfolio/Timboo-elektrostatik-filtre-otomatik-yıkama.jpg', cap:'Yıkama sistemi'},
+  {src:'/img/Portfolio/tdünaysı-otomatik-yıkama-paneli.jpg', cap:'Elektrostatik kumanda'},
+];
+
+let lbIndex = 0;
+const dlg = document.getElementById('lb');
+const img = document.getElementById('lbImg');
+const cap = document.getElementById('lbCap');
+const idx = document.getElementById('lbIdx');
+
+function renderLb(dir=0){
+  img.style.setProperty('--tx', dir>0 ? '20px' : dir<0 ? '-20px' : '0'); void img.offsetWidth;
+  img.src = folioItems[lbIndex].src;
+  img.alt = folioItems[lbIndex].cap || '';
+  cap.textContent = folioItems[lbIndex].cap || '';
+  idx.textContent = `${lbIndex+1} / ${folioItems.length}`;
+  dlg.classList.add('show');
+}
+function openLb(anchor, index, caption){
+  lbIndex = index;
+  if(caption) folioItems[index].cap = caption;
+  dlg.showModal(); renderLb(0); return false;
+}
+function closeLb(){ dlg.close(); }
+function navLb(step){
+  const prev = lbIndex;
+  lbIndex = (lbIndex + step + folioItems.length) % folioItems.length;
+  renderLb(lbIndex>prev ? 1 : -1);
+}
+dlg.addEventListener('click', e => { if(e.target === dlg) closeLb(); });
+window.addEventListener('keydown', e => {
+  if(!dlg.open) return;
+  if(e.key === 'Escape') closeLb();
+  if(e.key === 'ArrowRight') navLb(1);
+  if(e.key === 'ArrowLeft') navLb(-1);
+});
+
+let sx=0, sy=0;
+dlg.addEventListener('touchstart', e=>{ const t=e.touches[0]; sx=t.clientX; sy=t.clientY; }, {passive:true});
+dlg.addEventListener('touchend', e=>{
+  const t=e.changedTouches[0]; const dx=t.clientX - sx; const dy=t.clientY - sy;
+  if(Math.abs(dx)>40 && Math.abs(dy)<60){ navLb(dx<0 ? 1 : -1); }
+}, {passive:true});
+</script>
+}

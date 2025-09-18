@@ -1,0 +1,96 @@
+@page "/Urun"
+@{
+    ViewData["Title"] = "Ürün Detayı";
+}
+
+<section class="ct product">
+  <nav class="breadcrumb">
+    <a href="/">Ana Sayfa</a> › <a href="/Urunler">Ürünler</a> › <span id="bcTitle">Detay</span>
+  </nav>
+
+  <header class="head">
+    <h1 id="title">Ürün</h1>
+  </header>
+  
+<figure id="fig" style="margin:12px 0; display:none">
+  <img id="img" src="" alt="" style="max-width:100%; border-radius:12px; border:1px solid #e5e7eb;">
+</figure>
+
+  <article class="content">
+    <p id="desc" class="lead muted">Açıklama yükleniyor…</p>
+
+    <div id="extra"></div>
+
+    <div class="actions">
+      <a class="btn" href="/Urunler">← Ürünlere Dön</a>
+    </div>
+  </article>
+
+  <p id="err" class="err" style="display:none">Ürün bulunamadı.</p>
+</section>
+
+@section Scripts {
+<script>
+(function(){
+  const params = new URLSearchParams(location.search);
+  const id = parseInt(params.get('id')||'0',10);
+
+  const $ = (s,r=document)=>r.querySelector(s);
+  const esc = s => String(s??'')
+    .replaceAll('&','&amp;').replaceAll('<','&lt;')
+    .replaceAll('>','&gt;').replaceAll('"','&quot;');
+
+  const isExternal = url => typeof url==='string' && /^https?:\/\
+  const isInternal = url => typeof url==='string' && url.startsWith('/');
+
+  async function load(){
+    try{
+      if(!id) throw 0;
+      const res = await fetch('/api/products/'+id);
+      if(!res.ok) throw 0;
+      const p = await res.json();
+      if(!p || !p.id) throw 0;
+
+      
+      if(p.url && (isExternal(p.url) || isInternal(p.url))){
+        setTimeout(()=>{ location.href = p.url; }, 600);
+        return;
+      }
+
+      
+      $("#title").textContent = p.title || "Ürün";
+      $("#bcTitle").textContent = p.title || "Detay";
+      $("#desc").textContent = p.description || "Açıklama yakında.";
+
+      
+      if (p.imageUrl){
+        const im = $("#img");
+        im.src = p.imageUrl;
+        im.alt = p.title || "";
+        $("#fig").style.display = 'block';
+      }
+
+      $("#extra").innerHTML = ""; 
+    }catch(_){
+      $("#err").style.display = 'block';
+    }
+  }
+  load();
+})();
+</script>
+}
+
+
+@section Styles {
+<style>
+.ct{max-width:1000px;margin:auto;padding:0 24px}
+.breadcrumb{margin:16px 0;color:#64748b}
+.breadcrumb a{color:inherit}
+.head{border-bottom:1px solid #e2e8f0;padding:6px 0 12px;margin-bottom:12px}
+.muted{color:#64748b}
+.lead{font-size:18px;line-height:1.6}
+.actions{margin-top:20px}
+.btn{display:inline-flex;align-items:center;gap:6px;border:1px solid #e2e8f0;background:#fff;padding:8px 12px;border-radius:10px;text-decoration:none}
+.err{color:#b91c1c;margin-top:12px}
+</style>
+}

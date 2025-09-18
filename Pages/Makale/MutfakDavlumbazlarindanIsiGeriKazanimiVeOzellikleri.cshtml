@@ -1,0 +1,86 @@
+@page "/makale/mutfak-davlumbazlarindan-isi-geri-kazanim-ve-ozellikleri"
+@{
+    ViewData["Title"] = "Mutfak Davlumbazlarından Isı Geri Kazanımı ve Özellikleri";
+}
+
+
+@section Styles{
+<style>
+.article{--ink:#0f172a;--muted:#475569;--line:#e5e7eb;--paper:#fff;--bg:#f8fafc;--accent:#44D62C;
+  --r:16px;color:var(--ink);
+  background:linear-gradient(180deg,#fbfdff 0%,#f7faf8 60%,#fbfdff 100%);padding:30px 0 48px}
+.article .ct{max-width:980px;margin:auto;padding:0 22px}
+.kicker{display:inline-block;color:#0f172a;opacity:.9;font-weight:700;letter-spacing:.35px;margin-bottom:6px}
+.article h1{margin:0 0 4px;font-weight:900;letter-spacing:.2px;line-height:1.12;font-size:clamp(26px,2.5vw,34px)}
+.u{height:3px;width:120px;border-radius:999px;background:var(--accent);margin:10px 0 18px}
+.lead{font-size:clamp(17px,.35vw + 1rem,19.5px);color:#0f172a;line-height:1.85}
+p{margin:10px 0 12px;line-height:1.86;font-size:clamp(15.5px,.25vw + .98rem,18px);color:#1f2937}
+h2{margin:26px 0 8px;font-size:clamp(18.5px,1.1vw + .9rem,22px)}
+small.muted{color:#64748b}
+.ul{margin:8px 0 12px;padding-left:1.1em}.ul li{margin:6px 0;line-height:1.75}
+.ol{margin:8px 0 12px;padding-left:1.25em}.ol li{margin:6px 0;line-height:1.75}
+.callout{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.reveal{opacity:0;transform:translateY(8px);animation:fadeUp .45s ease-out forwards;animation-delay:var(--delay,0ms)}
+@@keyframes fadeUp{to{opacity:1;transform:none}}
+@@media (prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}}
+</style>
+}
+
+<section class="article">
+  <div class="ct">
+    <header class="reveal" style="--delay:0ms">
+      <span class="kicker">Makale</span>
+      <h1>Mutfak Davlumbazlarından Isı Geri Kazanımı ve Özellikleri</h1>
+      <div class="u"></div>
+    </header>
+
+    <p class="lead reveal" style="--delay:60ms">
+      Başarılı bir restoran tasarımının ana gereksinimlerinden birisi de sağlıklı bir havalandırma sistemidir. Restoran havalandırma yükünün en ağırlıklı kısmı da yüksek kapasitelerdeki davlumbaz egzoz debilerinden gelir. Kış aylarında davlumbaz egzoz debisini karşılamak için gerekli taze havayı ısıtmak çok ciddi bir yatırım ve daha da önemlisi işletme maliyeti getirir. Davlumbaz egzoz havasının yüksek sıcaklık değerlerinden dolayı ısı geri kazanım sistemleri her zaman çekici bir alternatif olarak görünür. Fakat ısı geri kazanım sistemlerinin de yatırım maliyetlerinin yüksek olmasından dolayı göz önünde tutulması gereken önemli noktalar vardır. Mutfak davlumbaz egzozlarından kirli hava egzoz edildiği için sistem en iyisi <strong>otomatik yıkamalı elektrostatik filtre</strong> ile koruma altına alınmalıdır.
+    </p>
+
+    <h2 class="reveal" style="--delay:100ms">Enerji & İşletme Perspektifi</h2>
+    <p class="reveal" style="--delay:120ms">
+      Diğer ticari işletmelerle karşılaştırıldığında restoranların m<sup>2</sup> birim enerji tüketimleri daha yüksektir. Bu tüketim içerisinde havalandırma sistemi giderleri büyük yer tutar. Havalandırma sistemi işletme maliyetleri ve geri kazanım potansiyeli sistem tasarımından bağımsız faktörlere bağlıdır. Mutfak havalandırma sistemleri yatırım ve işletme maliyetleri iklim, çalışma saatleri, ekipman verimleri ve konfor seviyesi gibi farklı parametrelere bağlıdır.
+    </p>
+
+    <h2 class="reveal" style="--delay:140ms">ASHRAE Standardı 90.1 – Zorunluluklar</h2>
+    <div class="callout reveal" style="--delay:160ms">
+      <p><small class="muted">Toplam egzoz debisi <strong>8.400&nbsp;m³/h</strong>’den fazla olan mutfaklarda aşağıdakilerden biri uygulanmalıdır:</small></p>
+      <ol class="ol">
+        <li>Mutfak besleme havasının <strong>%50</strong>’si aksi halde egzoz edilecek olan <em>transfer havası</em> olmalıdır.</li>
+        <li><strong>%50 verimlilikte</strong> bir ısı geri kazanım sistemi olmalıdır.</li>
+        <li>Egzoz debisinin en az <strong>%75</strong>’ini kontrol edebilen talebe bağlı değişken hız sistemi. Bu sistem egzoz havasını ve bağlı olarak taze hava beslemesini <strong>%50</strong> oranında düşürebilmelidir.</li>
+      </ol>
+    </div>
+
+    <h2 class="reveal" style="--delay:180ms">Sistem Tasarım Notları</h2>
+    <p class="reveal" style="--delay:200ms">
+      Isı geri kazanım sistemleri dış hava sıcaklığının düşük olduğu bölgelerde daha faydalı olmaktadır. Daha önceki ölçümlerimizden <strong>40&nbsp;°C</strong> egzoz havası çıkış sıcaklığı değerlerinde davlumbaz emişinin yeterli olduğu gözlenmiştir. Bu sıcaklıkta egzoz havası ısı geri kazanım için çekici görünmektedir. Fakat davlumbaz egzoz havasındaki is ve yağ ısı geri kazanım yüzeylerini kaplar ve hatta tamamen tıkayabilir. Bu nedenle gerekli önlemler öncesinden planlanmalıdır.
+    </p>
+
+    <p class="reveal" style="--delay:220ms">
+      Egzoz sisteminin talebe bağlı kontrolü kısmi yüklerde ve herhangi bir şey pişirilmediğinde egzoz debisini düşürme amaçlıdır. Kısmi yüklerde davlumbazdan efektif bir emiş sağlanırken, aynı anda taze hava debisi de odadan odaya basınç farkları ve hava akımlarını koruyacak şekilde orantılı olarak düşürülmelidir.
+    </p>
+
+    <p class="reveal" style="--delay:240ms">
+      Egzoz debisinin ve kanal içi hava hızlarının düşürülmesi kanal yüzeyleri üzerinde yağ ve kurum birikmesi üzerine negatif bir etkisi yoktur. <strong>NFPA 96</strong> kanal içi <em>minimum</em> hava hızını <strong>2.54&nbsp;m/s</strong> olarak vermiştir. Kanal üzerinde yağ ve kurum birikmesini etkileyen başka bir faktör de kanal içi hava sıcaklığı ile kanal yüzeyi arasındaki sıcaklık farkıdır. Sıcaklık farkı arttığında yağ ve kurum birikimi de artmaktadır.
+    </p>
+
+    <p class="reveal" style="--delay:260ms">
+      Restoran mutfaklarında saatlik hava değişimleri çok yüksek olduğu için <strong>evaporatif soğutma</strong> kullanılabilir.
+    </p>
+
+    <h2 class="reveal" style="--delay:280ms">Run-Around (Serpantinli) Isı Geri Kazanım</h2>
+    <p class="reveal" style="--delay:300ms">
+      Uygulamalarımız sırasında hem yerleşim problemlerinden dolayı, hem geri kazanılan ısının farklı bölgelerde kullanılmasına imkân vermesi açısından, hem de bakım kolaylığı açısından <strong>serpantinli, run-around tipi</strong> ısı geri kazanım sistemlerinin daha uygun olduğu görülmüştür. Run-around tipi serpantinli havadan suya ısı geri kazanım için seçim programı ile serpantin tüm kısmı hava debisi ve düşük sıcaklıklarda en uygun serpantin seçilmiştir. Serpantin yüzey kesiti <strong>elektrostatik filtrenin yüzey kesit alanı</strong> ile aynıdır. Cihaz olabilecek en küçük boyutlara indirgenmiştir. Kanatçık aralığı olarak <strong>2.5&nbsp;mm</strong> hava tarafı basınç düşümü, ısı geri kazanım verimliliği ve temizlik yapılabilmesi açısından en uygun seçimdir. Her bir serpantinin verimi farklı su tarafı basınç düşümü, serpantin içerisinde farklı su hızları, kısmi yüklerdeki hava hızları, farklı iç ve dış hava sıcaklıkları gibi parametrelerde karşılaştırılmış ve tüm şartlarda en iyi sonucu verecek şekilde bir serpantin seçimi yapılmıştır.
+    </p>
+
+    <h2 class="reveal" style="--delay:320ms">Otomasyon & Kontrol</h2>
+    <p class="reveal" style="--delay:340ms">
+      Otomatik kontrol paneli değişen davlumbaz egzoz ihtiyacına karşılık taze miktarını <strong>orantılı</strong> olarak vermektedir. Her fan ve kanal sistemi farklı devirde farklı tepkiler vermektedir. Bu nedenle egzoz fanı ile taze hava fanını aynı frekans değeriyle veya direkt orantılı olarak sürmek <strong>dengesizlikler</strong> yaratmaktadır.
+    </p>
+    <p class="reveal" style="--delay:360ms">
+      Geliştirdiğimiz otomatik kontrol paneli egzoz fanın farklı devirlerine karşılık belirli sayıda taze hava fanı devrini farklı farklı ayarlamaya imkân verir ve aradaki değerler orantılı olarak aktarılır. Egzoz fanının <strong>5 farklı frekans</strong> değerinde taze hava fanı için farklı frekans değerleri atanır ve egzoz fanının her frekans değerinde taze hava fanı da doğru miktarda taze hava sağlar. Mutfak çalışanları sadece egzoz debisi için ayar yaparlar, taze hava uygun miktarda otomatik kontrol paneli üzerinden ayarlanır. <strong>Egzoz tarafındaki otomatik yıkamalı elektrostatik filtre</strong> her zaman aktiftir.
+    </p>
+  </div>
+</section>

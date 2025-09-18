@@ -1,0 +1,193 @@
+@page "/UrunDetay/bacasiz-davlumbaz"
+@{
+    ViewData["Title"] = "Bacasız Davlumbaz – Filtreli, Bacasız Çözüm";
+}
+
+@section Styles{
+<style>
+
+.bd{
+  --ink:#0e1726; --muted:#5b6477; --line:#e6e9ee; --paper:#fff; --bg:#f7f9fc;
+  --green:#13a538; --green-2:#0f8f31;
+  --measure: 72ch; --radius: 16px; --shadow:0 12px 28px rgba(14,23,38,.06);
+}
+.bd .ct{max-width:1160px;margin:auto;padding:0 22px}
+
+
+.hero{
+  margin:16px 0 12px; padding:18px;
+  border-radius:18px; background:linear-gradient(180deg,#ffffff, #f4f7fb);
+  border:1px solid var(--line);
+}
+.hero h1{
+  margin:0 0 8px; color:var(--ink);
+  font-size:clamp(26px,3.2vw,40px); font-weight:800; letter-spacing:.2px; text-wrap:balance;
+}
+.hero p{margin:0;color:#344156;opacity:.95;max-width:80ch}
+
+
+.features{
+  display:grid; grid-template-columns: repeat(auto-fit, minmax(160px,1fr));
+  gap:10px; margin:14px 0 6px; list-style:none; padding:0;
+}
+.feat{
+  display:flex; align-items:center; gap:10px;
+  background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:10px 12px;
+  box-shadow:0 8px 20px rgba(14,23,38,.05);
+}
+.feat .ico{
+  display:inline-grid; place-items:center; width:28px; height:28px; border-radius:8px;
+  background:#eaf7ef; color:var(--green); font-weight:800; font-size:13px; flex:0 0 28px;
+}
+.feat span{ color:#2b3a52; font-weight:600; font-size:14px }
+
+
+.prose{
+  background:var(--paper); border:1px solid var(--line); border-radius:var(--radius);
+  box-shadow:var(--shadow); padding:18px; max-width:var(--measure); margin:16px 0 12px;
+}
+.prose h2{
+  color:#0f1a2b; font-size:clamp(18px,2.2vw,22px); margin:0 0 10px; letter-spacing:.2px;
+}
+.prose p{
+  margin:12px 0; line-height:1.85; color:#2b3a52; font-size:clamp(15px,.28vw + .95rem,17px);
+}
+.prose a{
+  color:var(--green); text-decoration:underline; text-underline-offset:3px; font-weight:600;
+}
+.prose a:hover{ color:var(--green-2) }
+.note{ border-left:4px solid var(--green); padding-left:12px }
+
+
+.section{
+  background:var(--paper); border:1px solid var(--line); border-radius:var(--radius);
+  box-shadow:var(--shadow); padding:16px; margin:18px 0;
+}
+.section h2{font-size:clamp(18px,2.2vw,22px);margin:0 0 10px;color:#0f1a2b;letter-spacing:.2px}
+.masonry{column-count:3; column-gap:16px; margin:8px 0}
+.masonry figure{
+  break-inside:avoid; margin:0 0 16px; border-radius:12px; overflow:hidden;
+  border:1px solid var(--line); background:#fff; box-shadow:0 10px 24px rgba(14,23,38,.06)
+}
+.masonry img{
+  width:100%; height:auto; display:block; cursor:zoom-in;
+  transform:scale(1.01); transition:transform .45s cubic-bezier(.22,.61,.36,1)
+}
+.masonry figure:hover img{ transform:scale(1.03) }
+.masonry figcaption{font-size:13px;color:#42506a;padding:8px 10px}
+
+
+.lb{border:none;padding:0;background:transparent}
+.lb::backdrop{background:rgba(0,0,0,.55)}
+.lb img{max-width:92vw;max-height:86vh;border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.lb .lb-x{
+  position:fixed; top:22px; right:calc(5vw + 6px);
+  width:40px;height:40px;border-radius:999px;border:none;
+  background:#fff;color:#111;font-size:24px;line-height:40px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)
+}
+
+
+@@media (max-width: 980px){ .masonry{column-count:2} }
+@@media (max-width: 560px){ .masonry{column-count:1} }
+</style>
+}
+
+<section class="bd">
+  <div class="ct">
+
+    
+    <header class="hero">
+      <h1>Bacasız Davlumbaz</h1>
+      <p>Filtreli, bacasız çözüm: elektrostatik filtre + ozon jeneratörü + aktif karbon ile duman ve kokuyu minimize eder.</p>
+    </header>
+
+    
+    <ul class="features" aria-label="Öne çıkan özellikler">
+      <li class="feat"><div class="ico">ES</div><span>0,01 µm’a kadar parçacık yakalama</span></li>
+      <li class="feat"><div class="ico">O₃</div><span>Eser miktar ozon ile koku nötralizasyonu</span></li>
+      <li class="feat"><div class="ico">AC</div><span>90 cm modelde 9 kg aktif karbon</span></li>
+      <li class="feat"><div class="ico">FAN</div><span>650 / 400 m³/h sessiz aksiyel fan</span></li>
+      <li class="feat"><div class="ico">Yıka</div><span>Filtreler defalarca yıkanabilir</span></li>
+    </ul>
+
+    
+    <article class="prose">
+      <h2>Bacasız Davlumbaz</h2>
+      <p>Mutfağınızda baca yoksa veya binanızda her dairenin pişirdiği yemek kokusu tüm binaya dağılıyorsa çözüm filtreli, bacasız davlumbazımızdır.</p>
+
+      <p>Bacasız davlumbazımız içerisindeki <a href="~/UrunDetay/elektrostatik-filtre">elektrostatik filtre</a> pişirme sırasında oluşan yağ buharını tutar. Eviniz duman altı olmaz. Bu sayede mutfak ve hatta evinizde bulunan eşyalar üzerine yağ buharı sinmesini engeller.</p>
+
+      <p>Bacasız davlumbazlarımızda <a href="~/UrunDetay/kartus-tip-aktif-karbon-filtre">aktif karbon filtre</a> öncesine yerleştirilmiş ozon jeneratörümüz var. Jeneratörümüz eser miktarda ozon üretir. Ozon koku molekülleriyle reaksiyona girerek kokuyu nötürelize eder.</p>
+
+      <p>90 cmlik bacasız davlumbazımızda 9 kg pelet tip aktif karbon filtremiz var. Karbon filtre ozonu tutarak ozonun koku molekülleriyle reaksiyona girmesine zaman tanır. Ayrıca kendisi de koku moleküllerini tutar. Aktif karbon filtre öncesinde bulunan elektrostatik filtre 0,01 mikrona kadar parçacıkları tutarak kokuyu azaltır ve aktif karbon filtrenin ömrünü uzatır.</p>
+
+      <p><strong>Elektrostatik filtre</strong>, ozon jeneratörü ve <strong>aktif karbon filtre</strong>lerimizle bacasız davlumbazımızın farkını hissedeceksiniz.</p>
+
+      <p>Bacasız davlumbazımız evinizde hava temizleme cihazı olarak da kullanılabilir. Elektrostatik filtreli hava temizleyiciler, eser miktarda ozon jeneratörleri, aktif karbon filtreler hava temizleme cihazlarının da temel bileşenleridir. Konuyla ilgili Ashrae yayınını da <a href="https://www.ashrae.org/file%20library/technical%20resources/covid-19/si_s20_ch29.pdf" target="_blank" rel="noopener">bu link</a> üzerinden okuyabilirsiniz.</p>
+
+      <p>Davlumbaz gövdesi 0,6 mm galvaniz sac üzeri fırın boyalı veya çeşitli renk ve desende suntalamdır. 90 cm davlumbazımızda tek devirli 650 m3/h debide sesiz aksiyel fan, 60 cm davlumbazımızda 400 m3/h debide sessiz aksiyel fan kullanılmıştır.</p>
+
+      <p>Elektrostatik filtrelerimiz alüminyumdur. Defalarca yıkanarak kullanabilirsiniz.</p>
+
+      <p>Endüstriyel modellerimizde gövde paslanmaz çeliktir. Amacına uygun olarak geniş filtre yüzeyi ve yüksek hava debisine sahiptir.</p>
+
+      <p><a href="https://www.fairmekanik.com/wp-content/uploads/2024/03/Davlumbaz-Endustriyel.pdf" target="_blank" rel="noopener">Endüstriyel davlumbaz kataloğumuz için tıklayınız.</a></p>
+
+      <p><a href="https://www.fairmekanik.com/wp-content/uploads/2024/12/Davlumbaz-90x50-Tipi.pdf" target="_blank" rel="noopener">Ev tipi bacasız davlumbaz kataloğumuz için tıklayınız.</a></p>
+    </article>
+
+    
+    <section class="section">
+      <h2>Fotoğraf Galerisi</h2>
+      <div class="masonry" id="bdMasonry">
+        
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/60-cm-2.jpeg" alt="60 cm bacasız davlumbaz"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/90-cm-2.jpeg" alt="90 cm bacasız davlumbaz"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/20240208_140236-islenmis-scaled.jpg" alt="Montaj sonrası 1"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/20240208_140306-islenmis-2-scaled.jpg" alt="Montaj sonrası 2"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/20240307_164352-scaled.jpg" alt="Kullanım örneği"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/bacasiz-davlumbaz-scaled.jpg" alt="Davlumbaz genel görünüm 1"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/bacasiz-davlumbaz2-scaled.jpg" alt="Davlumbaz genel görünüm 2"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/Elektrostatik-Filtreli-davlumbaz.jpeg" alt="Elektrostatik filtre detay"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/Filtreli-Davlumbaz-1.jpg" alt="Filtreli davlumbaz 1"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/Filtreli-davlumbaz-2-scaled.jpg" alt="Filtreli davlumbaz 2"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/Filtreli-davlumbaz-scaled.jpg" alt="Filtreli davlumbaz 3"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/IMG_20240316_123750-scaled.jpg" alt="Detay 1"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/IMG_20240509_173918-scaled.jpg" alt="Detay 2"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/IMG_20240509_173956-scaled.jpg" alt="Detay 3"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/IMG_20240916_131820-scaled.jpg" alt="Detay 4"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/IMG_20240916_134909-scaled.jpg" alt="Detay 5"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/IMG_20240916_134916-scaled.jpg" alt="Detay 6"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/IMG_20241127_091426-scaled.jpg" alt="Detay 7"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/WhatsApp-Image-2023-07-27-at-19.24.49-1.jpeg" alt="Saha foto 1"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/WhatsApp-Image-2023-07-27-at-19.24.49-2.jpeg" alt="Saha foto 2"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/WhatsApp-Image-2023-07-27-at-19.24.49-4.jpeg" alt="Saha foto 3"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/WhatsApp-Image-2023-07-27-at-19.24.49-7.jpeg" alt="Saha foto 4"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/WhatsApp-Image-2024-02-05-at-16.20.12.jpeg" alt="Saha foto 5"></figure>
+        <figure><img class="zoomable" loading="lazy" decoding="async" src="~/img/BacasizDav/WhatsApp-Image-2024-11-29-at-11.48.45.jpeg" alt="Saha foto 6"></figure>
+      </div>
+    </section>
+
+  </div>
+</section>
+
+
+<dialog id="bdLightbox" class="lb">
+  <button type="button" class="lb-x" aria-label="Kapat">×</button>
+  <img id="lbImg" alt="">
+</dialog>
+
+@section Scripts{
+<script>
+(() => {
+  
+  const dlg  = document.getElementById('bdLightbox');
+  const img  = document.getElementById('lbImg');
+  document.querySelectorAll('.zoomable').forEach(el=>{
+    el.addEventListener('click', ()=>{ img.src = el.currentSrc || el.src; img.alt = el.alt||""; dlg.showModal(); });
+  });
+  dlg.querySelector('.lb-x').addEventListener('click', ()=>dlg.close());
+  dlg.addEventListener('click', (e)=>{ if(e.target===dlg) dlg.close(); });
+})();
+</script>
+}

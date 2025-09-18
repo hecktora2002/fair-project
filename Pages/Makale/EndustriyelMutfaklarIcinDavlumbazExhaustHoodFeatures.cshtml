@@ -1,0 +1,257 @@
+
+@page "/makale/endustriyel-mutfaklar-icin-davlumbaz-exhaust-hood-features"
+@{
+    ViewData["Title"] = "Endüstriyel Mutfaklar İçin Davlumbaz – Exhaust Hood Features for Industrial Kitchens";
+}
+
+@section Styles{
+<style>
+
+.article{
+  --ink:#0f172a; --muted:#475569; --line:#e5e7eb; --paper:#fff; --bg:#f8fafc;
+  --accent:#44D62C; --radius:16px; --shadow:0 16px 38px rgba(2,6,23,.08);
+  color:var(--ink); background:#fbfdff;
+  padding:28px 0 44px;
+}
+.article .ct{max-width:1100px;margin:auto;padding:0 22px}
+
+
+.head{margin:2px 0 18px}
+.kicker{display:inline-block;color:#0f172a;opacity:.85;font-weight:800;letter-spacing:.3px;margin-bottom:6px}
+.head h1{
+  margin:0;font-weight:900;letter-spacing:.2px;line-height:1.12;
+  font-size:clamp(26px,2.8vw,38px)
+}
+.underline{height:3px;width:110px;border-radius:999px;background:var(--accent);margin:10px 0 0}
+
+
+.summary{
+  margin:22px 0 8px; display:grid; gap:16px;
+  grid-template-columns: 1fr 1fr;
+}
+@@media (max-width: 880px){ .summary{ grid-template-columns:1fr; } }
+.card{
+  background:var(--paper); border:1px solid var(--line); border-radius:14px; padding:16px 18px; box-shadow:var(--shadow)
+}
+.card h3{margin:2px 0 8px;font-size:1.02rem;letter-spacing:.2px}
+.card p{margin:0 0 10px; line-height:1.7; color:#1f2937}
+
+
+.section h2{
+  margin:26px 0 10px; font-size:clamp(20px,1.2vw,24px); line-height:1.25; font-weight:800;
+}
+.section p{margin:0 0 12px; line-height:1.75; font-size:clamp(15px,.28vw + .95rem,18px); color:#1f2937}
+.section ul{margin:8px 0 16px 18px}
+.section li{margin:6px 0; line-height:1.7}
+
+
+a.accent{ color:#0c7c00; text-decoration:none; border-bottom:2px solid rgba(68,214,44,.35); padding-bottom:1px }
+a.accent:hover{ opacity:.9; border-color:rgba(68,214,44,.6) }
+
+
+.figure{
+  margin:16px 0 8px; background:var(--paper); border:1px solid var(--line); border-radius:14px; overflow:hidden; box-shadow:var(--shadow)
+}
+.figure a{display:block}
+.figure .ph{aspect-ratio:16/10; background:#f3f6fa; overflow:hidden}
+.figure img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1);transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+.figure:hover img{transform:scale(1.02)}
+.figcap{padding:10px 12px; font-size:.96rem; color:#334155; border-top:1px solid var(--line)}
+
+
+.lb{border:none;padding:0;background:transparent}
+.lb::backdrop{background:rgba(0,0,0,.6);backdrop-filter:saturate(120%) blur(2px)}
+.lb-wrap{ position:relative; display:grid; place-items:center; min-width:min(92vw,1000px); min-height:60vh; padding:10px 10px 16px; }
+.lb-img{ max-width:92vw; max-height:82vh; border-radius:14px; box-shadow:0 18px 44px rgba(0,0,0,.38); opacity:0; transform:translateY(6px) scale(.995); transition:opacity .28s ease, transform .28s ease; }
+.lb.show .lb-img{ opacity:1; transform:none; }
+.lb-btn{ position:absolute; top:50%; transform:translateY(-50%); width:46px;height:46px;border:none;border-radius:999px;background:#fff;color:#111; box-shadow:0 8px 18px rgba(0,0,0,.25); cursor:pointer; display:grid; place-items:center; font-size:22px }
+.lb-prev{ left:10px } .lb-next{ right:10px }
+.lb-close{ position:absolute; top:14px; right:14px; width:40px; height:40px; border:none; border-radius:999px; background:#fff; color:#111; font-size:22px; box-shadow:0 6px 14px rgba(0,0,0,.22); cursor:pointer; }
+
+
+.reveal{opacity:0;transform:translateY(10px);animation:fadeUp .55s cubic-bezier(.22,.61,.36,1) forwards;animation-delay:var(--delay,0ms)}
+@@keyframes fadeUp{ to{ opacity:1; transform:none } }
+@@media (prefers-reduced-motion: reduce){ .reveal{animation:none;opacity:1;transform:none} }
+</style>
+}
+
+<section class="article">
+  <div class="ct">
+    <header class="head reveal" style="--delay:0ms">
+      <span class="kicker">Makale</span>
+      <h1>Endüstriyel Mutfaklar İçin Davlumbaz – Exhaust Hood Features for Industrial Kitchens</h1>
+      <div class="underline"></div>
+    </header>
+
+    
+    <div class="summary reveal" style="--delay:80ms">
+      <div class="card">
+        <h3>Özet</h3>
+        <p>Başarılı bir restoran tasarımı içerisindeki ana gereksinimlerinden birisi de sağlıklı bir havalandırma sistemidir. Restoran havalandırma sistemlerinde en büyük yük ise davlumbaz egzozlarından gelmektedir. Tasarımın başından uygulamanın sonuna kadar projenin içinde olan, farklı disiplinleri koordine eden ve yatırımcıyı yönlendiren mühendislerin davlumbaz seçimi ve yerleşimi konusunda da sorumluluğu büyüktür. Bu yazı davlumbaz seçimi ve yerleşimi konusunda uluslararası kaynaklardan derlenmiş pratik bir özettir.</p>
+      </div>
+      <div class="card">
+        <h3>Abstract</h3>
+        <p>One of the main requirements in the design of a successful restaurant is a healthy ventilation system. The maximum load in the restaurant comes from the hood exhaust ventilation system. The engineer who is in the project from the beginning of design to end of applications and who is coordinating different disciplines and directing the investor has an important responsibility for the selection and placement of hoods. Our article is a practical summary compiled from international standards and guidelines on the hood selection and placement.</p>
+      </div>
+    </div>
+
+    
+    <section class="section reveal" style="--delay:120ms">
+      <h2>Giriş</h2>
+      <p>Bir restoranın salon kısmında konforlu bir ortam yaratabilmek için öncelikle mutfağın havalandırmasının iyi çözülmüş olması gereklidir. Mutfak havalandırmasının ilk ve en önemli ekipmanları kuşkusuz davlumbazlardır. İyi seçilmiş ve yerleştirilmiş bir davlumbaz pişirme sonucu çıkan dumanın dışarı kaçışını engelleyecek, problem kontrol altında kalacaktır. Duman davlumbazdan kaçtıktan sonra işler güçleşmiş demektir ve hiçbir mutfak havalandırması da bu varsayım üzerine tasarlanmaz. Davlumbazdan sonra egzoz kanal hattına en kısa ve uygun yerde <a class="accent" href="/UrunDetay/otomatik-yikamali-elektrostatik-filtre">otomatik yıkamalı elektrostatik filtre</a> kullanmak egzoz kanallarını, karbon filtreyi ve fanı koruyacaktır.</p>
+    </section>
+
+    
+    <section class="section reveal" style="--delay:160ms">
+      <h2>Yangın Güvenliği</h2>
+      <p>Davlumbazları ilk olarak yangın güvenliği açısından ele alırsak güvenilir kaynak olarak NFPA 96’yı kullanmak en uygunudur. Ülkemizdeki uygulamalarda bu standarda göre genellikle doğru yapılan konulardan bahsedilmeyecektir. NFPA 96’ya göre ülkemizde gözden kaçan noktalar ise:</p>
+      <ul>
+        <li>Davlumbaz ile yanıcı bina malzemeleri arasında en az 46 cm mesafe bırakılmalıdır. Gereklilik halinde bu mesafenin azaltılması bazı şartlara bağlıdır.</li>
+        <li>Yangın açısından pişirme yüzeyi ile davlumbaz filtreleri arasındaki mesafe ne kadar yüksek olursa o kadar iyidir. Olabilecek en kısa mesafe 46 cm’dir. Odun kömürü veya lavataş kullanılan mangallarda bu mesafe en az 122 cm olmalıdır. “Aşağı indirilmiş kapalı kutu” mangal davlumbazı uygulamaları yanlıştır ve yangın riskini artırır.</li>
+        <li>Davlumbaz filtreleri yatay ile 45°’den daha az açıyla yerleştirilmemelidir.</li>
+        <li>Davlumbaza yakın yerleştirilen otomatik yıkamalı elektrostatik filtre, sonrası kanalları temiz tutarak yangın riskini azaltır.</li>
+      </ul>
+    </section>
+
+    
+    <section class="section reveal" style="--delay:200ms">
+      <h2>Davlumbaz Altı Ekipman Yerleşimi</h2>
+      <p>Bir davlumbazın efektif olabilmesi için yapısı ve ölçüsünden önce altında bulunan pişirme gruplarının yerleşimi önemlidir. Pişirici grubun ısıl kapasitesi ne kadar yüksek ve ısı kaynağı ne kadar kontrolsüzse egzoz debisi ihtiyacı da o kadar yüksektir. Bu prensibe göre sıralama:</p>
+      <ul>
+        <li>Mangal ve lavataş benzeri pişiriciler: <strong>ekstra ağır yük</strong></li>
+        <li>Plate ızgara, açık alevli ocaklar, vok ocaklar: <strong>ağır yük</strong></li>
+        <li>Isıtıcı ocaklar, fritözler, makarna ocakları, konveyör fırınlar: <strong>orta yük</strong></li>
+        <li>Fırın, benmari ve diğer ısıtıcılar: <strong>hafif yük</strong></li>
+      </ul>
+      <p>Ağır yüklerin davlumbazın orta kısmına, hafif yüklerin kenarlara yerleştirilmesi performansı belirgin iyileştirir. 3 m’lik duvar tipi bir davlumbaz için yapılan çalışmanın sonucu (Şekil 1) bunu gösterir.</p>
+
+      <figure class="figure">
+        <a href="~/img/Makale/Figur-1.jpg" onclick="return openLb(0,this.href,'Şekil 1 – Ekipman yerleşimi ve egzoz ihtiyacı')">
+          <div class="ph"><img src="~/img/Makale/Figur-1.jpg" alt="Şekil 1 – Ekipman yerleşimi ve egzoz ihtiyacı" loading="lazy" decoding="async"></div>
+        </a>
+        <figcaption class="figcap">Şekil 1 – Ekipman yerleşimi ve egzoz ihtiyacı.</figcaption>
+      </figure>
+    </section>
+
+    
+    <section class="section reveal" style="--delay:240ms">
+      <h2>Davlumbaz Arkası Açıklık</h2>
+      <p>Pişirme gruplarıyla duvar arasında boşluk kalması davlumbaz performansını olumsuz etkiler. Doğalgaz boruları vb. nedeniyle ekipman duvardan ayrılıyorsa bu boşluk uygun şekilde kapatılmalıdır. Aksi halde egzozun bir kısmı arkadan emilir, ön yüz akışı zayıflar. 3 m duvar tipi davlumbaz için çalışmanın sonuçları (Şekil 2) gösterilmiştir.</p>
+
+      <figure class="figure">
+        <a href="~/img/Makale/Figur-2-600x386.jpg" onclick="return openLb(1,this.href,'Şekil 2 – Arka boşluk etkisi')">
+          <div class="ph"><img src="~/img/Makale/Figur-2-600x386.jpg" alt="Şekil 2 – Arka boşluk etkisi" loading="lazy" decoding="async"></div>
+        </a>
+        <figcaption class="figcap">Şekil 2 – Duvar ile pişirme grupları arasındaki boşluğun etkisi.</figcaption>
+      </figure>
+    </section>
+
+    
+    <section class="section reveal" style="--delay:280ms">
+      <h2>Davlumbaz Yan Kapamaları</h2>
+      <p>Yan kapamalar davlumbaz ön yüzündeki hava akışını hızlandırır ve mutfak içi hava akımlarının dumanı süpürmesini azaltır. 3 m’lik duvar tipi davlumbaz için farklı ölçülerde kapama çalışmaları (Şekil 3) olumlu sonuçlar vermiştir. (Şekilde ölçüler 45° açıyla yapılan kapamanın kenar ölçüleridir.)</p>
+      <p>ASHRAE içinde doğrudan debi düşümü bilgisi yok; bazı firmalar hesap metodolojilerinde %10’a varan düşüşleri kabul eder.</p>
+
+      <figure class="figure">
+        <a href="~/img/Makale/Figur-3-600x380.jpg" onclick="return openLb(2,this.href,'Şekil 3 – Yan kapama etkisi')">
+          <div class="ph"><img src="~/img/Makale/Figur-3-600x380.jpg" alt="Şekil 3 – Yan kapama etkisi" loading="lazy" decoding="async"></div>
+        </a>
+        <figcaption class="figcap">Şekil 3 – Yan kapamalarla egzoz ihtiyacı ilişkisi.</figcaption>
+      </figure>
+    </section>
+
+    
+    <section class="section reveal" style="--delay:320ms">
+      <h2>Davlumbaz Taşmaları</h2>
+      <p>Davlumbazın pişirici gruplar hizasından taşma miktarı performansı etkiler. ASHRAE ve International Mechanical Code debi hesabında davlumbaz uzunluğunu baz alır, taşımaya göre debi düşümü vermez. Onaylı/onaysız davlumbaz ayrımı vardır. Pratikte <strong>taşma en az 15 cm</strong> olmalı, mümkünse <strong>30 cm</strong> hedeflenmelidir. Taşmaya güvenip ekipmanı duvardan öne çekmek ise olumsuz sonuç verir.</p>
+    </section>
+
+    
+    <section class="section reveal" style="--delay:360ms">
+      <h2>Davlumbaz Gövdesi Ölçü ve Açıları</h2>
+      <p>NFPA 96’ya göre filtrelerin yatayla 45°’den büyük açıda olması gerekir. Diğer yüzeylerde de 45°’ten daha dik eğimler (AS 1668.2 – 2002 dayanaklı firma şartnamesi) yoğuşan yağ/suyun damlamasını önler, kenar oluklarına yönlendirir ve temizliği kolaylaştırır. Davlumbaz iç derinliği <strong>en az 60 cm</strong> olmalıdır; 60→90 cm derinlik artışı performansı belirgin iyileştirir.</p>
+    </section>
+
+    
+    <section class="section reveal" style="--delay:400ms">
+      <h2>Davlumbaz Asma Yüksekliği</h2>
+      <p>Teorik olarak yükseklik arttıkça uygun taze hava düzeni varsa performans korunabilir; ancak pratikte mutfak içi akımlar kaçınılmazdır. Bu nedenle NFPA 96’daki mesafe sınırlarına uyarak davlumbazları <strong>mümkün olduğunca aşağı</strong> asmaktan yanayız.</p>
+    </section>
+
+    
+    <section class="section reveal" style="--delay:440ms">
+      <h2>Yangın Güvenliği Açısından Önemli Hatırlatma</h2>
+      <p>Egzoz debisini “düşürmek” hedef değil; standartlardaki debilerle en iyi performansı almak esastır. Aksi halde davlumbaz/kanal içi sıcaklıklar yükselir. Yemek yağı buharlarının 280–365 °C aralığında tutuşabildiği unutulmamalıdır. Kanal sıcaklık sensörü + frekans konvertörü uygulamaları etkindir; ancak radyasyonla yüzey sıcaklıklarının daha da yükselebileceği akılda tutulmalıdır.</p>
+    </section>
+
+    
+    <section class="section reveal" style="--delay:480ms">
+      <h2>Sonuçlar</h2>
+      <ul>
+        <li>Ağır yükler (mangal vb.) davlumbazın <strong>orta</strong> kısmına, hafif yükler <strong>kenarlara</strong> yerleştirilmelidir.</li>
+        <li>Ekipmanlar duvara <strong>yaklaştırılmalı</strong>, arka boşluk bırakılmamalıdır.</li>
+        <li>Davlumbaz en az <strong>15 cm</strong>, idealde <strong>30 cm</strong> taşmalıdır.</li>
+        <li><strong>Yan kapamalar</strong> kullanılmalıdır.</li>
+        <li>Davlumbazlar, yangın riski yaratmayacak biçimde pişirme gruplarına <strong>yaklaştırılabilir</strong>.</li>
+        <li>İç derinlik <strong>≥ 60 cm</strong> olmalıdır.</li>
+        <li>Güvenilir kaynaklardaki egzoz debilerine uyulmalıdır. MTMD yayını olan İngiliz <a class="accent" href="https://www.mtmd.org.tr/mtmd-yayinlari.asp?kategori=Kitap" target="_blank" rel="noopener">DW/172</a> güzel bir başvuru kaynağıdır.</li>
+        <li><strong>Otomatik yıkamalı elektrostatik filtre</strong> kullanımının faydalarını tekrar vurguluyoruz.</li>
+      </ul>
+    </section>
+
+    
+    <section class="section reveal" style="--delay:520ms">
+      <h2>Kaynaklar</h2>
+      <ol>
+        <li>ASHRAE 2007 Handbook, HVAC Applications</li>
+        <li>NFPA 96</li>
+        <li>Greenheck, Kitchen Ventilation Application and Design Guide</li>
+        <li>Mechanical Exhaust Ventilation Specifications for Food Premises, Geelong Co.</li>
+        <li>Foodservice Consultants Society International North America, Commercial Kitchen</li>
+        <li>Ventilation Best Practice Design and Specifications Guideline, 2006 Larkin Ind., Installation and Maintenance Manual</li>
+      </ol>
+    </section>
+  </div>
+</section>
+
+
+<dialog id="lb" class="lb" aria-label="Görsel">
+  <div class="lb-wrap">
+    <button type="button" class="lb-close" aria-label="Kapat" onclick="closeLb()">×</button>
+    <button type="button" class="lb-btn lb-prev" aria-label="Önceki" onclick="navLb(-1)">‹</button>
+    <img id="lbImg" class="lb-img" alt="">
+    <button type="button" class="lb-btn lb-next" aria-label="Sonraki" onclick="navLb(1)">›</button>
+  </div>
+</dialog>
+
+@section Scripts{
+<script>
+
+const imgs = [
+  {src:'/img/Makale/Figur-1.jpg', cap:'Şekil 1 – Ekipman yerleşimi ve egzoz ihtiyacı'},
+  {src:'/img/Makale/Figur-2-600x386.jpg', cap:'Şekil 2 – Arka boşluk etkisi'},
+  {src:'/img/Makale/Figur-3-600x380.jpg', cap:'Şekil 3 – Yan kapama etkisi'}
+];
+let i = 0;
+const dlg = document.getElementById('lb');
+const imgel = document.getElementById('lbImg');
+
+function render(){ imgel.src = imgs[i].src; imgel.alt = imgs[i].cap; dlg.classList.add('show'); }
+function openLb(index, href, caption){
+  i = index;
+  if (href) imgs[index].src = href;
+  if (caption) imgs[index].cap = caption;
+  dlg.showModal(); render(); return false;
+}
+function closeLb(){ dlg.close(); }
+function navLb(step){ i=(i+step+imgs.length)%imgs.length; render(); }
+
+dlg.addEventListener('click', e => { if(e.target === dlg) closeLb(); });
+window.addEventListener('keydown', e => {
+  if(!dlg.open) return;
+  if(e.key==='Escape') closeLb();
+  if(e.key==='ArrowRight') navLb(1);
+  if(e.key==='ArrowLeft') navLb(-1);
+});
+</script>
+}

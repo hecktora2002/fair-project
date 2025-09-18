@@ -1,0 +1,363 @@
+@page "/makale/elektrostatik-filtre-uygulamalari"
+@{
+    ViewData["Title"] = "Elektrostatik Filtre Uygulamaları";
+}
+
+@section Styles{
+<style>
+
+.article{--ink:#0f172a;--muted:#475569;--line:#e5e7eb;--paper:#fff;--accent:#44D62C;--radius:16px;--shadow:0 16px 38px rgba(2,6,23,.08);color:var(--ink);background:linear-gradient(180deg,#fbfdff 0%,#f6faf7 60%,#fbfdff 100%);padding:28px 0 44px}
+.article .ct{max-width:1120px;margin:auto;padding:0 22px}
+.head{margin:4px 0 20px}
+.kicker{display:inline-block;color:#0f172a;opacity:.85;font-weight:800;letter-spacing:.35px;margin-bottom:6px}
+.head h1{margin:0;font-weight:900;letter-spacing:.2px;line-height:1.12;font-size:clamp(26px,2.6vw,38px)}
+.underline{height:3px;width:120px;border-radius:999px;background:var(--accent);margin-top:10px}
+
+
+.section{margin:22px 0 28px}
+.section h2{margin:0 0 12px;font-size:clamp(20px,2.1vw,26px)}
+.section h3{margin:10px 0 8px;font-size:clamp(17px,1.6vw,21px)}
+.section p{margin:0 0 12px;line-height:1.75;font-size:clamp(15px,.28vw + .95rem,18px);color:#1f2937}
+.section .muted{color:var(--muted)}
+.section a{color:#0f172a;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1.5px}
+a.accent{color:var(--accent);font-weight:800;text-decoration:none;border-bottom:2px solid rgba(68,214,44,.25);padding-bottom:1px}
+a.accent:hover{opacity:.9}
+
+
+.figure{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);margin:12px 0}
+.figure .ph{aspect-ratio:16/10;background:#f3f6fa}
+.figure img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1);transition:transform .45s cubic-bezier(.22,.61,.36,1)}
+.figure a[data-lb]:hover img{transform:scale(1.02)}
+.figcap{padding:10px 12px;border-top:1px solid var(--line);font-size:.95rem;color:#334155}
+
+
+.split{display:grid;gap:18px;align-items:center;margin:18px 0 24px;grid-template-columns: 1.03fr .97fr}
+.split.alt{grid-template-columns: .97fr 1.03fr}
+@@media (max-width: 940px){ .split,.split.alt{grid-template-columns:1fr} }
+
+
+.lb{border:none;padding:0;background:transparent}
+.lb::backdrop{background:rgba(0,0,0,.6);backdrop-filter:saturate(120%) blur(2px)}
+.lb-wrap{position:relative;display:grid;place-items:center;min-width:min(92vw,1000px);min-height:60vh;padding:10px 10px 16px}
+.lb-img{max-width:92vw;max-height:82vh;border-radius:14px;box-shadow:0 18px 44px rgba(0,0,0,.38);opacity:0;transform:translateX(var(--tx,0)) scale(.995);transition:opacity .28s ease,transform .28s ease}
+.lb.show .lb-img{opacity:1;transform:none}
+.lb-cap{margin-top:10px;color:#fff;text-align:center;font-weight:700;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.lb-idx{margin-top:4px;color:#e6e9ee;font-size:.9rem;text-align:center}
+.lb-btn{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border:none;border-radius:999px;background:#fff;color:#111;box-shadow:0 8px 18px rgba(0,0,0,.25);cursor:pointer;display:grid;place-items:center;font-size:22px}
+.lb-prev{left:10px} .lb-next{right:10px}
+.lb-close{position:absolute;top:16px;right:16px;width:42px;height:42px;border:none;border-radius:999px;background:#fff;color:#111;font-size:22px;box-shadow:0 6px 14px rgba(0,0,0,.22);cursor:pointer}
+
+
+.reveal{opacity:0;transform:translateY(10px);animation:fadeUp .55s cubic-bezier(.22,.61,.36,1) forwards;animation-delay:var(--delay,0ms)}
+@@keyframes fadeUp{to{opacity:1;transform:none}}
+@@media (prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}}
+</style>
+}
+
+<section class="article">
+  <div class="ct">
+
+    <header class="head reveal" style="--delay:0ms">
+      <span class="kicker">Makale</span>
+      <h1>Elektrostatik Filtre Uygulamaları</h1>
+      <div class="underline"></div>
+    </header>
+
+    
+    <div class="section reveal" style="--delay:80ms">
+   <p><a class="accent" href="/UrunDetay/elektrostatik-filtre">Elektrostatik filtreler</a> uygulamaları koku azaltma, duman ve yağ buharını yok etme amaçlıdır.</p>
+<p>Seçimini ve uygulamasını daha iyi anlamak için tutulması hedeflenen partikülleri tanımakta fayda var.</p>
+<p>Koku, maddelerin uçuculuğu ile ortaya çıkan parçacık veya moleküllerden kaynaklanır. Bir uçuculuk, bir buharlaşma yoksa koku da yoktur diyebiliriz. Koku için uçucuların molekül boyutunda olması yeterlidir.</p>
+
+    </div>
+
+    
+    <div class="section reveal" style="--delay:110ms">
+      <div class="figure">
+        <a href="https://uk-air.defra.gov.uk/library/assets/documents/reports/aqeg/ch2.pdf" target="_blank" rel="noopener">
+          <div class="ph">
+            <img src="~/img/Makale/Partikul-Boyutlari-1024x561.jpg" alt="Partikül boyutları karşılaştırma grafiği (DEFRA)" loading="lazy" decoding="async">
+          </div>
+        </a>
+        <div class="figcap">Partikül boyutları – kaynağa gitmek için görsele tıklayın (DEFRA).</div>
+      </div>
+      <p>Duman, yağ buharı, partikül dediğimizde yukarıdaki tablodan da görüleceği gibi uçucuların boyutu 0,001 µ seviyelerinden başlamaktadır. İnsan gözünün görebileceği boyut bu tabloda 30 µ gibi verilmiş olsa da konsantrasyona bağlı olarak 0,1 µ çapındaki partikülleri bile insan gözü görebilir. Sigara dumanı ortalama boyutu 0,1 µ olmasına rağmen hepimiz görebiliyoruz.</p>
+      <p>Tablodan görüleceği üzere moleküllerin boyutları 0,001 µ dan daha küçüktür.</p>
+      <p>Bizlerin elektrostatik filtre kullanarak tutmayı hedeflediğimiz duman ve yağ buharı 0,01 – 1 µ arasındadır.</p>
+    </div>
+
+    
+    <div class="section reveal" style="--delay:130ms">
+      <div class="figure">
+        <a href="~/img/Makale/Ashrae-Elektrostatik-filtre-tablosu-768x509.jpg" data-lb>
+          <div class="ph">
+            <img src="~/img/Makale/Ashrae-Elektrostatik-filtre-tablosu-768x509.jpg" alt="ASHRAE – elektrostatik filtre verimleri" loading="lazy" decoding="async">
+          </div>
+        </a>
+      </div>
+
+      <p>Kütle olarak değerlendirildiğinde, egzozun büyük miktarı büyük çaplı partiküllerden oluşur ve tutulmaları küçük partiküllere göre daha kolaydır. Mutfak egzozu uygulamalarında da durum aynıdır.</p>
+
+      <p>Buraya bir not düşmek gerekir. Partikül boyutlarının gösterildiği ilk tabloda duman ve yağ buharının partikül boyutları 1 µ ve aşağısı olarak verilmiş. İkinci tabloda da sulu filtrelerin verimleri en iyi ihtimalle 2 µ olarak verilmiş. Yani sulu filtreler elektrostatik filtre öncesine konularak 10 µ veya daha büyük partküllerin tutulmasıyla elektrostatik filtrenin bakım aralıklarını uzatabilirler ama tek başlarına mutfak egzoz veya odun fırını uygulamalarında bir çözüm olamazlar. Sulu filtrelerin elektrostatik filtre önünde kullanılmasına aşağıdaki başlıklarda döneceğiz.</p>
+
+      <p>Ashare de yer alan, aşağıda verilmiş,  başka bir tabloya baktığımızda egzoz içinde bulunan atıkların büyük oranı buhar değil partiküldür.  Verim değerlendirirken yalnızca toplam kütle değil, EN ISO 16890 yaklaşımıyla partikül boyut sınıflarına göre verim ifade edilmelidir.</p>
+    </div>
+
+    
+    <div class="section reveal" style="--delay:150ms">
+      <div class="figure">
+        <a href="~/img/Makale/Asrae-egzoz-partikul-oranlari-1024x561.jpg" data-lb>
+          <div class="ph">
+            <img src="~/img/Makale/Asrae-egzoz-partikul-oranlari-1024x561.jpg" alt="Egzoz içinde partikül vs buhar oranları" loading="lazy" decoding="async">
+          </div>
+        </a>
+      </div>
+    </div>
+
+    
+    <div class="section reveal" style="--delay:170ms">
+      <h2>Endüstride Kullanım ve Isı Geri Kazanımı</h2>
+      <p>Başlıca uygulamalar: restoran davlumbaz egzozları, yağ/tekstil tesisleri, kaynak dumanı, plastik proseslerinde yağ ve duman tutma vb. Şikâyetlerin azaltılması ve mevzuat sınırlarında kalmanın yanında, egzoz havası sıcak olduğundan ısı geri kazanım yatırımı oldukça verimlidir. Otomatik yıkama ile filtre verimi yüksek tutulduğunda ısı geri kazanım yüzeyleri uzun süre temiz kalır.</p>
+      <p>Elektrostatik filtre kanalları kirletmediği için yangın riskini azaltır; ancak üzerinde yağ biriktirdiğinden düzenli temizlik şarttır. NFPA 96’ya göre en geç haftada bir yıkama yapılmalıdır. Otomatik yıkama ve otomasyon bu nedenle önerilir.</p>
+    </div>
+
+    
+    <div class="section reveal" style="--delay:190ms">
+      <p>Bu nedenle elektrostatik filtre veriminden bahsederken aslında kütle olarak bahsetmekten daha doğrusu EN-ISO 16890 standardının tarif ettiği gibi partikül büyüklüklerine göre ayrı ayrı verimlerden bahsetmek gerekli. 0,3 µ na kadar olan partiküllerin %90 nını tutuyor şeklinde verim vermek çok sağlıklı değildir.</p>
+      <p>Yukarıdaki grafiklerden görüleceği üzere en problemli uygulamalar olan katı yakıtla mangal ve Çin mutfağı vok ocak uygulamalarında egzoz içerisinde partikül olarak kalan atıklar kütle olarak yüksek orandadır ve tutulmaları göreceli olarak daha kolaydır. Gerçek verimden bahsediyorsak bizim asıl hedefimiz buhar halindeki atıklar olmalıdır. Bu nedenle ISO16890 standardında olduğu gibi filtre veriminde partikül boyutlarına göre ayrıma gidilmelidir.</p>
+      <p>Yukarıdaki tablolardan görüleceği üzere gözle görünen partikülleri tutmak konusunda elektrostatik filtreler çok uygun çözüm olmakla birlikte koku giderimi tarafına baktığımızda moleküler boyutta elektrostatik filtre bir görev yapamayacağından dolayı moleküler boyutta koku yaratan uçucular için aktif karbon filtre kullanmamız gereklidir.</p>
+      <p>Elektrostatik filtreleri 0,1 µ a kadar boyutlardaki partiküllerin tutulmasında kullanabiliriz. Bu da duman ve yağ buharı tutmakta kullanabiliriz demek oluyor.</p>
+      <p>Endüstride uygulamalar mutfak davlumbaz egzozları, yağ fabrikalarının egzozları, tekstil fabrikalarının egzozları, kaynak dumanı egzozu, plastik enjeksiyon ve çekme fabrikalarında plastik ve yağ buharı tutmak vb uygulamalarda kullanılabilir.</p>
+      <p>Bu uygulamalar gerek çevre bakanlığının şart koştuğu baca gazı emisyon limitlerinde kalmak gerekse etraftan gelen şikayetleri engellemek için yapılır. Bir AVM + Ofis veya lüks konut sitesi içerisinde yer alan restoranlar gibi.</p>
+      <p>Bu zorlamalar nedeniyle mecburiyetten uygulanmasının yanında, davlumbazlardan çıkan ve elektrostatik filtre ile temizlenen havanın sıcaklığının yüksek olması nedeniyle ısı geri kazanım uygulamaları da çok verimli olur. Elektrostatik filtre otomatik yıkamayla sürekli yüksek verimde tutulduğunda ısı geri kazanım hücreleri uzun süre temiz kalır. İlaveten talep bazlı fan hız kontrolü yapıldığında ısı geri kazanım yatırımı kendisini 2-3 yıl gibi sürelerde geri öder.</p>
+      <p>Elektrostatik filtre kullanımı kendisinden sonra gelen kanalların kirlenmesini önlediği için yangın riskini de azaltır. Fakat elektrostatik filtreler kendileri de egzoz içindeki yağı ve isi tutup biriktirdikleri için kendileri de ayrıca yangın riskini arttırırlar. İmalatçı kataloglarında filtrenin yıkama periyodu 1 ay diye yazılmasına rağmen NFPA96 elektrostatik filtrelerin hangi uygulamada kullanılırsa kullanılsın en az haftada bir kere kabini dahil yıkanmasını şart koşmaktadır.</p>
+    </div>
+
+    
+    <div class="section reveal" style="--delay:210ms">
+      <h2>Elektrostatik Filtre Nasıl Çalışır? Veriminde Neler Önemlidir?</h2>
+      <div class="split">
+        <div class="figure">
+          <a href="~/img/Makale/Elektrostatik-filtre-prensibi.gif" data-lb>
+            <div class="ph">
+              <img src="~/img/Makale/Elektrostatik-filtre-prensibi.gif" alt="Elektrostatik filtrenin çalışma prensibi" loading="lazy" decoding="async">
+            </div>
+          </a>
+        </div>
+        <div>
+          <p>Elektrostatik filtre hepimizin ilkokulda yaptığı, tükenmez kalemi saçımıza sürerek kağıt parçacıklarını çektirdiğimiz deneydeki prensiple çalışır. Farkı şudur: Biz kağıt parçacıklarını elektrik yüklemiyorduk, sadece kalemi elektrik yüklüyorduk. Elektrostatik filtreler iyonizer kısmından hava geçerken içindeki partikülleri de elektrik yükler. Kollektör kısmında da bir plaka (+) elektrik, diğer plaka (–) elektrik yüklenerek iyonizerde yüklenmiş olan partiküllerin karşı elektik yüklü kollektör plakaları tarafından çekilmesine ilaveten aynı yüklü plakalar tarafından itilmesini de sağlar.</p>
+          <p>Elektrostatik filtrenin veriminde etkili olan parametreler a) İyonizer sayısı+uzunluğu, b) kollektör plaka yüzey alanı c) yüklenen voltajın yüksekliği ve kalitesi, d) filtre kesiti-hava geçiş hızı.</p>
+        </div>
+      </div>
+
+      <div class="split alt">
+        <div>
+          <p>İyonizer ve kollektörün fazla olmasının filtre verimine etkisinin olumlu olacağını açıklamaya gerek yok. Kollektör alanın geniş olmasının verim yanında ikinci bir faydası da verimin uzun süreli yüksek kalmasıdır. Geniş yüzeyli elektrostatik filtre daha çok miktarda atığı üzerinde toplayıp daha uzun süreli verim sağlar. Kollektör alanın geniş olması verimin yüksek olması yanında verimin uzun süreli olması için de gereklidir. İyonizer yapısında 2 çeşit çıkıyor karşımıza. Tel iyonizerler ve keskin uçlu metal iyonizerler. Keskin uçlu iyonizerler sadece keskin uçlarından korona deşarj yaptıkları için bu noktalarda yoğun bir korona deşarj yapmalarına rağmen tel iyonizerler kadar homojen bir iyonizasyon yapamaz. Keskin uçlarda yoğun olan korona deşarjın fazlası partikülleri yüklemek yanında ozon üretimine yol açar. Eser miktarda ozon üretimi faydalı olabilir fakat verilen gücün partikülleri yüklemek yerine ozon üretimine gitmesi istenmez.</p>
+          <p>Voltaja baktığımızda, DC voltajın kaliteli olması önemlidir. Bazı filtrelerin DC çıkışları tam doğrultulmamıştır. Bu filtrelerin verimi aynı voltaj seviyesindeki tam doğrultulmuş DC ile çalışan filtrelerden daha düşüktür. Negatif voltaj yüklemesi yapan filtre verimleri aynı voltajdaki pozitif yükleme yapan filtrelerden daha yüksektir. Negatif yükleme yapan filtreler daha yüksek oranda ozon üretirlerken daha az oranda NOx üretirler. Tel iyonizerle birlikte negatif yükleme yapmak verimle birlikte daha kontrollü bir ozon üretimi sağlar.</p>
+        </div>
+        <div class="figure">
+          <a href="~/img/Makale/ESP-kollektor.jpg" data-lb>
+            <div class="ph">
+              <img src="~/img/Makale/ESP-kollektor.jpg" alt="Elektrostatik filtre kollektör yüzeyi" loading="lazy" decoding="async">
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <p>Filtre kesitinin geniş olması üzerinden geçen havanın daha düşük hızda olmasını sağlayacağı için verimi yükseltir. Ashrae tablosunda görüldüğü üzere elektrostatik filtre geçiş hızı 3,5 m/s üst sınır olarak verilmişken bizim maksimum debide ulaştığımız geçiş hızımız 3,2 m/s civarında kalmaktadır. Burada çıkan doğal bir sonuç:  Aynı kesitte bir klima santrali yapısı içerisine elektrostatik filtreyi kendi kabini ile birlikte koymak kabinin kendisinden kaynaklanan kesit daralmaları nedeniyle kabinsiz, sadece elektrostatik filtre peteklerinin santral kesiti içerisine konulmasına oranla daha yüksek geçiş hızlarına ve gereksiz basınç kaybına sebep olmaktadır.</p>
+      <p>Buraya kadar bahsettiklerimiz bizim elektrostatik filtre verimi için tasarımda dikkat edebileceğimiz hususlardır. Elektrostatik filtre verimi sahadaki bazı parametrelerden de etkilenir: Üzerinden geçen havanın sıcaklığı ve nemi. Hava sıcaklığı arttıkça hem moleküler boyutta elektronların enerji seviyeleri artar hem de korona deşarj arttığı için filtre daha çok akım çeker ve voltaj düşer. Havanın nemi arttıkça da aynı etki söz konusudur. Korona deşarj artar ve voltaj düşer. Bu nedenle davlumbaz debisi hesabı önem kazanıyor. Bu konuya aşağıda değineceğiz.</p>
+    </div>
+
+    
+    <div class="section reveal" style="--delay:230ms">
+      <div class="split">
+        <div class="figure">
+          <a href="~/img/Makale/Kanatli-Dirsek.jpeg" data-lb>
+            <div class="ph">
+              <img src="~/img/Makale/Kanatli-Dirsek.jpeg" alt="Yönlendirici kanatlı dirsek örneği" loading="lazy" decoding="async">
+            </div>
+          </a>
+        </div>
+        <div>
+          <p>Uygulamada karşımıza çıkan bir diğer problem de havanın filtre üzerinden hızlı geçmesidir. Tasarım sırasında debiye göre filtre-santral kesiti seçilir. Fakat uygulamada hava santral içerisinde bir tarafa yığılmış olarak geçerse filtrenin bir kısmından yüksek debide hava geçer, filtre o kısmında düşük verimde çalışır. Diğer kısmından ise düşük hızda hava geçer ve filtre yüksek verimde çalışır. Fakat toplam verime baktığımızda filtre verimi düşmüş dramatik şekilde düşer. Bu nedenle cihaza kanal bağlantısına ve cihaz hava giriş yönlerine dikkat edilmesi gerekir. Öncelikle, alından giriş yapılıyorsa tüm cihaz yüzeyi açık olmalıdır. Giriş kanal kesiti ile cihaz kesiti aynı olmalıdır. Cihaz girişinden önce bir dirsek varsa ya dirsek çapının 2 katı kadar cihazdan önce düz parça olmalı, ya da dirsek içerisinde yönlendirici kanatlar olmalıdır (Resimde görüldüğü gibi). Cihazdan önce redüksiyon varsa bu redüksiyonun genişleme açısı 7°den yüksekse (ki kesin öyledir) redüksiyon içerisinde de yönlendirme kanatları olmalıdır. Yangın yönetmeliğimize göre mutfak davlumbaz egzoz hatlarında damper kullanılamaz. Bu nedenle cihaz girişine damper konulmaz. Uygulamadan dolayı cihaz girişi üstten veya yandan olacaksa cihaz giriş boğazı mümkün olduğunca geniş tutulmalıdır. Ayrıca cihaz girişi ile elektrostatik filtre arasında da mesafe bırakılmalıdır.  Bu mesafenin cihaz yüksekliğinin 2 katı olması gerektiğini akılda tutarak mümkün olan en uzun mesafeyi yaratılmalıdır.</p>
+        </div>
+      </div>
+
+      <p>Bir elektrostatik filtre 2,5 mt/s’den düşük hava geçiş hızında dışarıya gözle görünecek şekilde duman atıyorsa ya filtre kirlenmiştir ya da egzoz havası filtre üzerinden homojen geçmiyordur. Devreye alma sırasında filtreler temizken test yapılabilirse daha sağlıklı olur.</p>
+      <p>Bizim filtrelerimizin kesit ve kollektör alanları ve yüklediğimiz voltaj pazardaki ürünlerden daha yüksektir. Piyasa standardı olarak oturmuş olan kollektör başına 2.500 m3/h bir debi söz konusudur. Avrupa menşeili ürünlerle kollektör alanımız aynıdır, kesitimiz daha büyüktür ve voltajımız daha yüksektir. Bu nedenle gözle duman görünmesi için yukarıda bahsettiğimiz 2,5 mt/s hız (2.000 m3/h debi) tüm rakiplere göre daha garantili bir rakamdır.</p>
+      <p>Sizin kesitlerinize uygun cihaz içi filtre yerleşimleri daha önce excel dosyası olarak paylaşılmıştı. Bu excel dosyasında maksimum debi ve tavsiye edilen debi, filtre adet ve ölçüleri, filtre kollektör alanı, basınç kaybı bilgileri verilmiştir. 8 farklı boyda filtremiz var. Uygulamada seçilecek klima santrali kesitini maksimum oranda doldurabilmek için. Silindirik aktif karbon filtre seçimi yaptığınız zaman çıkacak olan kesite yerleşecek elektrostatik filtrenin geçiş hızı ve o debideki verimi yeterli olacaktır. Elektrostatik filtreleri direk klima santrali içerisine yerleştirdiğimiz için aynı klima santrali kesitinde daha verimli filtreler elde ediyoruz. Gene de santral seçimi yaptıktan sonra çıkan kesitimize elektrostatik filtreyi yerleştirirken excel dosyasından maksimum debiyi ve tavsiye edilen debiyi karşılaştırmanızda fayda var.</p>
+      <p>Son kullanıcı cihaz karşılaştırmalarını santral kesiti, kullanılan elektrostatik filtrenin kollektör alanı ve aktif karbonun ağırlığı kriterlerine göre yapmalıdır. Bu sayede teknik olarak uygun bir karşılaştırma yapmış olur.</p>
+    </div>
+
+    
+    <div class="section reveal" style="--delay:240ms">
+      <h2>Davlumbaz Debisi Hesaplanması</h2>
+      <p>Doğru davlumbaz debisi hesabı ekoloji ünitesi seçiminin en temel gerekliliğidir. Davlumbazlardan atılması gereken hava miktarı pişirici cihazların ısıl gücü ve yüzey sıcaklıklarıyla doğrudan ilgilidir. Pişirmenin elektrik, doğalgaz veya odun kömürü ile yapılması egzoz debisinde önemlidir.</p>
+      <p>Davlumbaz çeşidi, yerleşimi, pişirici grupların davlumbaz altındaki yerleşimi, mutfağa taze havanın nasıl verildiği egzoz debisini etkiler. Mutfaklara uygun şekilde taze hava verildiği varsayımı ile DW172 kitabında tarif edilen şekilde egzoz debisi hesaplamak uygun egzoz debileri vermektedir. Ashrae’ye göre yapılan hesaplar çok yüksek debilerle sonuçlanmaktadır. Sistemi yüksek debiye göre tasarlamak da kötüdür. Davlumbaz egzoz hatlarında kabul edilebilir en düşük hız 2,5 mt/s dir. Yüksek debilere göre hesaplanmış bir sistem kısmı çalışma durumlarında minimum kanal hızı gereksinimlerinin altında kalabilir. Davlumbaz egzoz hatlarında 12 mt/s hızı aşmamak da tavsiye edilir.</p>
+      <p>Davlumbaz egzoz hatlarının izole edilmesi kanal içerisinde yağ-is vs kirlenmesini azaltacağı için tavsiye edilir. Ayrıca yangın güvenliği açısından da davlumbaz egzoz hatlarının taş yünü ile izolasyonu tavsiye edilir. NFPA96ya göre bazı durularda bu izolasyon şarttır.</p>
+      <p>DW172 pişirici grupların enerji tüketimleri ve yüzey sıcaklıklarına göre m2 cihaz yüzey alanı için egzoz miktarı vermiş ve davlumbaz tipine göre düzeltme çarpanları vermiştir. Davlumbaz tipleri hakkında da fikrimiz olmasında fayda var.</p>
+      <p>Davlumbaz debisi hesaplama excel dosyası olarak verilebilir.</p>
+
+      <div class="figure">
+        <a href="~/img/Makale/Davlumbaz-tipleri.jpg" data-lb>
+          <div class="ph">
+            <img src="~/img/Makale/Davlumbaz-tipleri.jpg" alt="Davlumbaz tipleri" loading="lazy" decoding="async">
+          </div>
+        </a>
+      </div>
+
+      <p><strong>Özetlenirse;</strong></p>
+      <ul>
+        <li>Açık ateşli mangal tipi uygulamalar 1 mt için <strong>2.000 m3/h</strong>,</li>
+        <li>Pleyt ızgara, fritöz, açık yemek ocakları 1 mt için <strong>1.000 m3/h</strong></li>
+        <li>Fırın, makarna, vs 1 mt için <strong>500 m3/h</strong></li>
+      </ul>
+      <p>Egzoz debisi ön görülebilir.</p>
+      <p>Davlumbaz debisinin hesabıyla birlikte uygulamada dikkat edilmesi gereken çok parametre vardır. Bu nedenle size gelen bir debiyi hızlıca kontrol edip bir yanlışlık görünüyor mu diye kontrol edebiliriz. Ama debi hesabı yapıp müşteriye vermek müşteriyi sahada montaj bitene kadar takip etmeyi gerektirir. Üstelik sadece debi bilgisi de yeterli değildir. Kanal basınç kaybı hesabı da devamında istenecektir.</p>
+      <p>Davlumbazın yerleşim ve montajında dikkat edilmesi gereken konular da “Endüstriyel Mutfaklarda Davlumbaz Tasarımı ve Yerleşimi” sayfamıza bakabilirsiniz.</p>
+      <p><strong>DAVLUMBAZ DEBİSİNİ DÜŞÜRMEK İÇİN DAVLUMBAZI PİŞİRME YÜZEYİNE YAKLAŞTIRMAK ÇOK YANLIŞTIR. EGZOZ SICAKLIKLARI ARTAR, KANALLARDA YOĞUŞMA ve KİRLENME ARTAR. FİLTRE VERİMİ DÜŞER VE YANGIN RİSKİ ARTAR. EGZOZ DEBİSİ GÜVENİLİR KAYNAKLARIN METODLARIYLA DOĞRU HESAPLANMALI, GEREKLİ MESAFELER STANDARTLARA UYGUN OLARAK SAĞLANMALIDIR.</strong></p>
+    </div>
+
+    
+    <div class="section reveal" style="--delay:255ms">
+      <h2>Egzoz Havasının Yağ ve Koku Yoğunluğuna Göre Sınıflandırılması</h2>
+      <p>Yukarıda vermiş olduğumuz Ashrae tablosunda gördüğü gibi, her pişirme işleminde çıkan partikül ve buhar miktarı farklılıklar göstermektedir. Bunun için piyasada elektrostatik filtre ve karbon filtre miktarları için 1 veya 2 sıralı uygulamalar yapılır.</p>
+      <p>Bu ayrım pişirmelerden çıkan partikül miktarına göre yapılır. Partikül miktarı arttıkça % olarak filtreden kaçan partikül miktarı kayda değer bir seviyeye geldiği gibi ayrıca bir sonraki bakıma kadar partikülleri üzerinde taşıyacak kollektör alanı ihtiyacı da artar.</p>
+      <p>Piyasada çift sıra elektrostatik filtre kullanımı yaygın olan uygulamalar: Açık ateşli mangallar ( odun kömürü veya lavataş, direk doğalgazlı ateş gören döküm ızgaralar, üzerine yağ damlaması ihtimali olan açık elektrikli ızgaralar ) ve Çin Mutfağı vok ocak uygulamalarıdır.</p>
+      <p>Koku azaltmak için aktif karbon filtre kullanım miktarını belirlemek için de koku skorları hesaplanıp bu skora göre aktif karbon filtre ile kontak süresi uzunluğu belirlenmekte ve aktif karbon filtre seçimi yapılmaktadır. Koku skoru hesaplamak için kullanılan bir tablo excel olarak gönderilebilir.  Bu tabloda egzoz atış noktasının konumu, rahatsızlık verme ihtimali olan insan yerleşimine mesafesi, mutfak büyüklüğü ( egzoz debisi ) ve pişirilen ürünlerin türü gibi bilgiler yer alır.</p>
+      <p>Bu hesapları özetlersek; elektrostatik filtreyi 2 sıra olarak kullandığımız uygulamalar için karbon filtreyi de 2 sıra kullanmak gereklidir diyebiliriz.</p>
+    </div>
+
+    
+    <div class="section reveal" style="--delay:270ms">
+      <h2>Opsiyonlar, Aksesuarlar, Otomatik Yıkama ve Otomasyon</h2>
+
+      <div class="figure">
+        <a href="~/img/Makale/otomatik-yikama-1.jpg" data-lb>
+          <div class="ph">
+            <img src="~/img/Makale/otomatik-yikama-1.jpg" alt="Otomatik yıkama – uygulama görseli" loading="lazy" decoding="async">
+          </div>
+        </a>
+      </div>
+      <p>NFPA’yin en az haftada bir demesine ek olarak bazı işletmeler iş yoğunluğundan dolayı filtrelerini her gün yıkar, bazıları 2 günde bir. Bir elektrostatik filtreyi ayda bir yıkamak üzerindeki yağın ve isin iyice kurumasından dolayı yıkamayı çok zahmetli hale getirecek, tahriş gücü yüksek çözücüler kullanılmasını gerektirecektir. Bu tahriş edici çözücüler filtreyi eritecek, ömrünü kısaltacaktır.</p>
+      <p>Elektrostatik filtre temizliği yapan firmalar genellikle ucuz olduğu ve çözücülüğü yüksek olduğu için kostik kullanır. Fakat kostik alüminyumla reaksiyona girer ve zamanla filtreyi eritir. Bizim kendi geliştirdiğimiz temizlik kimyasalımız var. Çözücülüğü ve fiyat-performansı iyi olmakla birlikte alüminyum ile kesinlikle reaksiyona girmez.</p>
+      <p>Ayda bir yıkanan bir filtre ne şartta çalışırsa çalışsın en iyi ihtimalle, en hafif pişirme işlemlerinin yapıldığı bir işletmede bile 15 gün verimli 15 gün verimsiz çalışır. Otomatik yıkamalı bir filtrenin ayda bir elde yıkanan filtre ile otomatik yıkamasız olup ayda bir elde yıkanan filtre verimleri arasında karşılaştırma yapılamaz. Otomatik yıkamayla filtrenin dışarı çıkartılıp yıkanması gereğini tamamen ortadan kaldırmaz. Fakat uygulamada mangalda balık ve köfte yapan kullanıcılar da var, Çin mutfağı vok ocak kullanıcılar da var filtreleri bir yıl boyunca dışarı çıkartıp yıkamadan sürekli yüksek verimde kalan.</p>
+
+      <div class="figure">
+        <a href="~/img/Makale/Otomasyon-Panosu.jpg" data-lb>
+          <div class="ph">
+            <img src="~/img/Makale/Otomasyon-Panosu.jpg" alt="Otomasyon panosu" loading="lazy" decoding="async">
+          </div>
+        </a>
+      </div>
+      <p>Elde yıkama için filtre dışarıya alındığında ilaveten iyonizer tellerinin kopması, kollektörlerin ezilmesi vb hasarlar da rutin olarak karşımıza çıkar. Filtrenin arıza bilgisi görünür bir yere taşınmamışsa temizlik sırasında filtreye hasar veren çalışanlar genellikle bu hasardan kimseye bahsetmezler. Filtrenin çalışmadığı karbon filtre, fan hücresi ve tüm egzoz kanalı yağ ve isle dolduktan sonra anlaşılır.</p>
+      <p>Otomasyon sistemimiz ilave edildiğinde paslanmaz çelik kabin içerisinde 7” dokunmatik ekranlı bir panel gelir.</p>
+      <p>Bu panel üzerinden filtre, fan ve otomatik yıkama takip ve kontrol edilir.</p>
+
+      <div class="figure">
+        <a href="~/img/Makale/Mutfak-Paneli.jpg" data-lb>
+          <div class="ph">
+            <img src="~/img/Makale/Mutfak-Paneli.jpg" alt="Mutfak paneli" loading="lazy" decoding="async">
+          </div>
+        </a>
+      </div>
+      <p>Bu panel üzerinden otomatik yıkamanın ayarları yapılır. Otomatik yıkamanın su sıcaklığı ve basıncı takip edilir.</p>
+      <p>Deterjan pompası ve selenoidler kontrol edilir. Bunlardan birisi arıza verdiğinde ekrana yansıtılır.</p>
+      <p>Bu panel içerisinde bir by-pass sigortası vardır. Otomasyonda veya filtrede bir arıza olduğunda sadece fan çalıştırabilir.</p>
+      <p>Fan arızası ve çalışma tüketimi ekranda verilir. Danfooss marka frekans konvertörü kullanılması gerekir. Fiyatımız içerine dahil değildir, eklemeyi unutmamanız gerekli.</p>
+      <p>Egzoz havası sıcaklığı ölçülür. Yukarıda bahsedildiği gibi, filtrenin verimi sıcaklıkla değişir. Kontrol paneli sıcaklığa bağlı fan hız kontrolü yapar. Sıcaklık düşünce fan hızı da düşer, sıcaklık arttıkça fan hızı da artar.</p>
+      <p>Egzoz sıcaklığı artmaya devam ederse fan hızı da sona kadar getirilir ve egzoz sıcaklığı 50C üzerine çıkarsa ekrandan alarm verilir. Bu sayede yangın riski de azaltılmış olur.</p>
+      <p>Sıcaklığa bağlı fan hız kontrolü taze hava tarafı fanıyla birlikte kullanıldığında (taze hava fan frekans konvertörü de Danfoss marka seçilirse kontrol panomuz onu da eş zamanı olarak sürer.) fan tüketiminde %57 oranında kar sağlanır. 1.000 m3/h egzoz havası taze hava fanıyla birlikte yıllık 1.000 USD elektrik tüketir. 1.000 m3/h egzoz için yıllık kar 570 USD olur. Bu rakam otomatik yıkama ve otomasyonu 1 yıl içerisinde geri ödeyebilecek bir rakamdır. Elektrostatik filtreyi de maliyete eklersek 1,5 yılda kendini geri öder. Otomasyon panelimiz cihaz üzerinde tam hâkimiyet sağladığı gibi aynı zamanda işletme maliyetlerini de düşürür.</p>
+      <p>Otomatik yıkama ne zaman tavsiye edilmeli dersek, 12 yıllık elektrostatik filtre tecrübemize göre her elektrostatik filtreye muhakkak kullanılması gerekir. Sıcaklığa bağlı fan hız kontrolünün getirdiği işletme maliyeti avantajını kullanıcı önemsemelidir. Pişirilen ürünün yanında hava debisi, ekoloji ünitesi büyüklüğü ve ekoloji ünitesi yerleşimi de önemlidir otomatik yıkamanın gerekliliğinde. Yüksek debili, çok filtreli bir sistemde temizlik işlemi haliyle daha zor olur. Bir de cihaz erişimi, bakımı zor bir yere konulduysa otomatik yıkama daha önemli hale gelir. Bunlara ilaveten açık alevli pişirme ve Çin mutfağı vok ocak uygulamalarında cihaz kapasitesi ve yerleşimine bakılmaksızın muhakkak kullanılmalıdır.</p>
+      <p>Otomatik yıkama kullanılan bir yere otomasyon panosunu da şarttır. Otomasyon panosu olmadan otomatik yıkamanın arızalarını ve çalışma bilgisini ve deterjan bitip bitmediğini takip etmek çok zordur. Çünkü otomatik yıkama gece iş bitip herkes evine gittikten sonra çalışır. Başında bekleyip çalışıp çalışmadığını kontrol etmek veya çalışmadığı filtrenin kirlenmesinden sonra anlaşılırsa arıza kaynağının ne olduğunu görmek için gece çalışan otomatik yıkamayı gözlemlemekten başka çare yoktur. Otomasyonsuz otomatik yıkamanın kullanımı sıkı takip gerektirir. Filtrelerin temizliği ve deterjan miktarı sürekli takip edilmesi gerekir. Otomasyon panosu olduğunda da takip gerekli, otomasyon panosu ile birlikte otomatik yıkamayı kurduk, unutalım cihazı o kendi kendine çalışacak diye bir durum söz konusu değildir. Herhangi bir arıza durumunda bunu ekrana verecektir otomasyon panosu ama haftada bir filtrelerin gözle kontrolü gereklidir. Sistem oturduktan sonra, otomatik yıkamanın ayarlarını uygulamaya özel olarak yaptıktan sonra kontrol aralıkları uzatılabilir. Fakat özellikle sistem ilk kurulduğunda otomatik yıkama ayarları tam oturana kadar filtreler haftalık olarak kontrol edilmelidir.</p>
+
+      <div class="figure">
+        <a href="~/img/Makale/Basit-pano-kablolamasi.jpg" data-lb>
+          <div class="ph">
+            <img src="~/img/Makale/Basit-pano-kablolamasi.jpg" alt="Basit pano kablolaması" loading="lazy" decoding="async">
+          </div>
+        </a>
+      </div>
+      <p>Otomasyon panosu sisteme dahil edildiğinde harici otomasyon sistemlerine bazı arıza ve çalışma bilgilerini ModBus üzerinden verebilir.</p>
+      <p>Otomasyon sistemi alınmadığında, filtrelerimizin panosunda arıza ve çalışma bilgisi için kuru kontak vardır. Bunu harici otomasyon panelinizde kullanabilirsiniz. Herhangi bir otomasyon uygulaması yoksa cihazda bu kuru kontaklardan enerji geçirerek mutfakta görünür bir yere çalışıyor ve arıza lambalarının taşınmasında fayda vardır. Gene aynı yere filtre beslemesini açıp kapatacak bir pako şalter de konulabilir. Basit mutfak panosu için kablolama çizimi şekildedir.</p>
+    </div>
+
+    
+    <div class="section reveal" style="--delay:290ms">
+      <h2>Elektrostatik Filtre Farklarımız ve Rakipler</h2>
+      <p>Bizim elektrostatik filtremiz en geniş kesit alanı, en geniş kollektör alanı ve iyonizer sayısına sahip imalatlardan birisidir. Tüm Çin malları ve yerli imalatlardan daha üstündür bu konularda. Avrupa markalarından daha iyi veya eş değerdir. 11kV yükleme yapıyoruz filtrelere, bu da Avrupa markalarının da üzerinde bir değerdir. Sahada karşılaşıp ölçtüğümüz Avrupa markalarında 10kVu geçen yoktur. Güç kaynağımızın DC kalitesi çok güzel, ripple neredeyse yoktur. Filtre verimi olarak en iyilerden birisiyiz.</p>
+      <p>Otomatik yıkama ve bizimki gibi bir otomasyon rakiplerde şimdilik yok. Yapılan otomasyonlar çok basit, fan hızı ayarlayıp filtre arızalarını göstermekten ileri giden yok.</p>
+    </div>
+
+    
+    <div class="section reveal" style="--delay:305ms">
+      <h2>Özel Uygulamalar, Odun Dumanı Tutulması</h2>
+      <p>Odunun direk yakıldığı odun fırını, çağ kebabı, Arjantin ızgara gibi uygulamalar özel dikkat gerektirir. Odunun direk yakılmasında odun kömürüne ve diğer pişirme yöntemlerine göre aşırı bir yük oluşur. Elektrostatik filtre çok hızlı dolar ve arızaya geçer.</p>
+      <p>Elektrostatik filtreye gelmeden önce odun dumanından kaynaklanan bu ağır yük mümkün olan en yüksek oranda tutulmalı, elektrostatik filtrenin uzun süre çalışması sağlanmalıdır.</p>
+      <p>Bunun için kullanılan bir yöntem elektrostatik filtreden önce sulu filtre kullanılmasıdır. Fakat sulu filtreler yukarıda bahsedildiği üzere 2 µ dan daha küçük partikülleri tutamazlar, odun dumanından gelen ağır yükü yeterli oranda temizleyemezler. Ve yine yukarıda bahsedildiği gibi üzerinden geçen havanın nem oranını yükselttikleri için elektrostatik filtrenin verimini düşürürler. Üzerlerinden geçen havanın sıcaklığı çok yüksek olduğunda aşırı buharlaşma oluşur ve içinde çevrilen suyu neredeyse kaynama sıcaklığına ulaştırabilir. Duman isini tutan su kısa sürede çamurlaşır.</p>
+      <p>İçinden geçen havanın sıcaklığını düşürmek için hava debisini arttırmak gerekir, bu durumda sulu filtre ölçüleri çok büyür.</p>
+      <p>Su ve buharla birlikte odun dumanı sülfürik asit oluşumuna neden olur ve sülfürik asit sulu yıkama ünitesini kısa sürede çürütür.</p>
+      <p>Odun dumanı için daha uygun çözüm elektrostatik filtreye gelmeden önce bu ağır yükü mekanik filtrelerle almaktır.</p>
+      <p>Hava debisini arttırmak, sıcaklığı düşürmek ve gün boyunca odun dumanından gelen ağır yükü tutmak için gerekli elektrostatik filtre kollektör alanını arttırmak için güzel sonuç verir. Bu sayede mekanik filtrelerin yüzey alnı da büyür. Buna rağmen mekanik filtreler de gün içerisinde dolacak ve yüksek basınç düşüşüne sebep olacak ve çok sık bakım gerektirecektir.</p>
+      <p>Bu nedenlerden dolayı en uygun çözüm gün içerisinde ön metal filtrelerin de otomatik olarak yıkanmasıdır. Elektrostatik filtreler de otomatik olarak yıkandığında odun dumanı için en uygun çözüm elde edilir. Bu sistem bakımı ve işletme maliyeti en uygun çözüm olmakla birlikte kullanıcın sürekli takipte kalması kaçınılmazdır.</p>
+    </div>
+
+    
+    <div class="section reveal" style="--delay:320ms">
+      <h2>Servis ve Devreye Alma</h2>
+      <p>Ankara dışında çalışan cihazlarımız var. Servis gerektiğinde müşterilerimiz kendi çalıştıkları elektrikçiyle veya arıza mekanikse tesisatçıyla bizi görüştürürler. Bu ekiplerle devreye alma işlemi sırasında zaten birlikte çalışıldığı için sistem hakkında bilgileri oluşur. Telefonda ve görüntülü aramalarla şimdiye kadar problemleri hep çözdük. Arızalı olduğu düşünülen parçalar bize gönderilir ve tamir edilip gönderilir. Gerektiğinde biz yerinde müdahale ediyoruz. Garanti süresince bu işlemler ücretsiz olarak verilir.</p>
+      <p>Otomatik yıkama ve otomasyon yoksa devreye alma kullanıcı tarafından yapılır. Filtre voltaj ve koruma ayarları yapılarak gönderilir. Otomatik yıkama geldiğinde kablolama ve su bağlantıları ve eğitim tarafımızdan yapılır. Temiz su, pis su ve besleme elektriği kullanıcı tarafından çekilir.</p>
+      <p>Otomasyon verildiğinde yine devreye alma bizim tarafımızdan yapılıyor ve eğitimler veriliyor.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<dialog id="lb" class="lb" aria-label="Görsel">
+  <div class="lb-wrap">
+    <button type="button" class="lb-close" aria-label="Kapat" onclick="closeLb()">×</button>
+    <button type="button" class="lb-btn lb-prev" aria-label="Önceki" onclick="navLb(-1)">‹</button>
+    <img id="lbImg" class="lb-img" alt="">
+    <button type="button" class="lb-btn lb-next" aria-label="Sonraki" onclick="navLb(1)">›</button>
+    <div id="lbCap" class="lb-cap"></div>
+    <div id="lbIdx" class="lb-idx"></div>
+  </div>
+</dialog>
+
+@section Scripts{
+<script>
+
+const lbLinks = Array.from(document.querySelectorAll('a[data-lb]'));
+const lbDlg = document.getElementById('lb');
+const lbImg = document.getElementById('lbImg');
+const lbCap = document.getElementById('lbCap');
+const lbIdx = document.getElementById('lbIdx');
+let lbI = 0;
+
+lbLinks.forEach((a,i)=>a.addEventListener('click',e=>{e.preventDefault();lbI=i;openLb(0);}));
+
+function renderLb(dir=0){
+  const a = lbLinks[lbI], img=a.querySelector('img');
+  lbImg.style.setProperty('--tx', dir>0 ? '22px' : dir<0 ? '-22px' : '0'); void lbImg.offsetWidth;
+  lbImg.src = a.getAttribute('href'); lbImg.alt = img?.alt || '';
+  lbCap.textContent = img?.alt || '';
+  lbIdx.textContent = `${lbI+1} / ${lbLinks.length}`;
+  lbDlg.classList.add('show');
+}
+function openLb(d){ lbDlg.showModal(); renderLb(d); }
+function closeLb(){ lbDlg.close(); }
+function navLb(s){ const p=lbI; lbI=(lbI+s+lbLinks.length)%lbLinks.length; renderLb(lbI>p?1:-1); }
+
+lbDlg.addEventListener('click', e => { if(e.target === lbDlg) closeLb(); });
+window.addEventListener('keydown', e => {
+  if(!lbDlg.open) return;
+  if(e.key==='Escape') closeLb();
+  if(e.key==='ArrowRight') navLb(1);
+  if(e.key==='ArrowLeft') navLb(-1);
+});
+let sx=0,sy=0;
+lbDlg.addEventListener('touchstart',e=>{const t=e.touches[0];sx=t.clientX;sy=t.clientY;},{passive:true});
+lbDlg.addEventListener('touchend',e=>{const t=e.changedTouches[0];const dx=t.clientX-sx;const dy=t.clientY-sy;if(Math.abs(dx)>40&&Math.abs(dy)<60){navLb(dx<0?1:-1)}},{passive:true});
+</script>
+}

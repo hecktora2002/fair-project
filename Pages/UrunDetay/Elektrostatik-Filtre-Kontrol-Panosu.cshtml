@@ -1,0 +1,158 @@
+@page "/UrunDetay/elektrostatik-filtre-kontrol-panosu"
+@{
+    ViewData["Title"] = "Elektrostatik Filtre Kontrol Panosu";
+}
+
+@section Styles{
+<style>
+
+.kp{
+  --ink:#0e1726; --muted:#5b6477; --line:#e6e9ee; --paper:#fff; --bg:#f7f9fc;
+  --green:#13a538; --green-2:#0f8f31; --radius:16px; --shadow:0 12px 28px rgba(14,23,38,.06);
+  --measure:72ch;
+}
+.kp .ct{max-width:1160px;margin:auto;padding:0 22px}
+
+
+.hero{margin:16px 0 10px;padding:4px 0}
+.hero h1{margin:0 0 8px;color:var(--ink);font-weight:800;letter-spacing:.2px;
+         font-size:clamp(26px,3.2vw,36px);text-wrap:balance}
+.hero p{margin:0;color:#344156;max-width:80ch}
+
+
+.gallery-3{
+  display:grid; gap:14px; margin:16px auto 8px; place-items:center;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width:980px;
+}
+.gallery-3 figure{
+  width:100%; margin:0; border:1px solid var(--line); border-radius:14px;
+  overflow:hidden; background:#fff; box-shadow:0 10px 24px rgba(14,23,38,.08)
+}
+.gallery-3 img{width:100%;height:auto;display:block;cursor:zoom-in;
+  transform:scale(1.01);transition:transform .45s cubic-bezier(.22,.61,.36,1)}
+.gallery-3 figure:hover img{transform:scale(1.03)}
+@@media (max-width: 900px){ .gallery-3{grid-template-columns:repeat(2,1fr)} }
+@@media (max-width: 560px){ .gallery-3{grid-template-columns:1fr} }
+
+
+.section{
+  background:var(--paper); border:1px solid var(--line); border-radius:var(--radius);
+  box-shadow:var(--shadow); padding:18px; margin:18px 0; max-width:var(--measure);
+}
+.section h2{margin:0 0 10px;color:#0f1a2b;letter-spacing:.2px;
+            font-size:clamp(18px,2.2vw,22px)}
+.section p{margin:10px 0;line-height:1.85;color:#2b3a52;font-size:clamp(15px,.28vw + .95rem,17px)}
+.section ul{margin:.4rem 0 0 1.15rem}
+.section li{margin:6px 0;line-height:1.75}
+.section ol{margin:.4rem 0 0 1.15rem}
+.section a{color:var(--green);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.section a:hover{color:var(--green-2)}
+
+
+.lb{border:none;padding:0;background:transparent}
+.lb::backdrop{background:rgba(0,0,0,.55)}
+.lb img{max-width:92vw;max-height:86vh;border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.lb .lb-x{position:fixed;top:22px;right:calc(5vw + 6px);width:40px;height:40px;border:none;
+         border-radius:999px;background:#fff;color:#111;font-size:24px;line-height:40px;cursor:pointer;
+         box-shadow:0 2px 8px rgba(0,0,0,.25)}
+</style>
+}
+
+<section class="kp">
+  <div class="ct">
+
+    
+    <header class="hero">
+      <h1>Elektrostatik Filtre Kontrol Panosu</h1>
+      <p>Elektrostatik filtre ve karbon filtre veriminin <strong>sürekli yüksek</strong> tutulabilmesi için
+         Elektrostatik Filtre Kontrol Panosu kullanılmalıdır.</p>
+    </header>
+
+    
+    <div class="gallery-3">
+      <figure>
+        <img class="zoomable"
+             src="~/img/Kontrolpano/Ekoloji-Unitesi-Kontrol-Panel-Lola.jpg"
+             alt="Ekoloji Ünitesi Kontrol Paneli – Lola" loading="lazy" decoding="async">
+      </figure>
+      <figure>
+        <img class="zoomable"
+             src="~/img/Kontrolpano/Ekoloji-Unitesi-Kontrol-Paneli-ana-sayfa.jpg"
+             alt="Kontrol Paneli – Ana Sayfa ekranı" loading="lazy" decoding="async">
+      </figure>
+      <figure>
+        <img class="zoomable"
+             src="~/img/Kontrolpano/Elektrostatik-Fİltre-Kontrol-Paneli-Timboo-1.jpg"
+             alt="Elektrostatik Filtre Kontrol Paneli – Timboo" loading="lazy" decoding="async"
+             onerror="this.onerror=null;this.src='/img/Kontrolpano/Elektrostatik-Filtre-Kontrol-Paneli-Timboo-1.jpg';">
+      </figure>
+    </div>
+
+    
+    <section class="section">
+      <h2>Özellikler</h2>
+      <ul>
+        <li>Mutfakta çalışanların rahat görebileceği ve ulaşabileceği bir yerde <strong>paslanmaz çelik kabin</strong> üzerinde <strong>7” LCD dokunmatik ekran</strong> vardır.</li>
+        <li>Fan hızı oransal kontrol edilir; hız ekran üzerindeki <em>slide bar</em> ile ayarlanabilir veya tek dokunuşla en yüksek hıza çıkabilir.</li>
+        <li>Fan motorunun <strong>çalışma</strong> ve <strong>arıza</strong> bilgileri ekrandan izlenir.</li>
+        <li>Elektrostatik filtrenin <strong>ark koruması</strong> devreye girerse bilgi LCD ekranda görülür.</li>
+        <li>Elektrostatik filtre çalışıyor / arıza durumları ekrandan takip edilir.</li>
+        <li>Paslanmaz çelik kontrol paneli üzerinde <strong>acil stop</strong> düğmesi bulunur.</li>
+        <li>Otomasyon veya filtre arızası durumunda fanın çalışması gerekirse panel içinde <strong>manuel çalıştırma sigortası</strong> vardır.</li>
+        <li>Fan hızı, kullanıcı tarafından belirlenen süreden sonra <strong>sıcaklık kontrollü otomatik moda</strong> geçer. İstenen sıcaklık ekrandan ayarlanır; farklı senaryolar tüm kullanıcılar için uygundur.</li>
+        <li>Egzoz havası sıcaklığı sürekli ölçülür; limitler aşılırsa fan hızı otomatik ayarlanır. Anlık sıcaklık ekranda gösterilir.</li>
+        <li><strong>Otomatik yıkama</strong> haftalık çalışma saatleri ve <strong>yıkama gücü</strong> ekrandan ayarlanabilir.</li>
+        <li>Temiz su sıcaklığı düşükse <strong>1,5 kW elektrikli ısıtıcı</strong> devreye girer.</li>
+        <li>Su basıncına göre en iyi yıkama performansı otomatik belirlenir. <strong>Min 2.5 bar – Max 8 bar</strong>; 8 bar üstü için <strong>tahliye güvenliği</strong> vardır.</li>
+        <li>Kontrol paneli yangın riskini azaltıcı senaryolar uygular: Sıcaklık limit dışına çıkarsa hava akışı maksimuma getirilir ve alarm verilir.</li>
+        <li>Panel, <strong>Modbus</strong> üzerinden merkezi otomasyonla haberleşebilir.</li>
+      </ul>
+    </section>
+
+    
+    <section class="section">
+      <h2>Takip Edilen Parametreler ve Alarmlar</h2>
+      <ol>
+        <li>Düşük şebeke basıncı</li>
+        <li>Yüksek şebeke basıncı</li>
+        <li>Düşük su sıcaklığı</li>
+        <li>Ana selenoid arızası</li>
+        <li>Tali selenoid arızası</li>
+        <li>Temizleme kimyasalı bitti ikazı</li>
+        <li>Dozaj pompası arızası</li>
+      </ol>
+    </section>
+
+    
+    <section class="section">
+      <h2>Daha Fazla Bilgi</h2>
+      <p>Talep bazlı otomatik fan hız kontrolü için daha fazla bilgiyi
+         <a href="https://en.wikipedia.org/wiki/Demand-controlled_ventilation" target="_blank" rel="noopener">Wikipedia</a>’da bulabilirsiniz.</p>
+      <p>Elektrostatik filtre <strong>otomatik yıkama sistemi</strong> gerekliliği için ilgili ürün sayfamızı inceleyebilirsiniz:
+         <a href="~/UrunDetay/otomatik-yikamali-elektrostatik-filtre">Otomatik Yıkamalı Elektrostatik Filtre</a>.</p>
+    </section>
+
+  </div>
+</section>
+
+
+<dialog id="kpLightbox" class="lb" aria-label="Görsel">
+  <button type="button" class="lb-x" aria-label="Kapat">×</button>
+  <img id="kpImg" alt="">
+</dialog>
+
+@section Scripts{
+<script>
+(() => {
+  
+  const dlg=document.getElementById('kpLightbox');
+  const big=document.getElementById('kpImg');
+  document.querySelectorAll('.gallery-3 .zoomable').forEach(img=>{
+    img.addEventListener('click',()=>{ big.src=img.currentSrc||img.src; big.alt=img.alt||""; dlg.showModal(); });
+  });
+  dlg.querySelector('.lb-x').addEventListener('click',()=>dlg.close());
+  dlg.addEventListener('click',(e)=>{ if(e.target===dlg) dlg.close(); });
+})();
+</script>
+}

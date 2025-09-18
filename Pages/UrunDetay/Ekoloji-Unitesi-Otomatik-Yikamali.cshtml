@@ -1,0 +1,254 @@
+@page "/UrunDetay/ekoloji-unitesi-otomatik-yikamali"
+@{
+    ViewData["Title"] = "Ekoloji Ünitesi Otomatik Yıkamalı – Bakım Gerektirmeyen Elektrostatik Filtreli";
+}
+
+@section Styles {
+  <style>
+    
+    .product-page{
+      --ct-max: 1100px;
+      --pad-x: 22px;
+      --radius: 16px;
+      --border: #e5e7eb;
+      --bg-soft: #f8fafc;
+      --text: #0f172a;
+      --muted: #64748b;
+      --accent1: #16a34a;   
+      --shadow: 0 10px 30px rgba(15,23,42,.06);
+
+      
+      --link: #13a538;
+      --link-hover: #0f8f31;
+
+      padding: 28px 0 44px;
+      color: var(--text);
+    }
+    .product-page .ct{max-width:var(--ct-max);margin:auto;padding:0 var(--pad-x)}
+
+    
+    .kicker{display:inline-block;margin-bottom:8px;font-weight:600;letter-spacing:.4px;color:#0f172a;opacity:.9}
+    .product-page h1{
+      margin:0 0 14px;font-weight:800;line-height:1.14;letter-spacing:.1px;
+      font-size: clamp(20px, 1vw + 1rem, 30px); white-space: normal;
+    }
+    @@media (min-width: 1024px){ .product-page h1{ white-space: nowrap; } }
+    .heading-underline{
+      height:3px;width:100px;border-radius:999px;margin:12px 0 6px;
+      background:linear-gradient(90deg,var(--accent1),var(--accent1));
+    }
+
+    
+    .lead{font-size:1.06rem;color:#334155;line-height:1.7}
+    .muted{color:var(--muted)}
+    .content p{margin:12px 0;line-height:1.75;font-size:clamp(15px, .25vw + .92rem, 18px);max-width:78ch}
+    .key{font-weight:700;color:#111827}
+
+    
+    .content a, .block a{
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1.5px;
+      font-weight: 600;
+    }
+    .content a:hover, .block a:hover{ color: var(--link-hover); }
+
+    
+    .content.intro a{
+      color: var(--link) !important;
+      text-decoration: none !important;
+      font-weight: 500 !important;
+    }
+    .content.intro a:hover{
+      color: var(--link-hover) !important;
+      text-decoration: underline !important;
+      text-underline-offset: 3px;
+    }
+    .content.intro a:visited,
+    .content.intro a:active{ color: var(--link) !important; }
+
+    
+    .hero-gif{
+      margin:14px 0 24px;border:1px solid var(--border);border-radius:var(--radius);
+      overflow:hidden;background:var(--bg-soft);box-shadow:var(--shadow)
+    }
+    .hero-gif img{display:block;width:100%;height:auto}
+
+    .stacked-photos{display:flex;flex-direction:column;gap:16px;margin:18px 0 6px}
+    .stacked-photos figure{
+      margin:0;border:1px solid var(--border);border-radius:var(--radius);
+      overflow:hidden;background:#fff;box-shadow:var(--shadow)
+    }
+    .stacked-photos img{
+      display:block;width:100%;height:auto;transform:scale(1);
+      transition:transform .45s cubic-bezier(.22,.61,.36,1)
+    }
+    .stacked-photos figure:hover img{transform:scale(1.015)}
+
+    
+    .block{margin:28px 0}
+    .block h2{margin:0 0 12px;font-size:clamp(18px,1.2vw + .8rem,22px);letter-spacing:.2px;font-weight:700}
+    .block ul{margin:8px 0 0 1.2em}
+    .block li{margin:7px 0;line-height:1.65}
+    .block ul li::marker{color: currentColor}
+
+    .numbered{margin:8px 0 0 1.2em}
+    .numbered li{margin:5px 0;line-height:1.65}
+    .numbered li::marker{color: currentColor; font-weight:700}
+
+    
+    .reveal{opacity:0;transform:translateY(10px);animation:fadeUp .5s cubic-bezier(.22,.61,.36,1) forwards;animation-delay:var(--delay,0ms)}
+    @@keyframes fadeUp{to{opacity:1;transform:none}}
+
+    
+    @@media (prefers-reduced-motion: reduce){
+      .reveal{animation:none;opacity:1;transform:none}
+      .stacked-photos img{transition:none}
+    }
+
+    
+    .subnote a{
+      color: var(--link) !important;
+      text-decoration: none !important;
+      font-weight: 500 !important;
+    }
+    .subnote a:hover{
+      color: var(--link-hover) !important;
+      text-decoration: underline !important;
+      text-underline-offset: 3px;
+    }
+    .subnote a:visited,
+    .subnote a:active{
+      color: var(--link) !important;
+    }
+  </style>
+}
+
+
+<section class="product-page">
+  <div class="ct">
+    <header class="reveal" style="--delay:0ms">
+      <span class="kicker">Ürün</span>
+      <h1>EKOLOJİ ÜNİTESİ OTOMATİK YIKAMALI BAKIM GEREKTİRMEYEN ELEKTROSTATİK FİLTRELİ</h1>
+      <div class="heading-underline"></div>
+    </header>
+
+    
+    <figure class="hero-gif reveal" style="--delay:120ms">
+      <img src="~/img/Products/ekoloji-unitesi-otomatik-yıkama.gif"
+           onerror="this.onerror=null;this.src='/img/Products/ekoloji-unitesi-otomatik-yikama.gif';"
+           alt="Ekoloji ünitesi otomatik yıkama animasyonu" loading="lazy" decoding="async">
+    </figure>
+
+    
+    <div class="content intro reveal" style="--delay:180ms">
+      <p>
+        Otomatik yıkamalı ekoloji ünitesi
+        <a href="/UrunDetay/elektrostatik-filtre">elektrostatik filtre</a>,
+        <a href="/UrunDetay/kartus-tip-aktif-karbon-filtre">aktif karbon filtre</a>
+        ve
+        <a href="/UrunDetay/davlumbaz-egzoz-fani">egzoz fanından</a>
+        oluşan komple bir cihazdır. Otomatik yıkama sistemi ile donatıldığında elektrostatik filtreleriniz her akşam otomatik olarak yıkanır.
+        Bu sayede elektrostatik filtrenin sürekli yüksek verimde kalması sağlanır. Ayrıca filtre ve kabin içinde yağ birikimi olmadığı için yangın riski azalır.
+        Temizlik için ayırmanız gereken zaman ve masraf ciddi oranda düşer. Verim yüksek kaldığı için aktif karbon filtre ömrü uzar.
+      </p>
+
+      <p>
+        10+ yıl saha tecrübemiz gösteriyor ki; otomatik yıkama sistemi olmayan elektrostatik filtreler hiçbir zaman verimli işletilemiyor.
+        Restoran egzoz hatlarında çıkan yangınların önemli kısmı, filtre ve kabin içinde toplanan yağlardan kaynaklanıyor.
+      </p>
+
+      <p>
+        Elektrostatik filtreler; düşük elektrik tüketimi ve yıkanabilir yapısı sayesinde davlumbaz egzozunu filtrelemek için en iyi tercihtir.
+        Kirlendiklerinde verimleri düşer; duman ve yağ kaçırmaya başlarlar. Bu durumda karbon filtre, fan, motor, kanal, ısı geri kazanım bölümleri yağ ve is ile dolar.
+        Otomatik yıkama sistemimiz işletmeye özel üretilir; minimum deterjan ve su tüketimi ile filtrenizi en yüksek verimde tutar, giderleri düşürür ve ekipman ömrünü uzatır.
+      </p>
+
+      <p>
+        Geliştirdiğimiz
+        <a href="/UrunDetay/elektrostatik-filtre-kontrol-panosu">Ekoloji ünitesi otomasyon sistemimiz</a>
+        sayesinde cihaz arızaları ve ayarları 7″ LCD ekrandan kolayca yönetilir (paslanmaz pano).
+        Sıcaklığa bağlı fan hız kontrolü ile manuel kontrol yerine yaklaşık %57 enerji tasarrufu sağlanır.
+      </p>
+    </div>
+
+    
+    <section class="stacked-photos">
+      <figure class="reveal" style="--delay:240ms">
+        <img src="~/img/Products/Ekoloji-Unitesi-Otomatik-Yikamali.png"
+             alt="Ekoloji ünitesi – ön görünüm" loading="lazy" decoding="async"
+             onerror="this.style.display='none'">
+      </figure>
+      <figure class="reveal" style="--delay:300ms">
+        <img src="~/img/ekol-unit-3.png"
+             alt="Ekoloji ünitesi – arka/alternatif görünüm" loading="lazy" decoding="async"
+             onerror="this.style.display='none'">
+      </figure>
+    </section>
+
+    
+    <section class="block reveal" style="--delay:360ms">
+      <h2>Elektrostatik Filtre ve Otomatik Yıkama Sistemi Özellikleri</h2>
+      <ul>
+        <li>Alüminyum filtre petekleri.</li>
+        <li><span class="key">9 iyonizer</span> ile maksimum verim.</li>
+        <li>Piyasadaki en geniş kesit alanı, en düşük hava geçiş hızı: <span class="key">44 × 51 cm</span>.</li>
+        <li>Piyasadaki en uzun kollektör plakaları, en geniş kollektör alanı: <span class="key">14 m²</span>.</li>
+        <li><span class="key">2.500–32.000 m³/h</span> aralığı için farklı hücre kombinasyonlarında otomatik yıkamalı elektrostatik filtreli modeller.</li>
+        <li><span class="key">0,75–22 kW</span> güç aralığında frekans konvertörlü opsiyonel kontrol paneli.</li>
+      </ul>
+    </section>
+
+    
+    <section class="block reveal" style="--delay:420ms">
+      <h2>Otomatik Kontrol Özellikleri</h2>
+      <ul>
+        <li>Kontrol panosu püskürtme ünitesi yakınına; kumanda paneli mutfakta kolay erişilebilecek bir noktaya monte edilmelidir.</li>
+        <li>Püskürtme ünitesi filtre girişine monte edilmelidir.</li>
+        <li>Kontrol panosu: fırın boyalı DKP sac; <span class="key">h:90 cm, g:60 cm, d:30 cm</span>.</li>
+        <li>Opsiyonel kumanda paneli: paslanmaz çelik sac; <span class="key">h:25 cm, g:30 cm, d:12 cm</span>.</li>
+        <li><span class="key">7″ dokunmatik ekran</span> tüm fonksiyonları takip ve kontrol eder; arızalar alarm olarak ekrana gelir.</li>
+        <li>Hafif / orta / ağır / çok ağır şeklinde çalışma modları. İşletmeye göre <span class="key">tam esnek ayar</span>.</li>
+        <li>Çalışma moduna ve kapasiteye göre <span class="key">≥50 lt</span> sıcak su ve <span class="key">≥0,5 lt</span> temizleyici tüketimi.</li>
+        <li>Yıkama süresi: <span class="key">30–150 dk</span>.</li>
+        <li>Temizleyici kimyasal kontrol panosu dışında konumlandırılır.</li>
+        <li>Temiz sıcak su ve pis su gider tesisatı, montaj öncesi müşteri tarafından hazır edilmelidir.</li>
+        <li>Çalışma gün/saatleri programlanabilir.</li>
+        <li>Boylerden yeterli sıcak su varsa direkt kullanılır; <span class="key">50 °C</span> altına düşerse toplam <span class="key">1,5 kW</span> elektrikli ısıtıcı devreye girer.</li>
+        <li>Minimum şebeke basıncı <span class="key">3 bar</span>, maksimum <span class="key">8 bar</span>.</li>
+        <li>Fan hız kontrolü panel üzerinden yapılır; koşullara göre otomatik moda geçer.</li>
+        <li>Otomatik yıkama/hız kontrolü arızasında filtre ve fan, panodan <span class="key">manuel</span> çalıştırılabilir.</li>
+      </ul>
+    </section>
+
+    
+    <section class="block reveal" style="--delay:480ms">
+      <h2>Otomatik Yıkamayla İlgili Kontrol Özellikleri</h2>
+      <p>Kontrol edilen ve arızaları dışarı verilen parametreler:</p>
+      <ol class="numbered">
+        <li>Düşük şebeke basıncı</li>
+        <li>Yüksek şebeke basıncı</li>
+        <li>Düşük su sıcaklığı</li>
+        <li>Ana selenoid arızası</li>
+        <li>Dozaj pompası arızası</li>
+        <li>Temizleme kimyasalı bitti ikazı</li>
+        <li>Tali selenoid arızası</li>
+        <li>Filtre çalışıyor bilgisi</li>
+        <li>Filtre arızası</li>
+        <li>Fan motoru arızası</li>
+      </ol>
+
+      <p class="subnote">
+        Ekoloji üniteleriyle ilgili daha geniş bilgiye
+        <a href="http://ashraeqatar.com/images/Article-Importance_of_Ecology_Unit.pdf" target="_blank" rel="noopener">ASHRAE sayfalarından</a>
+        ulaşabilirsiniz.
+      </p>
+
+      <p class="subnote">
+        <a href="/UrunDetay/otomatik-yikamali-elektrostatik-filtre">Otomatik yıkamalı elektrostatik filtre</a>
+        hakkında daha fazla bilgiyi ürün sayfamızda bulabilirsiniz.
+      </p>
+    </section>
+  </div>
+</section>

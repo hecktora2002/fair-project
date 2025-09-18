@@ -1,0 +1,191 @@
+@page "/makale/isi-geri-kazanim-sistemi-degisken-debili-havalandirma-sistemi"
+@{
+    ViewData["Title"] = "Isı Geri Kazanım Sistemi ve Değişken Debili Havalandırma Sistemi";
+}
+
+@section Styles{
+<style>
+
+.article{
+  --ink:#0f172a;--muted:#475569;--line:#e5e7eb;--paper:#fff;--bg:#f8fafc;
+  --accent:#44D62C;--r:16px;--sh:0 16px 38px rgba(2,6,23,.08);
+  color:var(--ink);background:linear-gradient(180deg,#fbfdff 0%,#f7faf8 60%,#fbfdff 100%);
+  padding:30px 0 48px
+}
+.article .ct{max-width:1100px;margin:auto;padding:0 22px}
+
+
+.kicker{display:inline-block;color:#0f172a;opacity:.9;font-weight:700;letter-spacing:.35px;margin-bottom:6px}
+.article h1{margin:0 0 4px;font-weight:900;letter-spacing:.2px;line-height:1.12;
+  font-size:clamp(26px,2.7vw,36px)}
+.u{height:3px;width:120px;border-radius:999px;background:var(--accent);margin:10px 0 8px}
+
+
+.lead{font-size:clamp(17px,.45vw + 1rem,20px);color:#0f172a;line-height:1.8}
+p{margin:10px 0 12px;line-height:1.82;font-size:clamp(15.5px,.28vw + .98rem,18.5px);color:#1f2937}
+h2{margin:26px 0 8px;font-size:clamp(19px,1.3vw + .85rem,23px)}
+.note{color:var(--muted)}
+
+
+.split{display:grid;gap:20px;align-items:center;margin:18px 0 26px;grid-template-columns:1.05fr .95fr}
+.split.alt{grid-template-columns:.95fr 1.05fr}
+@@media (max-width:940px){.split,.split.alt{grid-template-columns:1fr}}
+
+
+.media{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh)}
+.media .ph{aspect-ratio:16/10;background:#f3f6fa}
+.media img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1);transition:transform .5s cubic-bezier(.22,.61,.36,1)}
+.media:hover img{transform:scale(1.02)}
+
+
+.numlist{counter-reset:item;display:grid;gap:10px;margin:10px 0 4px;padding-left:0}
+.numlist li{
+  list-style:none;position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 8px 22px rgba(2,6,23,.05);padding:12px 14px 12px 64px;line-height:1.8
+}
+.numlist li::before{
+  counter-increment:item;content:"(" counter(item) ")";position:absolute;left:14px;top:50%;transform:translateY(-50%);
+  width:40px;display:inline-grid;place-items:center;height:28px;border:1.6px solid var(--accent);border-radius:8px;
+  color:var(--accent);font-weight:800;font-variant-numeric:tabular-nums;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","Courier New",monospace
+}
+
+
+.fig2{display:grid;grid-template-columns:1fr;gap:16px;margin:12px 0 6px}
+@@media (min-width:820px){.fig2{grid-template-columns:1fr 1fr}}
+.fig{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--sh)}
+.fig img{display:block;width:100%;height:auto}
+.fig figcaption{padding:10px 12px;color:#334155;font-size:.98rem;border-top:1px solid var(--line)}
+
+
+.reveal{opacity:0;transform:translateY(10px);animation:fadeUp .55s cubic-bezier(.22,.61,.36,1) forwards;animation-delay:var(--delay,0ms)}
+@@keyframes fadeUp{to{opacity:1;transform:none}}
+@@media (prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}}
+</style>
+}
+
+<section class="article">
+  <div class="ct">
+    <header class="reveal" style="--delay:0ms">
+      <span class="kicker">Makale</span>
+      <h1>Isı Geri Kazanım Sistemi ve Değişken Debili Havalandırma Sistemi</h1>
+      <div class="u"></div>
+    </header>
+
+    
+    <section class="split reveal" style="--delay:80ms">
+      <div class="media">
+        <div class="ph">
+          <img src="~/img/egsoz-sistemi.png" alt="Egzoz–taze hava şeması" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <div>
+        <p class="lead">
+          Ankara’ da bir restoranda davlumbaz egzoz havası üzerinden <strong>ısı geri kazanım</strong> sistemi ve talebe göre
+          <strong> değişken debili havalandırma</strong> sistemi kuruldu. <em>Run-around coil</em> tipi havadan suya ısı geri kazanım sistemi seçildi.
+        </p>
+
+        
+        <ol class="numlist">
+          <li>İlk serpantin, <strong>mutfak davlumbazları için taze hava</strong> klima santralinin ısıtma serpantinidir.</li>
+          <li>İkinci serpantin, <strong>yemek salonu taze hava</strong> klima santralinin <em>ön ısıtma</em> serpantinidir.</li>
+          <li>Üçüncü serpantin, <strong>ofis ve personel odaları split klima</strong> için <em>ön ısıtma</em> serpantinidir.</li>
+        </ol>
+
+        <p class="note">
+          2014–2015 kış ayları boyunca sıcaklıklar takip edilip kayıt altına alındı; mutfak taze hava santralinde ikinci bir ısıtma serpantini
+          olmamasına rağmen herhangi bir konfor problemi yaşanmadı.
+        </p>
+      </div>
+    </section>
+
+    
+    <h2 class="reveal" style="--delay:120ms">Uygulama</h2>
+    <div class="reveal" style="--delay:140ms">
+      <p>
+        Ankara için kış dizayn dış hava sıcaklığı <strong>-12&nbsp;°C</strong>, yaz için <strong>34&nbsp;°C&nbsp;KT / 18&nbsp;°C&nbsp;YT</strong>’dir.
+        Bu koşullarda evaporatif soğutma iyi sonuç verir. Restoranda ısı geri kazanım, talebe bağlı hız kontrolü ve transfer havası
+        kullanılarak bir havalandırma sistemi kuruldu; taze hava klima santraline evaporatif soğutma modülü eklendi.
+      </p>
+      <p>
+        İki ana davlumbaz (mangal ve açık ocaklar) ile diğer davlumbazlar tek egzoz sisteminde toplandı. Egzoz kanalları,
+        sıcaklığı korumak ve iç cidarda yağ/kurum birikimini azaltmak için <strong>25&nbsp;mm taş yünü</strong> ile izole edildi.
+      </p>
+      <p>
+        Tam yükte toplam egzoz debisi <strong>15.000&nbsp;m³/h</strong>’tir. Combvento 2×75/175&nbsp;HR model cihaz kullanıldı.
+        Elektrostatik filtrenin verimini korumak amacıyla <strong>otomatik yıkama</strong> sistemi kuruldu. Isı geri kazanım serpantininden
+        alınan sıcak su, <em>in-line</em> pompa ile taze hava cihazlarına dağıtıldı. Egzoz ve taze hava fanları frekans
+        konvertörleriyle sürüldü.
+      </p>
+      <p>
+        Mutfak taze hava santrali (%100 dış hava, <strong>10.000&nbsp;m³/h</strong>) bir ısıtma serpantini ve bir evaporatif hücre içerir.
+        Egzoz tarafındaki serpantini kirden korumak için <strong>otomatik yıkamalı elektrostatik filtre</strong> çok faydalı olmuştur.
+        Taze hava, davlumbaz alt seviyesinden <strong>30&nbsp;cm</strong> yukarıdan yaklaşık <strong>0,45&nbsp;m/s</strong> hızla verilir.
+      </p>
+      <p>
+        Salon taze hava santrali 10.000&nbsp;m³/h debide çalışır; bunun 5.000&nbsp;m³/h’si taze havadır. Salondan egzoz yapılmaz; fazla hava,
+        kapıdan mutfağa transfer edilerek salon pozitif basınçta tutulur. Ön ısıtıcı serpantin ısı geri kazanımdan, son ısıtıcı ise kazandan beslenir.
+      </p>
+      <p>
+        Ofis/personel alanları için kanallı tip split klima (3.000&nbsp;m³/h) kullanılır; 2.000&nbsp;m³/h taze hava + 1.000&nbsp;m³/h dönüş havası.
+        Egzoz hattındaki ısı geri kazanımdan gelen sıcak su, split önüne konan ön ısıtıcı serpantinde taze havayı ısıtır.
+      </p>
+      <p>
+        Davlumbaz egzoz fanı ile mutfak taze hava santrali fanı, ortak kontrol voltajı DDC üzerinden işlenerek **orantılı** sürülür;
+        operatör egzoz debisini ayarladığında taze hava miktarı otomatik eşlenir.
+      </p>
+    </div>
+
+    
+    <h2 class="reveal" style="--delay:160ms">Sonuçlar</h2>
+    <div class="reveal" style="--delay:180ms">
+      <p>
+        Dış hava, egzoz serpantini öncesi/sonrası sıcaklıkları, su devresi giriş/çıkışları, taze hava üfleme sıcaklıkları ve
+        frekans konvertörü kontrol voltajları ölçülüp kaydedilmiştir. Karşılaştırma kolaylığı için veriler dış hava sıcaklığına göre sıralanmıştır.
+      </p>
+      <p>
+        <strong>Tablo-1</strong>: Mutfak taze hava santrali ve egzoz fanının kontrol voltajlarının sabit katsayılarla orantılandığı dönem.  
+        <strong>Tablo-2</strong>: Farklı devirlerde farklı oranların kullanıldığı, sabit katsayıların olmadığı dönem.
+      </p>
+    </div>
+
+    
+    <div class="fig2 reveal" style="--delay:200ms">
+      <figure class="fig">
+        <img src="~/img/Makale/Isi-Geir-Kazanim-Tablo-1-600x407.2qwvrjmt6h.jpg" alt="Isı geri kazanım – Tablo 1" loading="lazy" decoding="async">
+        <figcaption>Tablo-1 — Sabit katsayılarla orantılama dönemi</figcaption>
+      </figure>
+      <figure class="fig">
+        <img src="~/img/Makale/Isi-Geir-Kazanim-Tablo-2-600x189.l5uhtyzcri.jpg" alt="Isı geri kazanım – Tablo 2" loading="lazy" decoding="async">
+        <figcaption>Tablo-2 — Değişken oranlarla orantılama dönemi</figcaption>
+      </figure>
+    </div>
+
+    
+    <h2 class="reveal" style="--delay:220ms">Değerlendirmeler</h2>
+    <div class="reveal" style="--delay:240ms">
+      <p>
+        Tablo-1’de dalgalanmalar görülmektedir. Debi ve sıcaklık farkları, ısı geri kazanımdan beklenenden fazla ısıtma yapıldığını düşündürür.
+        Olası iki sebep: (1) serpantinde bir miktar <strong>gizli ısı kazanımı</strong>, (2) taze hava debilerinin proje değerlerinden düşük olması.
+      </p>
+      <p>
+        Tablo-2’de taze hava fanını devirlere göre <strong>farklı oranlarla</strong> sürmek dengeleri sağlamıştır. Tam yükte oran ≈0,83 iken,
+        kısmi yüklerde 1’e yaklaşmış hatta yer yer aşmıştır. Bu ayar sonrası oda/dış hava akışları dengelenmiş, ısı geri kazanım ile taze hava
+        ısıtma değerleri örtüşmüştür. Ölçülmeyen split ön ısıtıcısına rağmen hâlâ bir miktar gizli ısı kazanımı olduğu sonucu çıkmıştır.
+      </p>
+      <p>
+        En düşük mutfak taze hava üfleme sıcaklığı <strong>11&nbsp;°C</strong> olmuştur. Egzoz havası 40&nbsp;°C’ye hiç çıkmadığı için
+        hedeflenen 16&nbsp;°C’ye ulaşılamamıştır; ancak düşük hızlarla davlumbaz önünden üfleme ve salon transfer havasıyla konfor korunmuştur.
+      </p>
+      <p>
+        Kanal iç cidarında yağ/kurum birikimi çok düşük kalmıştır; düşük hızlar birikimi artırmamıştır. Kanala yapılan ısı izolasyonu olumlu etki yapmıştır.
+        <strong>Otomatik yıkamalı elektrostatik filtre</strong>, egzoz tarafı serpantini korumada çok başarılı olmuştur.
+      </p>
+      <p>
+        ASHRAE 90.1’de önerilen üç yaklaşımın (ısı geri kazanım, talebe bağlı kontrol, transfer havası) birlikte kullanımı sayesinde
+        ilave ısıtma gerekmemiş, işletme maliyetleri ciddi şekilde düşmüştür. Yazın evaporatif soğutma ile üfleme sıcaklığı dış havadan
+        ~10&nbsp;°C daha düşük gerçekleşmiştir.
+      </p>
+    </div>
+  </div>
+</section>

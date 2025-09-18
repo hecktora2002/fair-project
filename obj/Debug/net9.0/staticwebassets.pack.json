@@ -1,0 +1,925 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\fair-project.bundle.scp.css",
+      "PackagePath": "staticwebassets\\fair-project.tn909d3pg1.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\about-contact.css",
+      "PackagePath": "staticwebassets\\css\\about-contact.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\base.css",
+      "PackagePath": "staticwebassets\\css\\base.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\cta-strip.css",
+      "PackagePath": "staticwebassets\\css\\cta-strip.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\dropdown.css",
+      "PackagePath": "staticwebassets\\css\\dropdown.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\extras.css",
+      "PackagePath": "staticwebassets\\css\\extras.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\footer.css",
+      "PackagePath": "staticwebassets\\css\\footer.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\gallery.css",
+      "PackagePath": "staticwebassets\\css\\gallery.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\header.css",
+      "PackagePath": "staticwebassets\\css\\header.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\hero.css",
+      "PackagePath": "staticwebassets\\css\\hero.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\product-ekoloji.css",
+      "PackagePath": "staticwebassets\\css\\product-ekoloji.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\product-shot.css",
+      "PackagePath": "staticwebassets\\css\\product-shot.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\reasons.css",
+      "PackagePath": "staticwebassets\\css\\reasons.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\responsive.css",
+      "PackagePath": "staticwebassets\\css\\responsive.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\sections.base.css",
+      "PackagePath": "staticwebassets\\css\\sections.base.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\stage.css",
+      "PackagePath": "staticwebassets\\css\\stage.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\testimonials.css",
+      "PackagePath": "staticwebassets\\css\\testimonials.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\urun-detay.css",
+      "PackagePath": "staticwebassets\\css\\urun-detay.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\css\\urunler.css",
+      "PackagePath": "staticwebassets\\css\\urunler.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\data\\products.json",
+      "PackagePath": "staticwebassets\\data\\products.json"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\20240208_140236-islenmis-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\20240208_140236-islenmis-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\20240208_140306-islenmis-2-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\20240208_140306-islenmis-2-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\20240307_164352-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\20240307_164352-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\60-cm-2.jpeg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\60-cm-2.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\90-cm-2.jpeg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\90-cm-2.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\Elektrostatik-Filtreli-davlumbaz.jpeg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\Elektrostatik-Filtreli-davlumbaz.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\Filtreli-Davlumbaz-1.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\Filtreli-Davlumbaz-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\Filtreli-davlumbaz-2-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\Filtreli-davlumbaz-2-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\Filtreli-davlumbaz-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\Filtreli-davlumbaz-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\IMG_20240316_123750-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\IMG_20240316_123750-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\IMG_20240509_173918-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\IMG_20240509_173918-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\IMG_20240509_173956-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\IMG_20240509_173956-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\IMG_20240916_131820-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\IMG_20240916_131820-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\IMG_20240916_134909-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\IMG_20240916_134909-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\IMG_20240916_134916-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\IMG_20240916_134916-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\IMG_20241127_091426-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\IMG_20241127_091426-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\WhatsApp-Image-2023-07-27-at-19.24.49-1.jpeg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\WhatsApp-Image-2023-07-27-at-19.24.49-1.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\WhatsApp-Image-2023-07-27-at-19.24.49-2.jpeg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\WhatsApp-Image-2023-07-27-at-19.24.49-2.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\WhatsApp-Image-2023-07-27-at-19.24.49-4.jpeg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\WhatsApp-Image-2023-07-27-at-19.24.49-4.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\WhatsApp-Image-2023-07-27-at-19.24.49-7.jpeg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\WhatsApp-Image-2023-07-27-at-19.24.49-7.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\WhatsApp-Image-2024-02-05-at-16.20.12.jpeg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\WhatsApp-Image-2024-02-05-at-16.20.12.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\WhatsApp-Image-2024-11-29-at-11.48.45.jpeg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\WhatsApp-Image-2024-11-29-at-11.48.45.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\bacasiz-davlumbaz-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\bacasiz-davlumbaz-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\BacasizDav\\bacasiz-davlumbaz2-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\BacasizDav\\bacasiz-davlumbaz2-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Davegzoz\\Davlumbaz-Egzoz-Fani-1.png",
+      "PackagePath": "staticwebassets\\img\\Davegzoz\\Davlumbaz-Egzoz-Fani-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Davegzoz\\Davlumbaz-Egzoz-Fani-2li.png",
+      "PackagePath": "staticwebassets\\img\\Davegzoz\\Davlumbaz-Egzoz-Fani-2li.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Davegzoz\\Davlumbaz-Egzoz-Fani-3lu.png",
+      "PackagePath": "staticwebassets\\img\\Davegzoz\\Davlumbaz-Egzoz-Fani-3lu.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Davlumbaz-Egzoz-Fani.png",
+      "PackagePath": "staticwebassets\\img\\Davlumbaz-Egzoz-Fani.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Ekoloji-Unitesi-Otomatik-Yikamali.png",
+      "PackagePath": "staticwebassets\\img\\Ekoloji-Unitesi-Otomatik-Yikamali.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Elektrostatik-Filtre-2li.png",
+      "PackagePath": "staticwebassets\\img\\Elektrostatik-Filtre-2li.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Elektrostatik-Filtre-Ekoloji-Unitesi-Otomatik-Kontrol.png",
+      "PackagePath": "staticwebassets\\img\\Elektrostatik-Filtre-Ekoloji-Unitesi-Otomatik-Kontrol.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Elektrostatik-Filtre.png",
+      "PackagePath": "staticwebassets\\img\\Elektrostatik-Filtre.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Kaset-Tip-Aktif-Karbon-Filtre-1.png",
+      "PackagePath": "staticwebassets\\img\\Kaset-Tip-Aktif-Karbon-Filtre-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Kontrolpano\\Ekoloji-Unitesi-Kontrol-Panel-Lola.jpg",
+      "PackagePath": "staticwebassets\\img\\Kontrolpano\\Ekoloji-Unitesi-Kontrol-Panel-Lola.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Kontrolpano\\Ekoloji-Unitesi-Kontrol-Paneli-ana-sayfa.jpg",
+      "PackagePath": "staticwebassets\\img\\Kontrolpano\\Ekoloji-Unitesi-Kontrol-Paneli-ana-sayfa.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Kontrolpano\\Elektrostatik-Fİltre-Kontrol-Paneli-Timboo-1.jpg",
+      "PackagePath": "staticwebassets\\img\\Kontrolpano\\Elektrostatik-Fİltre-Kontrol-Paneli-Timboo-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\1212-300x213.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\1212-300x213.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Ashrae-Elektrostatik-filtre-tablosu-768x509.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Ashrae-Elektrostatik-filtre-tablosu-768x509.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Asrae-egzoz-partikul-oranlari-1024x561.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Asrae-egzoz-partikul-oranlari-1024x561.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Basit-pano-kablolamasi.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Basit-pano-kablolamasi.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Davlumbaz-tipleri.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Davlumbaz-tipleri.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\ESP-kollektor.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\ESP-kollektor.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Elektrostatik-filtre-prensibi.gif",
+      "PackagePath": "staticwebassets\\img\\Makale\\Elektrostatik-filtre-prensibi.gif"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Figur-1.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Figur-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Figur-2-600x386.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Figur-2-600x386.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Figur-3-600x380.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Figur-3-600x380.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Isi-Geir-Kazanim-Tablo-1-600x407.2qwvrjmt6h.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Isi-Geir-Kazanim-Tablo-1-600x407.2qwvrjmt6h.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Isi-Geir-Kazanim-Tablo-2-600x189.l5uhtyzcri.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Isi-Geir-Kazanim-Tablo-2-600x189.l5uhtyzcri.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Kanatli-Dirsek.jpeg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Kanatli-Dirsek.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Mutfak-Paneli.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Mutfak-Paneli.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Otomasyon-Panosu.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Otomasyon-Panosu.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Otomatik-Yikama-Sistemi-300x225.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Otomatik-Yikama-Sistemi-300x225.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\Partikul-Boyutlari-1024x561.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\Partikul-Boyutlari-1024x561.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\g5-600x800.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\g5-600x800.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\oto-1.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\oto-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\oto-2.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\oto-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\oto-3.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\oto-3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Makale\\otomatik-yikama-1.jpg",
+      "PackagePath": "staticwebassets\\img\\Makale\\otomatik-yikama-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Mangal\\Balkonda-dumansz-mangal-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\Mangal\\Balkonda-dumansz-mangal-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Mangal\\Dumansiz-Mangal-Olculer.jpg",
+      "PackagePath": "staticwebassets\\img\\Mangal\\Dumansiz-Mangal-Olculer.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Mangal\\Dumansiz-mangal-kapak-tam-acik-2.jpg",
+      "PackagePath": "staticwebassets\\img\\Mangal\\Dumansiz-mangal-kapak-tam-acik-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Mangal\\Dumansiz-mangal-kar-altinda.jpeg",
+      "PackagePath": "staticwebassets\\img\\Mangal\\Dumansiz-mangal-kar-altinda.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Mangal\\Dumansiz-mangal-on-2.jpg",
+      "PackagePath": "staticwebassets\\img\\Mangal\\Dumansiz-mangal-on-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Mangal\\Dumansiz-mangal-sag-2.jpg",
+      "PackagePath": "staticwebassets\\img\\Mangal\\Dumansiz-mangal-sag-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Mangal\\Dumansiz-mangal-sol-2.jpg",
+      "PackagePath": "staticwebassets\\img\\Mangal\\Dumansiz-mangal-sol-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Mangal\\Dumansiz-mangal-sol-kapak-acik-2.jpg",
+      "PackagePath": "staticwebassets\\img\\Mangal\\Dumansiz-mangal-sol-kapak-acik-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Mangal\\Terasda-dumansiz-mangal-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\Mangal\\Terasda-dumansiz-mangal-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Mangal\\Verandada-Dumansiz-Mangal-scaled.jpg",
+      "PackagePath": "staticwebassets\\img\\Mangal\\Verandada-Dumansiz-Mangal-scaled.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Otomatik-Yikamali-Elektrostatik-Filtre.png",
+      "PackagePath": "staticwebassets\\img\\Otomatik-Yikamali-Elektrostatik-Filtre.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\1.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\12.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\121.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\121.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\AK-elektrostatik-filtre-yıkama-otomatik.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\AK-elektrostatik-filtre-yıkama-otomatik.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\DS-elektrostatik-filtre-temizlliği.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\DS-elektrostatik-filtre-temizlliği.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\Davlumbaz-Egzoz-Fani-3lu.png",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\Davlumbaz-Egzoz-Fani-3lu.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\Ecology-Units.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\Ecology-Units.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\Ekoloji-Unitesi-Otomatik-Yikamali.png",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\Ekoloji-Unitesi-Otomatik-Yikamali.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\Elektrostatik-Filtre.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\Elektrostatik-Filtre.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\Elektrostatik-Fİltre-Kontrol-Paneli-Timboo-1.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\Elektrostatik-Fİltre-Kontrol-Paneli-Timboo-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\S-elektrostatik-filtre-temizliği.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\S-elektrostatik-filtre-temizliği.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\Timboo-elektrostatik-filtre-otomatik-yıkama.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\Timboo-elektrostatik-filtre-otomatik-yıkama.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\ecology-unit-autowash.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\ecology-unit-autowash.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\ecology-unit-with-automatic-washing-system.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\ecology-unit-with-automatic-washing-system.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\egzoz-fan-duvarı.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\egzoz-fan-duvarı.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\ekoloji-ünitesi-kumandası.jpeg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\ekoloji-ünitesi-kumandası.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\elektrostatik-filtre-3.png",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\elektrostatik-filtre-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\elektrostatik-filtre-grubu.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\elektrostatik-filtre-grubu.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\elektrostatik-filtre-kollektörü.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\elektrostatik-filtre-kollektörü.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\elektrostatik-filtre-otomasyon-panosu.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\elektrostatik-filtre-otomasyon-panosu.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\elektrostatik-filtre-otomatik-temizliği.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\elektrostatik-filtre-otomatik-temizliği.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\elektrostatik-filtre-otomatik-yıkama.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\elektrostatik-filtre-otomatik-yıkama.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\elektrostatik-filtre-temizlik-otomasyonu.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\elektrostatik-filtre-temizlik-otomasyonu.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\esp-kontrol-panosu.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\esp-kontrol-panosu.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\g4-1-1.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\g4-1-1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\g5-2.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\g5-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\g6-1-2.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\g6-1-2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\kartus-tip-3.png",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\kartus-tip-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\otomatik-yıkama-panosu.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\otomatik-yıkama-panosu.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\otomatik-yıkamalı-elektros-3.png",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\otomatik-yıkamalı-elektros-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\tavuk-dünyası-elektrostatik-filtre-kontrol-paneli.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\tavuk-dünyası-elektrostatik-filtre-kontrol-paneli.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\tavuk-dünyası-elektrostatik-filtre-otomatik-yıkamalı.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\tavuk-dünyası-elektrostatik-filtre-otomatik-yıkamalı.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Portfolio\\tdünaysı-otomatik-yıkama-paneli.jpg",
+      "PackagePath": "staticwebassets\\img\\Portfolio\\tdünaysı-otomatik-yıkama-paneli.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\Davlumbaz-Egzoz-Fani.png",
+      "PackagePath": "staticwebassets\\img\\Products\\Davlumbaz-Egzoz-Fani.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\Ekoloji-Unitesi-Otomatik-Yikamali.png",
+      "PackagePath": "staticwebassets\\img\\Products\\Ekoloji-Unitesi-Otomatik-Yikamali.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\Elektrostatik-Filtre-Ekoloji-Unitesi-Otomatik-Kontrol.png",
+      "PackagePath": "staticwebassets\\img\\Products\\Elektrostatik-Filtre-Ekoloji-Unitesi-Otomatik-Kontrol.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\Elektrostatik-Filtre-Temizlik-Kimyasalı.png",
+      "PackagePath": "staticwebassets\\img\\Products\\Elektrostatik-Filtre-Temizlik-Kimyasalı.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\Elektrostatik-Filtre.png",
+      "PackagePath": "staticwebassets\\img\\Products\\Elektrostatik-Filtre.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\Isi-Geir-Kazanim-Tablo-1-600x407.jpg",
+      "PackagePath": "staticwebassets\\img\\Products\\Isi-Geir-Kazanim-Tablo-1-600x407.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\Isi-Geir-Kazanim-Tablo-2-600x189.jpg",
+      "PackagePath": "staticwebassets\\img\\Products\\Isi-Geir-Kazanim-Tablo-2-600x189.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\Kanal-Tipi-Elektrostatik-Filtre.png",
+      "PackagePath": "staticwebassets\\img\\Products\\Kanal-Tipi-Elektrostatik-Filtre.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\Kaset-Tip-Aktif-Karbon-Filtre.png",
+      "PackagePath": "staticwebassets\\img\\Products\\Kaset-Tip-Aktif-Karbon-Filtre.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\Otomatik-Yikamali-Elektrostatik-Filtre.png",
+      "PackagePath": "staticwebassets\\img\\Products\\Otomatik-Yikamali-Elektrostatik-Filtre.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\bacasiz-davlumbaz.jpeg",
+      "PackagePath": "staticwebassets\\img\\Products\\bacasiz-davlumbaz.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\davlumbazdan-ısı-geri-kazanım.gif",
+      "PackagePath": "staticwebassets\\img\\Products\\davlumbazdan-ısı-geri-kazanım.gif"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\dumansiz-mangal.png",
+      "PackagePath": "staticwebassets\\img\\Products\\dumansiz-mangal.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\egsoz-sistemi.png",
+      "PackagePath": "staticwebassets\\img\\Products\\egsoz-sistemi.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\ekoloji-unitesi-otomatik-yıkama.gif",
+      "PackagePath": "staticwebassets\\img\\Products\\ekoloji-unitesi-otomatik-yıkama.gif"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\kanal-2li.png",
+      "PackagePath": "staticwebassets\\img\\Products\\kanal-2li.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\kanal-3lü.png",
+      "PackagePath": "staticwebassets\\img\\Products\\kanal-3lü.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\kartus-tip-1.png",
+      "PackagePath": "staticwebassets\\img\\Products\\kartus-tip-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\kartus-tip-2.png",
+      "PackagePath": "staticwebassets\\img\\Products\\kartus-tip-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\Products\\kartus-tip-3.png",
+      "PackagePath": "staticwebassets\\img\\Products\\kartus-tip-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\davlumbazdan-ısı-geri-kazanım.gif",
+      "PackagePath": "staticwebassets\\img\\davlumbazdan-ısı-geri-kazanım.gif"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\egsoz-sistemi.png",
+      "PackagePath": "staticwebassets\\img\\egsoz-sistemi.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\ekol-unit-3.png",
+      "PackagePath": "staticwebassets\\img\\ekol-unit-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\elektrostatik-filtre-3.png",
+      "PackagePath": "staticwebassets\\img\\elektrostatik-filtre-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\end1.png",
+      "PackagePath": "staticwebassets\\img\\end1.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\end2.jpg",
+      "PackagePath": "staticwebassets\\img\\end2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\ev1.jpg",
+      "PackagePath": "staticwebassets\\img\\ev1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\ev2.jpeg",
+      "PackagePath": "staticwebassets\\img\\ev2.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\fair-logo.png",
+      "PackagePath": "staticwebassets\\img\\fair-logo.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\gallery1.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\gallery2.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\gallery3.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\gallery4.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\gallery5.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\gallery6.jpg",
+      "PackagePath": "staticwebassets\\img\\gallery6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\hero-hood.jpg.webp",
+      "PackagePath": "staticwebassets\\img\\hero-hood.jpg.webp"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\kartus-tip-1.png",
+      "PackagePath": "staticwebassets\\img\\kartus-tip-1.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\kartus-tip-2.png",
+      "PackagePath": "staticwebassets\\img\\kartus-tip-2.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\kartus-tip-3.png",
+      "PackagePath": "staticwebassets\\img\\kartus-tip-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\kaset-tip-akt-karb-fil-3.png",
+      "PackagePath": "staticwebassets\\img\\kaset-tip-akt-karb-fil-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\img\\otomatik-yikamali-elektros-3.png",
+      "PackagePath": "staticwebassets\\img\\otomatik-yikamali-elektros-3.png"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\dist\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery\\dist\\jquery.slim.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.js"
+    },
+    {
+      "Id": "C:\\Users\\Orkun\\Desktop\\fair-project_nocomments\\fair-project\\wwwroot\\lib\\jquery\\dist\\jquery.slim.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.slim.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.fair-project.props",
+      "PackagePath": "build\\fair-project.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.fair-project.props",
+      "PackagePath": "buildMultiTargeting\\fair-project.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.fair-project.props",
+      "PackagePath": "buildTransitive\\fair-project.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.fair-project.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.fair-project.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

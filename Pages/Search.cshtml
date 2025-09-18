@@ -1,0 +1,36 @@
+@page
+@model SearchModel
+@{
+    ViewData["Title"] = "Arama";
+}
+
+<section class="sec">
+  <div class="ct">
+    <h1>Arama</h1>
+    <p class="muted">Aranan ifade: <strong>@Model.Query</strong></p>
+
+    @if (string.IsNullOrWhiteSpace(Model.Query))
+    {
+      <p class="muted">Lütfen bir arama ifadesi girin.</p>
+    }
+    else if (Model.Results.Count == 0)
+    {
+      <p>Sonuç bulunamadı.</p>
+    }
+    else
+    {
+      <div class="grid two">
+        @foreach (var item in Model.Results)
+        {
+          <article class="card">
+            <h3 style="margin:0 0 4px">@item.Title</h3>
+            @if(!string.IsNullOrWhiteSpace(item.Snippet)){
+              <p class="muted" style="margin:0 0 8px">@item.Snippet</p>
+            }
+            <a class="btn" href="@item.Url">Görüntüle →</a>
+          </article>
+        }
+      </div>
+    }
+  </div>
+</section>

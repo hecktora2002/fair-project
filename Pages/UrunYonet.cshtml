@@ -1,0 +1,373 @@
+@page
+@{
+    ViewData["Title"] = "Ürün Yönetimi";
+}
+
+<section class="admin ct">
+  <header class="hero">
+    <div class="hero__titles">
+      <h1>Ürün Yönetimi</h1>
+      <p class="muted">Listele • Ara • Ekle • Güncelle • Sil</p>
+    </div>
+    <div class="hero__actions">
+      <button class="btn btn--ghost" id="refreshBtn" title="Yenile">
+        <svg width="18" height="18" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M21 4v6h-6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        Yenile
+      </button>
+    </div>
+  </header>
+
+  
+  <div class="toolbar">
+    <div class="search">
+      <svg width="18" height="18" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M20 20l-3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      <input id="q" placeholder="Başlık veya açıklama ile ara…" />
+      <button class="btn" id="searchBtn">Ara</button>
+      <button class="btn btn--ghost" id="clearBtn">Temizle</button>
+    </div>
+    <div class="counter"><span id="count">0</span> kayıt</div>
+  </div>
+
+  
+  <div class="card">
+    <div class="card__head">
+      <strong>Yeni Ürün Ekle</strong>
+      <span class="hint">Zorunlu alan: Başlık</span>
+    </div>
+    <form id="createForm" class="grid">
+      <label>
+        <span>Başlık *</span>
+        <input name="Title" required />
+      </label>
+
+      <label>
+        <span>URL</span>
+        <input name="Url" placeholder="/UrunDetay/slug veya https://..." />
+      </label>
+
+      <label>
+        <span>Görsel (ImageUrl)</span>
+        <input name="ImageUrl" placeholder="/img/products/slug.jpg veya https://..." />
+      </label>
+
+      <label class="full">
+        <span>Açıklama</span>
+        <textarea name="Description" rows="3"></textarea>
+      </label>
+
+      <label class="full">
+        <span>Etiketler</span>
+        <input name="Tags" placeholder="ekoloji, filtre, davlumbaz" />
+      </label>
+
+      <div class="actions">
+        <button class="btn btn--primary" type="submit">
+          <svg width="18" height="18" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          Kaydet
+        </button>
+      </div>
+    </form>
+  </div>
+
+  
+  <div class="card">
+    <div class="card__head">
+      <strong>Ürünler</strong>
+      <span class="hint">Satır içi düzenle → Kaydet / Sil</span>
+    </div>
+    <div class="tableWrap">
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th style="width:72px">ID</th>
+            <th>Başlık</th>
+            <th>URL</th>
+            <th style="width:220px">Görsel</th>
+            <th>Açıklama</th>
+            <th style="width:260px">Etiketler</th>
+            <th style="width:180px"></th>
+          </tr>
+        </thead>
+        <tbody id="tbody">
+          <tr><td colspan="7" class="muted">Yükleniyor…</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+
+<div id="toast" class="toast" hidden></div>
+<div id="overlay" class="overlay">
+  <div class="spinner"></div>
+</div>
+
+@section Scripts {
+<script>
+(() => {
+  const $ = (s, r=document)=>r.querySelector(s);
+  const $$ = (s, r=document)=>[...r.querySelectorAll(s)];
+  const tbody = $("#tbody");
+  const inputQ = $("#q");
+  const toast = $("#toast");
+  const overlay = $("#overlay");
+  const countEl = $("#count");
+
+  function showOverlay(on){ overlay.classList.toggle('is-open', !!on); }
+  function showToast(msg, type="ok"){
+    toast.textContent = msg;
+    toast.className = "toast " + type;
+    toast.hidden = false;
+    setTimeout(()=> toast.hidden = true, 2400);
+  }
+  function esc(s){ return String(s ?? "")
+    .replaceAll("&","&amp;").replaceAll("<","&lt;")
+    .replaceAll(">","&gt;").replaceAll('"',"&quot;"); }
+  function pills(tags){
+    const arr = Array.isArray(tags) ? tags : [];
+    if(!arr.length) return `<span class="muted">—</span>`;
+    return `<div class="pills">` + arr.map(t => `<span class="pill">${esc(t)}</span>`).join("") + `</div>`;
+  }
+
+  function row(p){
+    const img = p.imageUrl ? esc(p.imageUrl) : "";
+    return `
+      <tr data-id="${p.id}">
+        <td class="id">#${p.id}</td>
+        <td><input class="in" data-k="title" value="${esc(p.title)}"/></td>
+        <td><input class="in" data-k="url" value="${esc(p.url)}"/></td>
+        <td>
+          <div class="imgCell">
+            <img src="${img}" alt="" onerror="this.style.display='none'">
+            <input class="in" data-k="imageUrl" placeholder="/img/products/slug.jpg" value="${img}" />
+          </div>
+        </td>
+        <td><textarea class="in" data-k="description" rows="2">${esc(p.description)}</textarea></td>
+        <td>
+          <input class="in" data-k="tags" value="${esc((p.tags||[]).join(', '))}" />
+          <div class="tagsPreview">${pills(p.tags)}</div>
+        </td>
+        <td class="actions">
+          <button class="btn btn--primary" data-act="save">Kaydet</button>
+          <button class="btn btn--danger" data-act="del">Sil</button>
+        </td>
+      </tr>`;
+  }
+
+  
+  async function fetchJson(url, opts={}, timeoutMs=8000){
+    const ctrl = new AbortController();
+    const id = setTimeout(()=>ctrl.abort("timeout"), timeoutMs);
+    try{
+      const res = await fetch(url, { ...opts, signal: ctrl.signal });
+      if(!res.ok) throw new Error("http " + res.status);
+
+      
+      if (res.status === 204) return {};
+      const cl = res.headers.get("content-length");
+      if (cl === "0") return {};
+
+      const ct = res.headers.get("content-type") || "";
+      if(!ct.includes("application/json")){
+        
+        return {};
+      }
+      return await res.json();
+    } finally{
+      clearTimeout(id);
+    }
+  }
+
+  
+  async function load(q=""){
+    try{
+      showOverlay(true);
+      const u = '/api/products' + (q ? ('?q=' + encodeURIComponent(q)) : '');
+      const list = await fetchJson(u);
+      countEl.textContent = Array.isArray(list) ? list.length : 0;
+      tbody.innerHTML = (list.length ? list.map(row).join("") : `<tr><td colspan="7" class="muted">Kayıt bulunamadı.</td></tr>`);
+    }catch(err){
+      console.error(err);
+      tbody.innerHTML = `<tr><td colspan="7" class="err">Liste yüklenemedi. <small>(/api/products)</small></td></tr>`;
+      showToast("API ulaşılamıyor veya JSON değil.", "err");
+    }finally{
+      showOverlay(false);
+    }
+  }
+
+  $("#searchBtn").addEventListener("click", ()=> load(inputQ.value.trim()));
+  $("#clearBtn").addEventListener("click", ()=>{ inputQ.value=""; load(""); });
+  $("#refreshBtn").addEventListener("click", ()=> load(inputQ.value.trim()));
+
+  
+  $("#createForm").addEventListener("submit", async (e)=>{
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    const body = {
+      title: fd.get("Title"),
+      url: fd.get("Url"),
+      imageUrl: fd.get("ImageUrl"),
+      description: fd.get("Description"),
+      tags: String(fd.get("Tags")||"").split(",").map(s=>s.trim()).filter(Boolean)
+    };
+    try{
+      showOverlay(true);
+      await fetchJson("/api/products", {
+        method:"POST", headers:{ "Content-Type":"application/json" }, body: JSON.stringify(body)
+      });
+      e.target.reset();
+      showToast("Ürün eklendi");
+      load(inputQ.value.trim());
+    }catch(err){
+      console.error(err);
+      showToast("Kaydedilemedi (/api/products POST)", "err");
+    }finally{ showOverlay(false); }
+  });
+
+  
+  tbody.addEventListener("click", async (e)=>{
+    const btn = e.target.closest("button");
+    if(!btn) return;
+    const act = btn.dataset.act;
+    const tr = e.target.closest("tr[data-id]");
+    const id = tr?.dataset.id;
+    if(!id) return;
+
+    if(act === "save"){
+      const body = {};
+      $$(".in", tr).forEach(inp => {
+        const key = inp.dataset.k;
+        if(key === "tags"){
+          body.tags = inp.value.split(",").map(s=>s.trim()).filter(Boolean);
+        }else{
+          body[key] = inp.value;
+        }
+      });
+      try{
+        showOverlay(true);
+        await fetchJson("/api/products/"+id, {
+          method:"PUT", headers:{ "Content-Type":"application/json" }, body: JSON.stringify(body)
+        });
+        showToast("Kaydedildi");
+        load(inputQ.value.trim());
+      }catch(err){
+        console.error(err);
+        showToast("Kaydedilemedi (/api/products PUT)", "err");
+      }finally{ showOverlay(false); }
+    }
+
+    if(act === "del"){
+      if(!confirm(`#${id} silinsin mi?`)) return;
+      try{
+        showOverlay(true);
+        await fetchJson("/api/products/"+id, { method:"DELETE" });
+        showToast("Silindi");
+        tr.remove();
+        if(!tbody.children.length) load(inputQ.value.trim());
+      }catch(err){
+        console.error(err);
+        showToast("Silinemedi (/api/products DELETE)", "err");
+      }finally{ showOverlay(false); }
+    }
+  });
+
+  
+  tbody.addEventListener("input", (e)=>{
+    const inp = e.target;
+    if(!(inp instanceof HTMLInputElement) && !(inp instanceof HTMLTextAreaElement)) return;
+
+    if(inp.dataset.k === "tags"){
+      const tr = inp.closest("tr");
+      const pv = tr.querySelector(".tagsPreview");
+      const arr = inp.value.split(",").map(s=>s.trim()).filter(Boolean);
+      pv.innerHTML = pills(arr);
+    }
+
+    if(inp.dataset.k === "imageUrl"){
+      const tr = inp.closest("tr");
+      const im = tr.querySelector(".imgCell img");
+      im.style.display = inp.value ? "block" : "none";
+      if (inp.value) im.src = inp.value;
+    }
+  });
+
+  
+  load("");
+})();
+</script>
+}
+
+<style>
+:root{
+  --ink:#0f172a; --muted:#64748b; --line:#e2e8f0; --paper:#fff;
+  --bg:#f8fafc; --ok:#16a34a; --err:#dc2626; --cta:#0ea5e9; --cta2:#6366f1;
+}
+html,body{background:var(--bg);color:var(--ink);}
+.ct{max-width:1200px;margin:auto;padding:0 24px}
+
+
+.hero{display:flex;justify-content:space-between;align-items:flex-end;padding:24px 0 12px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.hero h1{margin:0;font-size:28px;letter-spacing:.3px;background:linear-gradient(90deg,var(--cta),var(--cta2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .muted{margin:4px 0 0;color:var(--muted);font-size:14px}
+.hero__actions{display:flex;gap:8px}
+
+
+.toolbar{display:flex;justify-content:space-between;align-items:center;margin:16px 0 20px}
+.search{display:flex;gap:8px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+.search input{border:none;outline:none;min-width:260px}
+.counter{color:var(--muted);font-size:14px}
+
+
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 6px 20px rgba(15,23,42,.05);padding:16px;margin:14px 0}
+.card__head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.card__head .hint{color:var(--muted);font-size:12px}
+
+
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid .full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:6px;font-size:13px}
+input,textarea{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff}
+input:focus,textarea:focus{outline:2px solid rgba(14,165,233,.25)}
+.actions{display:flex;gap:8px;margin-top:4px}
+
+
+.tableWrap{overflow:auto;border:1px solid var(--line);border-radius:12px}
+.tbl{width:100%;border-collapse:separate;border-spacing:0}
+.tbl thead th{position:sticky;top:0;background:#fafafa;border-bottom:1px solid var(--line);text-align:left;padding:10px 12px;font-size:13px;color:#334155}
+.tbl tbody td{padding:10px 12px;border-bottom:1px solid #f1f5f9;vertical-align:top}
+.tbl tbody tr:hover{background:#fcfcff}
+.tbl .id{color:var(--muted)}
+.in{width:100%}
+.tagsPreview{margin-top:6px}
+.pills{display:flex;gap:6px;flex-wrap:wrap}
+.pill{background:#eef2ff;border:1px solid #e0e7ff;color:#3730a3;padding:3px 8px;border-radius:999px;font-size:12px}
+
+
+.imgCell{display:flex;gap:8px;align-items:flex-start}
+.imgCell img{width:72px;height:56px;object-fit:cover;border-radius:8px;border:1px solid #e5e7eb}
+
+
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;padding:8px 12px;border-radius:10px;cursor:pointer}
+.btn:hover{background:#f8fafc}
+.btn--primary{background:#0ea5e9;border-color:#0ea5e9;color:#fff}
+.btn--primary:hover{filter:brightness(0.98)}
+.btn--ghost{background:#fff}
+.btn--danger{background:#fee2e2;border-color:#fecaca}
+.btn--danger:hover{background:#fde8e8}
+
+
+.toast{position:fixed;right:20px;bottom:20px;background:#111827;color:#fff;padding:10px 14px;border-radius:10px;box-shadow:0 10px 20px rgba(0,0,0,.15);opacity:.98}
+.toast.err{background:#991b1b}
+
+.overlay{position:fixed; inset:0; display:none; place-items:center;
+         background:rgba(15,23,42,.08); backdrop-filter:saturate(120%) blur(1.5px); z-index:9999}
+.overlay.is-open{display:grid}
+
+.spinner{width:34px;height:34px;border:3px solid #dbeafe; border-top-color:#3b82f6;
+         border-radius:50%; animation:spin .8s linear infinite}
+@@keyframes spin { to { transform: rotate(360deg); } }
+
+
+.muted{color:var(--muted)}
+.err{color:#b91c1c}
+</style>

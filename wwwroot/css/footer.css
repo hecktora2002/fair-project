@@ -1,0 +1,4 @@
+
+.ft{border-top:1px solid var(--line); padding:28px 0; background:#fff; color:#64748b}
+.ft-inner{display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap}
+.ft a{color:#475569}

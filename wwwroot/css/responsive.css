@@ -1,0 +1,52 @@
+    
+@media (max-width:900px){
+  .nav{min-height:70px}
+  .brand-logo{height:34px}
+  .menu{gap:12px}
+  .dropdown-content{min-width:200px}
+}
+@media (max-width:640px){
+  .brand-logo{height:28px}
+  .menu a,.dropbtn{padding:8px 10px; font-size:14px}
+}
+
+
+
+
+
+@media (min-width: 992px){
+  
+  .hd .brand .brand-logo{
+    height: 88px !important;     
+    width: auto !important;
+    max-height: none !important;
+    min-height: 88px !important;
+    image-rendering: auto;
+  }
+
+  
+  .hd .nav img{
+    max-height: none !important;
+  }
+
+  
+  .hd .nav{
+    min-height: 104px !important;      
+    align-items: center !important;
+  }
+
+  
+  .hd .brand{
+    display: flex;
+    align-items: center;
+    padding: 6px 0;
+  }
+}
+
+
+@media (min-width: 1280px){
+  .hd .brand .brand-logo{
+    height: 96px !important;
+    min-height: 96px !important;
+  }
+}

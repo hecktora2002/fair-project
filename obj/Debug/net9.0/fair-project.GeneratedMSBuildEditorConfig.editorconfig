@@ -1,0 +1,173 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = fair_project
+build_property.RootNamespace = fair_project
+build_property.ProjectDir = C:\Users\Orkun\Desktop\fair-project_datateam\fair-project\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\Orkun\Desktop\fair-project_datateam\fair-project
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Galeri.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcR2FsZXJpLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Hakkimizda.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSGFra2ltaXpkYS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Iletisim.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSWxldGlzaW0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Makale/EkolojiUnitesiOtomasyonPaneli.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWFrYWxlXEVrb2xvamlVbml0ZXNpT3RvbWFzeW9uUGFuZWxpLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Makale/ElektrostatikFiltreliEkolojiUnitesi.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWFrYWxlXEVsZWt0cm9zdGF0aWtGaWx0cmVsaUVrb2xvamlVbml0ZXNpLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Makale/ElektrostatikFiltreUygulamalari.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWFrYWxlXEVsZWt0cm9zdGF0aWtGaWx0cmVVeWd1bGFtYWxhcmkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Makale/EndustriyelMutfaklarIcinDavlumbazExhaustHoodFeatures.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWFrYWxlXEVuZHVzdHJpeWVsTXV0ZmFrbGFySWNpbkRhdmx1bWJhekV4aGF1c3RIb29kRmVhdHVyZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Makale/IsiGeriKazanimSistemiDegiskenDebiliHavalandirmaSistemi.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWFrYWxlXElzaUdlcmlLYXphbmltU2lzdGVtaURlZ2lza2VuRGViaWxpSGF2YWxhbmRpcm1hU2lzdGVtaS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Makale/MutfakDavlumbazlarindanIsiGeriKazanimiVeOzellikleri.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWFrYWxlXE11dGZha0Rhdmx1bWJhemxhcmluZGFuSXNpR2VyaUthemFuaW1pVmVPemVsbGlrbGVyaS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Makale/OtomatikYikamaSistemi.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWFrYWxlXE90b21hdGlrWWlrYW1hU2lzdGVtaS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Projeler.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvamVsZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Search.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2VhcmNoLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Teklif.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGVrbGlmLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Urun.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunDetay.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bkRldGF5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunDetay/Bacasiz-Davlumbaz.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bkRldGF5XEJhY2FzaXotRGF2bHVtYmF6LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunDetay/Davlumbaz-egzoz-fani.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bkRldGF5XERhdmx1bWJhei1lZ3pvei1mYW5pLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunDetay/Davlumbaz-Egzoz-Sistemleri-Otomasyonu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bkRldGF5XERhdmx1bWJhei1FZ3pvei1TaXN0ZW1sZXJpLU90b21hc3lvbnUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunDetay/Davlumbazdan-isi-geri-kazanim-sistemi.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bkRldGF5XERhdmx1bWJhemRhbi1pc2ktZ2VyaS1rYXphbmltLXNpc3RlbWkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunDetay/Dumansiz-Mangal.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bkRldGF5XER1bWFuc2l6LU1hbmdhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunDetay/Ekoloji-Unitesi-Otomatik-Yikamali.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bkRldGF5XEVrb2xvamktVW5pdGVzaS1PdG9tYXRpay1ZaWthbWFsaS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunDetay/Elektrostatik-Filtre-Kontrol-Panosu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bkRldGF5XEVsZWt0cm9zdGF0aWstRmlsdHJlLUtvbnRyb2wtUGFub3N1LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunDetay/Elektrostatik-Filtre-Temizlik-Kimyasali.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bkRldGF5XEVsZWt0cm9zdGF0aWstRmlsdHJlLVRlbWl6bGlrLUtpbXlhc2FsaS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunDetay/Elektrostatik-Filtre.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bkRldGF5XEVsZWt0cm9zdGF0aWstRmlsdHJlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunDetay/Kanal-Tipi-Elektrostatik-Filtre.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bkRldGF5XEthbmFsLVRpcGktRWxla3Ryb3N0YXRpay1GaWx0cmUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunDetay/Otomatik-Yikamali-Elektrostatik-Filtre.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bkRldGF5XE90b21hdGlrLVlpa2FtYWxpLUVsZWt0cm9zdGF0aWstRmlsdHJlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunKategori.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bkthdGVnb3JpLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Urunler.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bmxlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/UrunYonet.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXJ1bllvbmV0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/Orkun/Desktop/fair-project_datateam/fair-project/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-3n14bmkcug

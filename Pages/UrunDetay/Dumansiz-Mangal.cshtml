@@ -1,0 +1,248 @@
+    @page "/UrunDetay/dumansiz-mangal"
+@{
+    ViewData["Title"] = "Dumansız Mangal – Bacasız, Komşu Dostu";
+}
+
+@section Styles{
+<style>
+
+.dm{--ink:#0e1726;--muted:#5b6477;--line:#e6e9ee;--paper:#fff;--bg:#f7f9fc;
+     --green:#13a538;--green-2:#0f8f31;--glass:rgba(255,255,255,.72)}
+.dm .ct{max-width:1120px;margin:auto;padding:0 22px}
+
+
+.gallery{
+  margin:14px 0 22px; position:relative; border-radius:18px; overflow:hidden;
+  background: radial-gradient(1100px 520px at -10% -30%, #1b3929 0%, rgba(27,57,41,0) 60%),
+              linear-gradient(135deg,#0e1726 0%, #163f2b 35%, #13a538 100%);
+  box-shadow:0 14px 34px rgba(14,23,38,.18);
+}
+.g-top{display:flex;align-items:center;justify-content:space-between;color:#fff;padding:14px 16px}
+.g-title{font-weight:800;letter-spacing:.3px}
+.g-progress{height:3px;background:rgba(255,255,255,.25);border-radius:999px;flex:1;margin-left:14px;overflow:hidden}
+.g-bar{height:100%;width:0;background:#fff;opacity:.85;transition:width .25s linear}
+
+
+.g-viewport{position:relative;overflow:hidden}
+.g-track{display:flex;touch-action:pan-y;will-change:transform}
+.g-slide{min-width:100%;height:520px;position:relative;user-select:none}
+.g-slide img{
+  width:100%;height:100%;object-fit:cover;display:block;filter:saturate(1.02);
+  transform:scale(1.02);transition:transform .7s cubic-bezier(.22,.61,.36,1);
+}
+.g-slide.is-active img{transform:scale(1)} 
+
+
+.g-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;border:none;
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+  color:#0e1726;background:var(--glass);backdrop-filter:blur(8px);cursor:pointer;
+  box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.g-arrow:hover{background:#fff}
+.g-prev{left:16px}
+.g-next{right:16px}
+
+
+.g-thumbs{display:flex;gap:8px;padding:10px;flex-wrap:nowrap;overflow:auto;background:rgba(255,255,255,.06)}
+.g-thumb{
+  width:96px;height:64px;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  overflow:hidden;cursor:pointer;flex:0 0 auto;position:relative
+}
+.g-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.g-thumb:after{
+  content:"";position:absolute;inset:0;border-radius:10px;box-shadow:inset 0 0 0 2px transparent;transition:box-shadow .2s
+}
+.g-thumb.is-active:after{box-shadow:inset 0 0 0 2px #fff}
+
+
+.dm h1{font-size:clamp(24px,3vw,36px);font-weight:800;color:#0e1726;margin:4px 0 10px}
+.section{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;margin:18px 0;box-shadow:0 12px 28px rgba(14,23,38,.06)}
+.section h2{font-size:clamp(18px,2.2vw,22px);margin:0 0 10px;color:#0f1a2b;letter-spacing:.2px}
+.section p{margin:10px 0;line-height:1.8;color:#2b3a52}
+.section a{color:var(--green);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.section a:hover{color:var(--green-2)}
+.note{border-left:4px solid var(--green);padding-left:12px}
+
+
+.lb{border:none;padding:0;background:transparent}
+.lb::backdrop{background:rgba(0,0,0,.55)}
+.lb img{max-width:92vw;max-height:86vh;border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.lb .lb-x{position:fixed;top:22px;right:calc(5vw + 6px);width:40px;height:40px;border-radius:999px;border:none;background:#fff;color:#111;font-size:24px;line-height:40px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+
+
+@@media (max-width: 980px){ .g-slide{height:420px} }
+@@media (max-width: 560px){ .g-slide{height:320px} .g-thumb{width:80px;height:54px} }
+</style>
+}
+
+<section class="dm">
+  <div class="ct">
+
+    
+    <div class="gallery" id="gallery">
+      <div class="g-top">
+        <div class="g-title">Dumansız Mangal – Galeri</div>
+        <div class="g-progress"><div class="g-bar" id="gBar"></div></div>
+      </div>
+
+      <div class="g-viewport" id="gViewport" aria-live="polite">
+        <button class="g-arrow g-prev" aria-label="Önceki" id="gPrev">‹</button>
+        <button class="g-arrow g-next" aria-label="Sonraki" id="gNext">›</button>
+
+        <div class="g-track" id="gTrack">
+          
+          <div class="g-slide is-active"><img class="zoomable" src="~/img/Mangal/Balkonda-dumansz-mangal-scaled.jpg" alt="Balkonda dumansız mangal" onerror="this.style.display='none'"></div>
+          <div class="g-slide"><img class="zoomable" src="~/img/Mangal/Dumansiz-mangal-kapak-tam-acik-2.jpg" alt="Kapak tam açık" onerror="this.style.display='none'"></div>
+          <div class="g-slide"><img class="zoomable" src="~/img/Mangal/Dumansiz-mangal-kar-altinda.jpeg" alt="Kar altında dumansız mangal" onerror="this.style.display='none'"></div>
+          <div class="g-slide"><img class="zoomable" src="~/img/Mangal/Dumansiz-Mangal-Olculer.jpg" alt="Dumansız mangal ölçüler" onerror="this.style.display='none'"></div>
+          <div class="g-slide"><img class="zoomable" src="~/img/Mangal/Dumansiz-mangal-on-2.jpg" alt="Ön görünüm" onerror="this.style.display='none'"></div>
+          <div class="g-slide"><img class="zoomable" src="~/img/Mangal/Dumansiz-mangal-sag-2.jpg" alt="Sağ yan" onerror="this.style.display='none'"></div>
+          <div class="g-slide"><img class="zoomable" src="~/img/Mangal/Dumansiz-mangal-sol-2.jpg" alt="Sol yan" onerror="this.style.display='none'"></div>
+          <div class="g-slide"><img class="zoomable" src="~/img/Mangal/Dumansiz-mangal-sol-kapak-acik-2.jpg" alt="Sol kapak açık" onerror="this.style.display='none'"></div>
+          <div class="g-slide"><img class="zoomable" src="~/img/Mangal/Terasda-dumansiz-mangal-scaled.jpg" alt="Terasta dumansız mangal" onerror="this.style.display='none'"></div>
+          <div class="g-slide"><img class="zoomable" src="~/img/Mangal/Verandada-Dumansiz-Mangal-scaled.jpg" alt="Verandada dumansız mangal" onerror="this.style.display='none'"></div>
+        </div>
+      </div>
+
+      
+      <div class="g-thumbs" id="gThumbs" aria-label="Önizlemeler">
+        <button class="g-thumb is-active" data-i="0"><img src="~/img/Mangal/Balkonda-dumansz-mangal-scaled.jpg" alt=""></button>
+        <button class="g-thumb" data-i="1"><img src="~/img/Mangal/Dumansiz-mangal-kapak-tam-acik-2.jpg" alt=""></button>
+        <button class="g-thumb" data-i="2"><img src="~/img/Mangal/Dumansiz-mangal-kar-altinda.jpeg" alt=""></button>
+        <button class="g-thumb" data-i="3"><img src="~/img/Mangal/Dumansiz-Mangal-Olculer.jpg" alt=""></button>
+        <button class="g-thumb" data-i="4"><img src="~/img/Mangal/Dumansiz-mangal-on-2.jpg" alt=""></button>
+        <button class="g-thumb" data-i="5"><img src="~/img/Mangal/Dumansiz-mangal-sag-2.jpg" alt=""></button>
+        <button class="g-thumb" data-i="6"><img src="~/img/Mangal/Dumansiz-mangal-sol-2.jpg" alt=""></button>
+        <button class="g-thumb" data-i="7"><img src="~/img/Mangal/Dumansiz-mangal-sol-kapak-acik-2.jpg" alt=""></button>
+        <button class="g-thumb" data-i="8"><img src="~/img/Mangal/Terasda-dumansiz-mangal-scaled.jpg" alt=""></button>
+        <button class="g-thumb" data-i="9"><img src="~/img/Mangal/Verandada-Dumansiz-Mangal-scaled.jpg" alt=""></button>
+      </div>
+    </div>
+
+    <h1>Dumansız Mangal</h1>
+
+    
+    <article class="section">
+      <h2>Bacasız Dumansız Mangal</h2>
+      <p>Bahçenizde, terasınızda mangal yapıyorsunuz ama dumanından hem kendiniz rahatsız oluyorsunuz hem de komşularınız rahatsız oluyor. Mangal yapıyorsunuz ama misafirlerinizle dostlarınızla oturup sohbet edemiyorsunuz, çünkü gidip duş almanız ve üstünüzü değiştirmeniz gerekiyor. Veya, komşularınızın rahatsız olacağını düşündüğünüz için mangal yapmıyorsunuz. Bacasız dumansız mangal ürünümüz tam sizin ihtiyacınıza göre.</p>
+      <p>Dumansız mangal ürünümüzle klasik anlamda odun kömürü ile mangalınızı yaparken çevreye duman yaymazsınız. Mangal üzerinde bulunan elektrostatik filtre mangaldan çıkan dumanı tutar ve etrafa yayılmasını engeller. Kendiniz de misafirleriniz de komşularınızda mangal dumanından kurtulmuş olur. Mangal kapalı davlumbaz yapısı içine yerleştirilmiştir. Üzerinde bulunan fan mangaldan çıkan dumanı davlumbaz içerisinden filtreye doğru çektiği için davlumbaz içerisinden dışarıya duman kaçışı azaltılmıştır. Bu sayede mangal yaparken duman altında kalmaktan ve mangal kokmaktan kurtulmuş olursunuz.</p>
+      <p>Dumansız mangalın içinde bulunan mangalımız 40×30 cm ölçülerindedir. Üzerinde paslanmaz çelikten imal, yağ kanallı oluklu ızgarası vardır. Mangalın altı kömürün uzun süreli kullanımını ve daha stabil bir ısı vermesini sağlayan, restoranlarda da kullanılan termal taşla döşenmiştir. Aynı miktarda odun kömürü ile daha uzun süre mangal yapabilirsiniz ve ateşiniz daha stabil ısı verir.</p>
+      <p>Cihaz üzerinde bulunan ön filtre ve elektrostatik filtreyi ev tipi bulaşık makinasında yıkayabilirsiniz.</p>
+      <p class="note"><strong>Uyarı:</strong> Elektriği kesmeden filtre kapağını açmayınız, güç kartı zarar görür.</p>
+      <p>Ürünümüz galvaniz sac üzeri fırın boyalıdır.</p>
+      <p>Dumansız mangalımızın videosunu <a href="#video">buradan</a> seyredebilirsiniz.</p>
+    </article>
+
+    <article class="section">
+      <h2>Oteller ve Restoranlarda Kullanımı</h2>
+      <p>Dumansız mangalımızı otel bahçesinde kullanalabilirsiniz. (<a href="~/UrunDetay/bacasiz-davlumbaz">Öncelikle bacasız davlumbaz ürünümüzü inceleyiniz.</a>) Mangal ölçüsü 30×40 cm dir. Otelin ihtiyacına göre köfte, tavuk, balık, et mangalı ayrı ayrı alarak toplam kapasiteyi arttırabilirsiniz.</p>
+      <p>Filtrelere ön kapaktan ulaşılır. Akşamları mutfak personeli filtreleri çıkartıp bulaşıkhane personeline teslim eder. Filtreler ulaşık makinasına kolaylıkla konulabilir. Sabah bulaşıkhane personeli filtreleri mutfak personeline teslim eder. Mutfak personeli filtreleri yerlerine koyabilirler. Bu sayede otel teknik ekibine de ilave bir yük binmemiş olur.</p>
+      <p>Benzer şekilde mevcutta tost sandviç pişiren restoranlar da ızgara ürünler satmak istediklerinde dükkanlarının bacası yoksa bu ürünümüzü kullanabilirler. Küçük dükkanlar için uygun fiyatlı kolay bir çözüm sağlar.</p>
+      <p>Daha büyük kapasiteli sistem çözümlerimiz için <a href="~/UrunDetay/elektrostatik-filtre">F-AIR elektrostatik filtrelerimizi</a> inceleyebilirsiniz.</p>
+    </article>
+
+
+    
+<div id="video" class="section" style="display:grid;place-items:center">
+  <h2 style="margin-bottom:10px">Tanıtım Videosu</h2>
+
+  <div style="position:relative;width:100%;max-width:900px;aspect-ratio:16/9">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/cSc3YilTiv4?rel=0&modestbranding=1&playsinline=1"
+      title="Dumansız Mangal Tanıtım Videosu"
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen
+      style="position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px">
+    </iframe>
+  </div>
+
+  <p class="muted" style="margin:8px 0 0">
+    <a href="https://www.youtube.com/watch?v=cSc3YilTiv4" target="_blank" rel="noopener">YouTube’da aç</a>
+  </p>
+</div>
+
+</section>
+
+
+<dialog id="mgLightbox" class="lb">
+  <button type="button" class="lb-x" aria-label="Kapat">×</button>
+  <img id="lbImg" alt="">
+</dialog>
+
+@section Scripts{
+<script>
+(() => {
+  
+  const track = document.getElementById('gTrack');
+  const slides = [...track.children];
+  const prevBtn = document.getElementById('gPrev');
+  const nextBtn = document.getElementById('gNext');
+  const thumbs = [...document.querySelectorAll('#gThumbs .g-thumb')];
+  const bar = document.getElementById('gBar');
+  let i = 0, timer = null, playing = true, dur = 4000, px = 0;
+  const setActive = (idx) => {
+    i = (idx + slides.length) % slides.length;
+    const x = -i * track.clientWidth;
+    track.style.transform = `translate3d(${x}px,0,0)`;
+    slides.forEach((s, k) => s.classList.toggle('is-active', k === i));
+    thumbs.forEach((t, k) => t.classList.toggle('is-active', k === i));
+    bar.style.width = '0%';
+  };
+  const next = () => setActive(i + 1);
+  const prev = () => setActive(i - 1);
+  const play = () => {
+    stop();
+    playing = true;
+    timer = setInterval(() => { bar.style.width = '100%'; setTimeout(()=>{bar.style.width='0%'}, 50); next(); }, dur);
+  };
+  const stop = () => { playing = false; clearInterval(timer); timer = null; };
+
+  
+  setActive(0); play();
+  window.addEventListener('resize', () => setActive(i));
+
+  
+  nextBtn.addEventListener('click', () => { next(); play(); });
+  prevBtn.addEventListener('click', () => { prev(); play(); });
+
+  
+  const gallery = document.getElementById('gallery');
+  gallery.addEventListener('mouseenter', stop);
+  gallery.addEventListener('mouseleave', () => playing || play());
+
+  
+  thumbs.forEach(t => t.addEventListener('click', () => { setActive(+t.dataset.i); play(); }));
+
+  
+  let startX=0, dragging=false;
+  const start = e => { dragging=true; startX=(e.touches?e.touches[0].clientX:e.clientX); px=0; stop(); }
+  const move  = e => {
+    if(!dragging) return;
+    const x=(e.touches?e.touches[0].clientX:e.clientX); px = x - startX;
+    track.style.transform=`translate3d(${(-i*track.clientWidth)+px}px,0,0)`;
+  }
+  const end = () => {
+    if(!dragging) return;
+    dragging=false;
+    if(Math.abs(px) > track.clientWidth * 0.18){ (px<0 ? next() : prev()); }
+    else setActive(i);
+    play();
+  }
+  track.addEventListener('pointerdown', start);
+  window.addEventListener('pointermove', move);
+  window.addEventListener('pointerup', end);
+  track.addEventListener('touchstart', start, {passive:true});
+  track.addEventListener('touchmove', move, {passive:true});
+  track.addEventListener('touchend', end);
+
+  
+  const dlg  = document.getElementById('mgLightbox');
+  const img  = document.getElementById('lbImg');
+  document.querySelectorAll('.zoomable').forEach(el=>{
+    el.addEventListener('click', ()=>{ img.src = el.currentSrc || el.src; img.alt = el.alt||""; dlg.showModal(); });
+  });
+  dlg.querySelector('.lb-x').addEventListener('click', ()=>dlg.close());
+  dlg.addEventListener('click', (e)=>{ if(e.target===dlg) dlg.close(); });
+})();
+</script>
+}

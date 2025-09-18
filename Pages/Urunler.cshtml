@@ -1,0 +1,138 @@
+@page
+@{
+    ViewData["Title"] = "Ürünler";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/urunler.css" asp-append-version="true" />
+}
+
+<section class="ct urunler-page">
+  <header class="page-head">
+    <h1>Ürünler</h1>
+    <p class="muted">Katalog • Arama</p>
+  </header>
+
+  <form id="searchForm" class="tool" method="get">
+    <input id="q" name="q" placeholder="Başlık veya açıklama ile ara…" />
+    <button class="btn" type="submit">Ara</button>
+    <a class="btn btn--ghost" href="/Urunler">Temizle</a>
+  </form>
+
+  <div id="grid" class="product-grid"></div>
+
+  <p id="err" class="err" style="display:none">Liste yüklenemedi.</p>
+</section>
+@section Scripts {
+<script>
+(function(){
+  const grid = document.getElementById('grid');
+  const params = new URLSearchParams(window.location.search);
+  const q = params.get('q') || '';
+  const input = document.getElementById('q');
+  if (input) input.value = q;
+
+  
+  const slugify = s => String(s ?? '')
+    .toLowerCase()
+    .replaceAll('ı','i').replaceAll('ğ','g').replaceAll('ü','u')
+    .replaceAll('ş','s').replaceAll('ö','o').replaceAll('ç','c')
+    .replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
+
+  
+  const aliasSlug = k => k.replace(/kaset-tip-aktif-karbon-filtre/g, 'kartus-tip-aktif-karbon-filtre');
+
+  
+  function buildOrderFromDropdown(){
+    
+    const dropdowns = document.querySelectorAll('.menu .dropdown');
+    for (const dd of dropdowns) {
+      const trigger = dd.querySelector('.dropbtn');
+      if (!trigger) continue;
+      const isProducts = (trigger.getAttribute('href') === '/Urunler')
+                      || /ÜRÜNLER/i.test(trigger.textContent || '');
+      if (!isProducts) continue;
+
+      const links = dd.querySelectorAll('.dropdown-content a');
+      const map = {};
+      let i = 0;
+      links.forEach(a => {
+        const key = aliasSlug(slugify(a.textContent.trim()));
+        if (!(key in map)) map[key] = i++;
+      });
+      if (Object.keys(map).length) return map;
+    }
+    return {}; 
+  }
+
+  const MENU_ORDER = buildOrderFromDropdown();
+
+  const esc = s => String(s ?? '')
+    .replaceAll('&','&amp;').replaceAll('<','&lt;')
+    .replaceAll('>','&gt;').replaceAll('"','&quot;');
+
+  const isExternal = url => typeof url === 'string' && /^https?:\/\
+
+  function card(p){
+    const href = p.url ? p.url : `/Urun?id=${p.id}`;
+    const target = isExternal(p.url) ? ` target="_blank" rel="noopener"` : ``;
+
+    const img = p.imageUrl
+      ? `<figure class="pc-media"><img loading="lazy" decoding="async" src="${esc(p.imageUrl)}" alt="${esc(p.title)}" onerror="this.style.display='none'"></figure>`
+      : '';
+
+    return `
+      <article class="product-card">
+        ${img}
+        <div class="pc-body">
+          <h3 class="pc-title">
+            <a href="${href}"${target}>${esc(p.title)}</a>
+          </h3>
+          ${p.description ? `<p class="pc-desc">${esc(p.description)}</p>` : ''}
+        </div>
+        <div class="pc-actions">
+          <a class="btn btn--primary" href="${href}"${target}>${isExternal(p.url) ? 'Siteye Git' : 'Detay'}</a>
+        </div>
+      </article>`;
+  }
+
+  async function load(){
+    grid.innerHTML = '<div class="loading muted">Yükleniyor…</div>';
+    const errEl = document.getElementById('err');
+    if (errEl) errEl.style.display = 'none';
+
+    try{
+      const url = '/api/products' + (q ? ('?q=' + encodeURIComponent(q)) : '');
+      const res = await fetch(url);
+      if(!res.ok) throw new Error('http ' + res.status);
+      const list = await res.json();
+
+      
+      list.sort((a,b) => {
+        const sa = aliasSlug(slugify(a.title));
+        const sb = aliasSlug(slugify(b.title));
+        const ia = (sa in MENU_ORDER) ? MENU_ORDER[sa] : 1e6;
+        const ib = (sb in MENU_ORDER) ? MENU_ORDER[sb] : 1e6;
+        if (ia !== ib) return ia - ib;
+        return (a.id ?? 0) - (b.id ?? 0);
+      });
+
+      grid.innerHTML = (Array.isArray(list) && list.length)
+        ? list.map(card).join('')
+        : '<div class="empty muted">Kayıt bulunamadı.</div>';
+
+      
+      const cards = grid.querySelectorAll('.product-card');
+      cards.forEach((el, i) => el.style.setProperty('--delay', (i * 70) + 'ms'));
+    }catch(e){
+      console.error(e);
+      grid.innerHTML = '';
+      if (errEl) errEl.style.display = 'block';
+    }
+  }
+
+  load();
+})();
+</script>
+}
+

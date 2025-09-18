@@ -1,0 +1,133 @@
+
+.hero--steel{position:relative; color:#fff; overflow:hidden; z-index:0}
+.hero--full{min-height:100vh}
+.hero__wrap{height:100%}
+.hero__wrap--bottom{display:flex; align-items:flex-end; padding:120px 0 72px}
+.hero--steel::before{
+  content:""; position:absolute; inset:0;
+  background:
+    linear-gradient(180deg, rgba(15,23,42,.25) 0%, rgba(15,23,42,.55) 45%, rgba(15,23,42,.88) 100%),
+    url("/img/hero-hood.jpg.webp") center/cover no-repeat;
+  filter:saturate(90%); z-index:-1;
+}
+.hero__copy{max-width:720px}
+.hero__title{font-size:clamp(44px,8vw,88px); line-height:1.03; margin:6px 0 12px; font-weight:800; letter-spacing:.2px; text-transform:uppercase}
+.eyebrow{display:inline-flex; gap:10px; align-items:center; background:rgba(0,0,0,.35); border:1px solid rgba(255,255,255,.25); padding:6px 10px; border-radius:999px; font-size:13px; color:#e2e8f0}
+h1{font-size:clamp(34px,6vw,64px); line-height:1.05; margin:12px 0 8px}
+.lead{color:#d1d5db; font-size:18px; max-width:56ch}
+.actions{display:flex; gap:12px; flex-wrap:wrap; margin-top:18px}
+.btn{display:inline-flex; align-items:center; gap:10px; border-radius:12px; padding:12px 18px}
+.btn--xl{padding:14px 20px; font-weight:800}
+.btn.primary{background:#f97316; color:#fff; border:none; box-shadow:0 6px 18px rgba(249,115,22,.25)}
+.btn.primary:hover{background:#ea580c}
+.btn.ghost{background:rgba(0,0,0,.55); color:#e5e7eb; border:1px solid rgba(255,255,255,.25)}
+
+
+
+.heroslide{
+  position:relative;
+  min-height:72vh;
+  color:#fff;
+  overflow:hidden;
+  isolation:isolate;
+}
+.heroslide .hs-viewport{ height:100%; overflow:hidden; }
+
+
+.heroslide .hs-track{
+  list-style:none; margin:0; padding:0; height:100%;
+  display:flex; flex-wrap:nowrap; 
+  transition:transform .6s ease;
+}
+
+.hslide{
+  position:relative;
+  height:72vh;
+  min-width:100%;              
+  flex-shrink:0;               
+  background: center/cover no-repeat var(--bg);
+}
+.hslide::before{
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(90deg, rgba(2,8,23,.65) 0%, rgba(2,8,23,.45) 30%, rgba(2,8,23,.10) 60%, transparent 80%);
+  z-index:0;
+}
+
+.hs-inner{
+  position:relative; z-index:1;
+  height:100%;
+  display:grid; align-items:center; gap:24px;
+  grid-template-columns: 1.1fr .9fr;
+}
+@media (max-width: 1000px){ .hs-inner{ grid-template-columns:1fr; padding-top:32px; } }
+
+.hs-copy{ padding: 0 8px; }
+.hs-title{
+  margin:0 0 10px; line-height:1.05;
+  font-weight:800; text-transform:uppercase;
+  font-size:clamp(32px,4.8vw,64px);
+}
+.hs-title .accent{ color:#f7a502; }
+.hs-sub{
+  margin:10px 0 22px;
+  color:#e5eef7;
+  font-size:clamp(16px,1.6vw,22px);
+}
+.hs-sub .accent{ color:#f7a502; font-weight:700; }
+
+.hs-btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  padding:14px 24px; border-radius:999px;
+  background:#0b1220; color:#fff; text-decoration:none; font-weight:800;
+  box-shadow:0 10px 28px rgba(0,0,0,.25), inset 0 0 0 1px rgba(255,255,255,.06);
+  transition:transform .12s ease, filter .12s ease, box-shadow .12s ease;
+}
+.hs-btn:hover{ transform:translateY(-1px); filter:brightness(1.04); box-shadow:0 12px 30px rgba(0,0,0,.3); }
+
+.hs-media{ display:flex; align-items:center; justify-content:center; }
+.hs-product{
+  width:min(760px, 46vw);
+  max-height:58vh; object-fit:contain;
+  filter: drop-shadow(0 16px 36px rgba(0,0,0,.35));
+}
+@media (max-width:1000px){
+  .hs-media{ order:-1; }
+  .hs-product{ width:min(760px, 82vw); max-height:42vh; }
+}
+
+
+.hs-arrow{
+  position:absolute; top:50%; transform:translateY(-50%);
+  width:44px; height:44px; border-radius:999px; border:0;
+  background:rgba(255,255,255,.9); color:#0f172a; cursor:pointer;
+  display:grid; place-items:center;
+  box-shadow:0 8px 24px rgba(2,6,23,.20);
+  z-index:2;
+}
+.hs-prev{ left:16px; }
+.hs-next{ right:16px; }
+.hs-arrow:hover{ background:#fff; }
+
+
+.hs-dots{
+  position:absolute; left:50%; bottom:18px; transform:translateX(-50%);
+  display: none !important;  gap:8px; z-index:2;
+}
+.hs-dot{
+  width:10px; height:10px; border-radius:999px;
+  background:rgba(255,255,255,.45); border:0; cursor:pointer;
+}
+.hs-dot.is-active{ background:#fff; box-shadow:0 0 0 2px rgba(255,255,255,.35); }
+
+
+.hs-dots, .hs-dot {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+#homeHero .hs-dots, 
+#homeHero .hs-dot { 
+  display:none !important; 
+  visibility:hidden !important; 
+  pointer-events:none !important; 
+}

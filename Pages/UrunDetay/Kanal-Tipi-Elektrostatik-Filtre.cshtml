@@ -1,0 +1,246 @@
+@page "/UrunDetay/kanal-tipi-elektrostatik-filtre"
+@{
+    ViewData["Title"] = "Kanal Tipi Elektrostatik Filtre";
+}
+
+@section Styles{
+<style>
+
+:root{
+  --ink:#0e1726; --muted:#55627a; --line:#e6e9ee; --paper:#ffffff;
+  --green:#13a538; --green-soft:#eaf7ef; --bg:#f7f9fc;
+}
+.ktp{background:var(--bg)}
+.ktp .ct{max-width:1120px;margin:auto;padding:0 22px}
+
+
+.hero{
+  margin:18px 0 26px; padding:28px 22px 26px;
+  border-radius:18px; position:relative; overflow:hidden;
+  color:#fff; box-shadow:0 14px 34px rgba(14,23,38,.18);
+  background: radial-gradient(1200px 580px at -10% -20%, #1d3b2a 0%, rgba(29,59,42,0) 60%),
+              linear-gradient(135deg, #0e1726 0%, #16422c 35%, #13a538 100%);
+}
+.hero:before{
+  content:""; position:absolute; inset:0;
+  background:linear-gradient(to bottom,rgba(255,255,255,.06),rgba(255,255,255,0));
+  mix-blend:overlay; pointer-events:none;
+}
+.hero h1{
+  margin:0 0 6px; font-weight:800; letter-spacing:.2px;
+  font-size: clamp(26px, 3.2vw, 42px);
+}
+.hero p{ margin:6px 0 2px; opacity:.92; max-width:75ch; line-height:1.6 }
+
+
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.chip{
+  backdrop-filter: blur(8px);
+  background:rgba(255,255,255,.16); border:1px solid rgba(255,255,255,.28);
+  color:#fff; font-weight:600; padding:6px 12px; border-radius:999px; font-size:13px;
+}
+
+
+.body{margin:8px 0 20px}
+.body h2{color:var(--ink);font-size:clamp(18px,2.2vw,22px);margin:18px 0 8px;letter-spacing:.2px}
+.body p{color:#2b3a52;line-height:1.8;margin:10px 0}
+.body .note{
+  border:1px solid var(--line); background:#fff; border-left:4px solid var(--green);
+  padding:12px 14px; border-radius:12px; box-shadow:0 8px 20px rgba(14,23,38,.05);
+}
+
+
+.body a{ color:var(--green); text-decoration:underline; text-underline-offset:3px; font-weight:600 }
+.body a:hover{ color:#0f8f31 }
+
+
+.specs-card{
+  display:grid; grid-template-columns:240px 1fr; gap:0;
+  border:1px solid var(--line); border-radius:16px; overflow:hidden;
+  background:rgba(255,255,255,.66); backdrop-filter: blur(6px);
+  box-shadow:0 12px 28px rgba(14,23,38,.10); margin:18px 0;
+}
+.specs-label{
+  background:linear-gradient(180deg, var(--green-soft), #f3fbf6);
+  color:var(--green); font-weight:800; letter-spacing:.3px;
+  padding:22px; display:flex; align-items:center; justify-content:center; text-align:center; text-transform:uppercase;
+}
+.specs-photos{display:flex;gap:18px;padding:16px;align-items:flex-start;justify-content:center;flex-wrap:wrap}
+.specs-photos figure{margin:0;text-align:center}
+.badge{display:inline-block;background:#0e1726;color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:4px 10px;margin-bottom:8px;box-shadow:0 6px 14px rgba(14,23,38,.25)}
+.specs-photos img{
+  border:1px solid var(--line); border-radius:12px; background:#fff;
+  box-shadow:0 6px 16px rgba(14,23,38,.08); height:160px; width:auto; object-fit:contain; cursor:zoom-in;
+}
+
+
+.tables{margin:8px 0 26px}
+.table-wrap{
+  background:#fff; border:1px solid var(--line); border-radius:16px; padding:12px; margin:18px 0;
+  overflow:auto; box-shadow:0 12px 28px rgba(14,23,38,.06)
+}
+.spec-table{width:100%; min-width:780px; border-collapse:collapse; font-size:15px}
+.spec-table thead th{
+  position:sticky; top:0; z-index:2; text-align:center;
+  background:linear-gradient(180deg,var(--green-soft),#f6fbf8);
+  color:#0f1a2b; border:1px solid var(--line); padding:10px 12px; font-weight:800;
+}
+.spec-table td{
+  border:1px solid var(--line); padding:10px 12px; text-align:center; vertical-align:middle; color:#0f1a2b
+}
+.spec-table tbody tr:nth-child(even){ background:#fafafa }
+.spec-table td:first-child, .spec-table th:first-child{ font-weight:700; background:#fcfdfd }
+
+
+.lb{border:none;padding:0;background:transparent}
+.lb::backdrop{background:rgba(0,0,0,.55)}
+.lb img{max-width:90vw;max-height:85vh;border-radius:12px;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.lb .lb-x{position:fixed;top:22px;right:calc(5vw + 6px);width:40px;height:40px;border-radius:999px;border:none;background:#fff;color:#111;font-size:24px;line-height:40px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+
+
+@@media (max-width: 980px){ .specs-card{grid-template-columns:1fr} }
+@@media (max-width: 560px){ .specs-photos img{height:140px} .chip{font-weight:600} }
+</style>
+}
+
+<section class="ktp">
+  <div class="ct">
+
+    
+    <header class="hero">
+      <h1>Kanal Tipi Elektrostatik Filtre</h1>
+      <p>Kompakt boyut, düşük ağırlık ve yüksek başlangıç verimi. İsterseniz otomatik yıkama ve aktif karbon ile tam bir ekoloji çözümüne dönüşür.</p>
+      <div class="chips">
+        <span class="chip">Hafif & kısa gövde</span>
+        <span class="chip">Kolay bakım</span>
+        <span class="chip">Opsiyonel otomatik yıkama</span>
+        <span class="chip">Aktif karbon uyumlu</span>
+      </div>
+    </header>
+
+    
+    <section class="body">
+      <h2>Ürün Özeti</h2>
+      <p>Kanal tipi elektrostatik filtre ürünümüz hafiftir. Egzoz kanal hattı boyunca uzunluğu düşüktür. Bu sayede egzoz kanal hatları üzerinde montajı kolay bir üründür.</p>
+      <p>Kanal üzerine montajı yapılacağından dolayı bakımı kolay olmalıdır. Bu nedenle elektrostatik filtre kollektörü de hafif ve kısadır.</p>
+      <p>Hava geçiş yönünde yüzey alın hızı diğer modellerimizle aynıdır. İyonizer sayısı ve yükleme voltajı da diğer ürünlerimizle aynıdır. Sonuç olarak başlangıç verimleri de aynıdır. Kollektör alanı
+         <a href="~/UrunDetay/elektrostatik-filtre">F-AIR</a> serisi filtrelerimizden küçük olduğu için daha sık bakım gerektirecektir.</p>
+      <p class="note">Düşük ağırlığı, küçük boyutları, yüksek verimi ve uygun fiyatı ile kullanım yerine göre avantaj sağlar. İstenirse otomatik yıkama opsiyonumuzu kanal tipi elektrostatik filtremizle birlikte uygulayabiliriz.</p>
+      <p>
+        F-AIR-D elektrostatik filtre arkasına aktif karbon filtre opsiyonu mevcuttur. Böylece küçük boyutlarda bir ekoloji ünitesi oluşur. Aktif karbon filtre opsiyonumuzda kullanılan aktif karbon miktarı, geçiş hızı ve kontak süresi F-AIR-C aktif karbon filtremize oranla çok düşüktür.
+        F-AIR-D elektrostatik filtremiz arkasına konulabilecek opsiyonel aktif karbon filtre ile F-AIR-C aktif karbon filtremizi karşılaştırmak hata olur. İsteyenler için uygun bütçeli bir alternatif olarak sunulmaktadır.
+        Kanal tipi elektrostatik filtremiz ile F-AIR elektrostatik filtrelerimizin başlangıç verimleri aynıdır; fakat karbon filtrelerimiz için aynısı geçerli değildir.
+      </p>
+    </section>
+
+    
+    <section class="specs-card">
+      <div class="specs-label">ELEKTROSTATİK FİLTRE ÖZELLİKLERİ</div>
+      <div class="specs-photos">
+        <figure>
+          <div class="badge">2.500 m³/h</div>
+          <img class="zoomable" src="~/img/Products/Kanal-Tipi-Elektrostatik-Filtre.png" alt="Kanal Tipi – 1 bölmeli">
+        </figure>
+        <figure>
+          <div class="badge">5.000 m³/h</div>
+          <img class="zoomable" src="~/img/Products/kanal-2li.png" alt="Kanal Tipi – 2 bölmeli">
+        </figure>
+        <figure>
+          <div class="badge">7.500 m³/h</div>
+          <img class="zoomable" src="~/img/Products/kanal-3lü.png"
+               onerror="if(!this.dataset.fallback){this.dataset.fallback=1;this.src='/img/Products/kanal-3lu.png'}"
+               alt="Kanal Tipi – 3 bölmeli">
+        </figure>
+      </div>
+    </section>
+
+    
+    <section class="tables">
+      <div class="table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr><th>Model</th><th>F-AIR-D 25</th><th>F-AIR-D 50</th><th>F-AIR-D 75</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Hava Debisi</td><td>2.500 m3/h</td><td>5.000 m3/h</td><td>7.500 m3/h</td></tr>
+            <tr><td>İyonizer Sayısı</td><td>9</td><td>18</td><td>27</td></tr>
+            <tr><td>Kollektör Alanı ( m2 )</td><td>7.8</td><td>15.6</td><td>23.4</td></tr>
+            <tr><td>Tüketim ( W )</td><td>25</td><td>50</td><td>75</td></tr>
+            <tr><td>Besleme Voltajı</td><td>220 V, 1 faz</td><td>220 V, 1 faz</td><td>220 V, 1 faz</td></tr>
+            <tr><td>Kabin Ölçüleri ( cm )</td><td>Y:53 × G:63 × U:42</td><td>Y:53 × G:115 × U:42</td><td>Y:53 × G:166 × U:42</td></tr>
+            <tr><td>Kanal Ölçüleri ( cm )</td><td>Y:48 × G:46</td><td>Y:48 × G:98</td><td>Y:48 × G:149</td></tr>
+            <tr>
+              <td>Elektrostatik Filtre Ölçüleri ( cm )</td>
+              <td>Y:45 × G:51 × U:24 – <strong>1 adet</strong></td>
+              <td>Y:45 × G:51 × U:24 – <strong>2 adet</strong></td>
+              <td>Y:45 × G:51 × U:24 – <strong>3 adet</strong></td>
+            </tr>
+            <tr><td>Ağırlık ( kg )</td><td>28</td><td>52</td><td>76</td></tr>
+            <tr><td>Elektrostatik Filtre Ağırlığı ( kg )</td><td>10 – 1 adet</td><td>10 – 2 adet</td><td>10 – 3 adet</td></tr>
+            <tr><td>Elektrostatik Filtre Verimi ( %, 0,5µ )</td><td>%80–99</td><td>%80–99</td><td>%80–99</td></tr>
+            <tr><td>Kabin Malzemesi</td><td>Galvaniz Çelik 1 mm</td><td>Galvaniz Çelik 1 mm</td><td>Galvaniz Çelik 1 mm</td></tr>
+            <tr><td>Elektrostatik Filtre Malzemesi</td><td>Alüminyum</td><td>Alüminyum</td><td>Alüminyum</td></tr>
+            <tr><td>Ön Filtre Malzemesi</td><td>Alüminyum</td><td>Alüminyum</td><td>Alüminyum</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="table-wrap">
+        <table class="spec-table">
+          <thead>
+            <tr><th>Model</th><th>F-AIR-D 35</th><th>F-AIR-D 70</th><th>F-AIR-D 105</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Hava Debisi</td><td>3.500 m3/h</td><td>7.000 m3/h</td><td>10.500 m3/h</td></tr>
+            <tr><td>İyonizer Sayısı</td><td>11</td><td>22</td><td>33</td></tr>
+            <tr><td>Kollektör Alanı ( m2 )</td><td>11.6</td><td>23.2</td><td>34.8</td></tr>
+            <tr><td>Tüketim ( W )</td><td>50</td><td>80</td><td>130</td></tr>
+            <tr><td>Besleme Voltajı</td><td>220 V, 1 faz</td><td>220 V, 1 faz</td><td>220 V, 1 faz</td></tr>
+            <tr><td>Kabin Ölçüleri ( cm )</td><td>Y:63 × G:73 × U:42</td><td>Y:64 × G:134 × U:42</td><td>Y:64 × G:196 × U:42</td></tr>
+            <tr><td>Kanal Ölçüleri ( cm )</td><td>Y:58 × G:56</td><td>Y:58 × G:118</td><td>Y:58 × G:180</td></tr>
+            <tr>
+              <td>Elektrostatik Filtre Ölçüleri ( cm )</td>
+              <td>Y:55 × G:61 × U:24 – <strong>1 adet</strong></td>
+              <td>Y:55 × G:61 × U:24 – <strong>2 adet</strong></td>
+              <td>Y:55 × G:61 × U:24 – <strong>3 adet</strong></td>
+            </tr>
+            <tr><td>Ağırlık ( kg )</td><td>42</td><td>79</td><td>116</td></tr>
+            <tr><td>Elektrostatik Filtre Ağırlığı ( kg )</td><td>14 – 1 adet</td><td>14 – 2 adet</td><td>14 – 3 adet</td></tr>
+            <tr><td>Elektrostatik Filtre Verimi ( %, 0,5µ )</td><td>%80–99</td><td>%80–99</td><td>%80–99</td></tr>
+            <tr><td>Kabin Malzemesi</td><td>Galvaniz Çelik 1 mm</td><td>Galvaniz Çelik 1 mm</td><td>Galvaniz Çelik 1 mm</td></tr>
+            <tr><td>Elektrostatik Filtre Malzemesi</td><td>Alüminyum</td><td>Alüminyum</td><td>Alüminyum</td></tr>
+            <tr><td>Ön Filtre Malzemesi</td><td>Alüminyum</td><td>Alüminyum</td><td>Alüminyum</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </div>
+</section>
+
+
+<dialog id="photoLightbox" class="lb">
+  <button type="button" class="lb-x" aria-label="Kapat">×</button>
+  <img id="lbImg" alt="">
+</dialog>
+
+@section Scripts{
+<script>
+(() => {
+  const imgs = document.querySelectorAll('.zoomable');
+  const dlg  = document.getElementById('photoLightbox');
+  const img  = document.getElementById('lbImg');
+  const xBtn = dlg?.querySelector('.lb-x');
+  if(!dlg) return;
+
+  imgs.forEach(el => el.addEventListener('click', () => {
+    img.src = el.currentSrc || el.src;
+    img.alt = el.alt || "";
+    dlg.showModal();
+  }));
+
+  xBtn?.addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', (e) => { if(e.target === dlg) dlg.close(); });
+})();
+</script>
+}

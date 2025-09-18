@@ -1,0 +1,225 @@
+@page "/makale/elektrostatik-filtreli-ekoloji-unitesi"
+@{
+    ViewData["Title"] = "Elektrostatik Filtreli Ekoloji Ünitesi";
+}
+
+@section Styles{
+<style>
+
+.article{
+  --ink:#0f172a; --muted:#475569; --line:#e5e7eb; --paper:#fff; --bg:#f8fafc;
+  --accent:#44D62C; --radius:16px; --shadow:0 16px 38px rgba(2,6,23,.08);
+  color:var(--ink); background:linear-gradient(180deg,#fbfdff 0%,#f7faf8 60%,#fbfdff 100%);
+  padding:28px 0 44px;
+}
+.article .ct{max-width:1100px;margin:auto;padding:0 22px}
+
+
+.head{margin:2px 0 18px}
+.kicker{display:inline-block;color:#0f172a;opacity:.85;font-weight:700;letter-spacing:.4px;margin-bottom:6px}
+.head h1{
+  margin:0;font-weight:900;letter-spacing:.2px;line-height:1.12;
+  font-size:clamp(26px,2.8vw,38px)
+}
+.underline{height:3px;width:110px;border-radius:999px;background:var(--accent);margin:10px 0 0}
+
+
+.split{
+  display:grid;gap:18px;align-items:center;margin:22px 0 32px;
+  grid-template-columns: 1.05fr .95fr;
+}
+.split.alt{ grid-template-columns: .95fr 1.05fr; }
+@@media (max-width: 940px){
+  .split, .split.alt{ grid-template-columns:1fr; }
+}
+
+
+.media{
+  background:var(--paper); border:1px solid var(--line); border-radius:var(--radius);
+  overflow:hidden; box-shadow:var(--shadow);
+}
+.media a{ display:block; }
+.media .ph{ aspect-ratio: 16/11; background:#f3f6fa; overflow:hidden; }
+.media img{
+  width:100%; height:100%; object-fit:cover; display:block; transform:scale(1);
+  transition:transform .55s cubic-bezier(.22,.61,.36,1)
+}
+.media:hover img{ transform:scale(1.03); }
+
+
+.text p{margin:0 0 12px; line-height:1.75; font-size:clamp(15px,.28vw + .95rem,18px); color:#1f2937}
+.text .lead{font-size:clamp(16px,.35vw + 1rem,19px); color:#0f172a}
+.text .note{color:var(--muted)}
+.text a{ color:#0f172a; text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1.5px; }
+.text a:hover{ opacity:.9 }
+
+
+.lb{border:none;padding:0;background:transparent}
+.lb::backdrop{background:rgba(0,0,0,.6);backdrop-filter:saturate(120%) blur(2px)}
+.lb-wrap{
+  position:relative; display:grid; place-items:center; min-width:min(92vw,1000px); min-height:60vh; padding:10px 10px 16px;
+}
+.lb-img{
+  max-width:92vw; max-height:82vh; border-radius:14px; box-shadow:0 18px 44px rgba(0,0,0,.38);
+  opacity:0; transform:translateX(var(--tx,0)) scale(.995);
+  transition:opacity .28s ease, transform .28s ease;
+}
+.lb.show .lb-img{ opacity:1; transform:none; }
+.lb-cap{margin-top:10px;color:#fff;text-align:center;font-weight:700;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.lb-idx{margin-top:4px;color:#e6e9ee;font-size:.9rem;text-align:center}
+.lb-btn{
+  position:absolute; top:50%; transform:translateY(-50%); width:48px;height:48px;border:none;border-radius:999px;
+  background:#fff;color:#111; box-shadow:0 8px 18px rgba(0,0,0,.25); cursor:pointer; display:grid; place-items:center; font-size:22px
+}
+.lb-prev{ left:10px } .lb-next{ right:10px }
+.lb-close{
+  position:absolute; top:16px; right:16px; width:42px; height:42px; border:none; border-radius:999px;
+  background:#fff; color:#111; font-size:22px; box-shadow:0 6px 14px rgba(0,0,0,.22); cursor:pointer;
+}
+
+
+.reveal{opacity:0;transform:translateY(10px);animation:fadeUp .55s cubic-bezier(.22,.61,.36,1) forwards;animation-delay:var(--delay,0ms)}
+@@keyframes fadeUp{ to{ opacity:1; transform:none } }
+@@media (prefers-reduced-motion: reduce){ .reveal{animation:none;opacity:1;transform:none} }
+</style>
+}
+
+<section class="article">
+  <div class="ct">
+    <header class="head reveal" style="--delay:0ms">
+      <span class="kicker">Makale</span>
+      <h1>Elektrostatik Filtreli Ekoloji Ünitesi</h1>
+      <div class="underline"></div>
+    </header>
+
+    
+    <section class="split reveal" style="--delay:100ms">
+      <div class="col media">
+        <a href="~/img/Makale/oto-1.jpg" onclick="return openLb(0, this.href, 'Ekoloji ünitesi – modüler yapı')">
+          <div class="ph">
+            <img src="~/img/Makale/oto-1.jpg" alt="Ekoloji ünitesi – modüler yapı" loading="lazy" decoding="async">
+          </div>
+        </a>
+      </div>
+      <div class="col text">
+        <p class="lead">
+          Ekoloji ünitelerimiz 23 farklı kesit ile <strong>90.000 m³/h</strong>’e kadar hava debisinde
+          <strong>EN 1886</strong>’ya göre TÜV onaylı <strong>EUROVENT</strong> sertifikalı klima santrali yapısı
+          içerisinde yer alan <strong>elektrostatik filtre</strong> ve <strong>aktif karbon filtre</strong>
+          gruplarından oluşur.
+        </p>
+        <p>
+          Eurovent performans değerleriyle uyumluluğu onaylı seçim programıyla elektrostatik filtre ve aktif karbon
+          filtreler filtreleme ihtiyacına göre esnek biçimde seçilip uygulanır. <em>Isı geri kazanım</em> uygulamaları
+          veya elektrostatik filtrenin taze hava tarafında kullanımı gibi her türlü uygulama kolaylıkla tasarlanır.
+        </p>
+        <p class="note">
+          Sanayi tesislerinde kullanıma uygun ön soğutma, evaporatif soğutma, paslanmaz çelik iç cidar vb. her türlü çözüm sunulur.
+        </p>
+      </div>
+    </section>
+
+    
+    <section class="split alt reveal" style="--delay:160ms">
+      <div class="col text">
+        <p class="lead">
+          Elektrostatik filtreler hava içerisindeki partikülleri tutmakta çok etkilidirler.
+          <strong>ASHRAE</strong> elektrostatik filtrelerle tutulabilecek partikül boyutunu
+          <strong>0.001&nbsp;µm</strong> olarak vermiştir.
+        </p>
+        <p>
+          Elektrostatik filtreler çok küçük partiküllerin tutulmasında en etkin filtrelerden olmakla birlikte
+          yıkanarak tekrar kullanılabilmeleriyle <strong>işletme maliyetlerinde düşüş</strong> de sağlarlar.
+        </p>
+      </div>
+      <div class="col media">
+        <a href="~/img/Makale/oto-2.jpg" onclick="return openLb(1, this.href, 'Elektrostatik filtrenin etkinliği')">
+          <div class="ph">
+            <img src="~/img/Makale/oto-2.jpg" alt="Elektrostatik filtrenin etkinliği" loading="lazy" decoding="async">
+          </div>
+        </a>
+      </div>
+    </section>
+
+    
+    <section class="split reveal" style="--delay:220ms">
+      <div class="col media">
+        <a href="~/img/Makale/oto-3.jpg" onclick="return openLb(2, this.href, 'Filtre hücresi – 2.500 m³/h')">
+          <div class="ph">
+            <img src="~/img/Makale/oto-3.jpg" alt="Filtre hücresi – 2.500 m³/h" loading="lazy" decoding="async">
+          </div>
+        </a>
+      </div>
+      <div class="col text">
+        <p class="lead">
+          Ekoloji ünitesinin en önemli parçası olan elektrostatik filtrelerimiz, <strong>2.500 m³/h</strong> debi için
+          <strong>507×444&nbsp;mm</strong> kesit, <strong>9 iyonizer</strong>, <strong>14&nbsp;m²</strong> kollektör alanı
+          ve yüksek kaliteli <strong>11&nbsp;kV DC</strong> beslemeyle yüksek verime sahiptir.
+        </p>
+        <p>
+          Elektrostatik filtre verimlilik testimiz <strong>EN ISO 16890</strong> ve
+          <strong>ASHRAE Handbook DOP Penetration Test</strong> metodlarının birleşimi şeklinde gerçekleştirilmiştir.
+          <strong>0,5&nbsp;µm</strong> partikül boyutu için <strong>%98+</strong> verim,
+          <strong>TÜRKAK</strong> akreditasyonlu bağımsız firma tarafından belgelendirilmiştir.
+        </p>
+      </div>
+    </section>
+  </div>
+</section>
+
+
+<dialog id="lb" class="lb" aria-label="Görsel">
+  <div class="lb-wrap">
+    <button type="button" class="lb-close" aria-label="Kapat" onclick="closeLb()">×</button>
+    <button type="button" class="lb-btn lb-prev" aria-label="Önceki" onclick="navLb(-1)">‹</button>
+    <img id="lbImg" class="lb-img" alt="">
+    <button type="button" class="lb-btn lb-next" aria-label="Sonraki" onclick="navLb(1)">›</button>
+    <div id="lbCap" class="lb-cap"></div>
+    <div id="lbIdx" class="lb-idx"></div>
+  </div>
+</dialog>
+
+@section Scripts{
+<script>
+
+const imgs = [
+  {src:'/img/Makale/oto-1.jpg', cap:'Ekoloji ünitesi – modüler yapı'},
+  {src:'/img/Makale/oto-2.jpg', cap:'Elektrostatik filtrenin etkinliği'},
+  {src:'/img/Makale/oto-3.jpg', cap:'Filtre hücresi – 2.500 m³/h'}
+];
+let i = 0;
+const dlg = document.getElementById('lb');
+const imgel = document.getElementById('lbImg');
+const cap = document.getElementById('lbCap');
+const idx = document.getElementById('lbIdx');
+
+function render(dir=0){
+  imgel.style.setProperty('--tx', dir>0 ? '22px' : dir<0 ? '-22px' : '0'); void imgel.offsetWidth;
+  imgel.src = imgs[i].src; imgel.alt = imgs[i].cap; cap.textContent = imgs[i].cap;
+  idx.textContent = `${i+1} / ${imgs.length}`; dlg.classList.add('show');
+}
+function openLb(index, href, caption){
+  i = index;
+  if (href) imgs[index].src = href;
+  if (caption) imgs[index].cap = caption;
+  dlg.showModal(); render(0); return false;
+}
+function closeLb(){ dlg.close(); }
+function navLb(step){ const prev=i; i=(i+step+imgs.length)%imgs.length; render(i>prev?1:-1); }
+
+dlg.addEventListener('click', e => { if(e.target === dlg) closeLb(); });
+window.addEventListener('keydown', e => {
+  if(!dlg.open) return;
+  if(e.key==='Escape') closeLb();
+  if(e.key==='ArrowRight') navLb(1);
+  if(e.key==='ArrowLeft') navLb(-1);
+});
+
+let sx=0, sy=0;
+dlg.addEventListener('touchstart', e=>{ const t=e.touches[0]; sx=t.clientX; sy=t.clientY; }, {passive:true});
+dlg.addEventListener('touchend', e=>{
+  const t=e.changedTouches[0]; const dx=t.clientX - sx; const dy=t.clientY - sy;
+  if(Math.abs(dx)>40 && Math.abs(dy)<60){ navLb(dx<0 ? 1 : -1); }
+}, {passive:true});
+</script>
+}

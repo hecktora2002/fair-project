@@ -1,0 +1,41 @@
+
+.reasons{ padding:36px 0 52px }
+.reasons__head{ display:flex; align-items:center; justify-content:space-between; gap:16px }
+.reasons__title{ display:flex; align-items:center; gap:10px; font-size:22px; margin:0 }
+.reasons__icon{ display:inline-flex; color:#e2e8f0 }
+
+.reasons__nav{ display:flex; gap:8px }
+.reasons__btn{
+  width:36px; height:36px; border-radius:8px; border:0; cursor:pointer;
+  background:#0b3a63; color:#fff; display:inline-flex; align-items:center; justify-content:center;
+  box-shadow:0 1px 2px rgba(0,0,0,.08);
+}
+.reasons__btn:hover{ filter:brightness(1.05) }
+.reasons__btn:active{ transform:translateY(1px) }
+
+.reasons__progress{ position:relative; height:2px; background:#263645; margin:14px 0 24px }
+.reasons__dot{ position:absolute; top:-4px; left:0; width:8px; height:8px; border-radius:999px; background:#10b981; transform:translateX(0); transition:transform .35s ease }
+
+.reasons__viewport{
+  overflow:auto; scroll-behavior:smooth; scrollbar-width:none;
+  display:grid; grid-auto-flow:column; grid-auto-columns:min(280px,90vw);
+  gap:24px; padding-bottom:4px;
+}
+.reasons__viewport::-webkit-scrollbar{ display:none }
+
+.reason{
+  background:#2a3340; border-radius:16px; padding:24px 20px; color:#e5e7eb;
+  box-shadow:0 6px 18px rgba(2,6,23,.18) inset, 0 1px 0 rgba(255,255,255,.03);
+  min-height:190px; display:flex; flex-direction:column; align-items:center; text-align:center; position:relative;
+}
+.reason::after{ content:""; position:absolute; left:20px; right:20px; top:104px; height:1px; background:rgba(255,255,255,.08) }
+.reason__icon{ color:#e5e7eb; margin-bottom:10px; line-height:0 }
+.reason__title{ margin:8px 0 4px; font-weight:800; font-size:18px; color:#fff }
+.reason__text{ margin:0; color:#bcc3cf; font-size:15.5px; line-height:1.6 }
+
+@media (min-width:1100px){
+  .reasons__viewport{ grid-auto-columns: calc((min(1200px,100vw) - 3*24px - 48px)/4) }
+}
+@media (max-width:1099px) and (min-width:700px){
+  .reasons__viewport{ grid-auto-columns: calc((100vw - 48px)/2.2) }
+}

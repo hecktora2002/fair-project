@@ -1,0 +1,474 @@
+﻿@{
+    var appTitle = "Fair Mekanik | Endüstriyel Davlumbazlar";
+}
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - @appTitle</title>
+    <meta name="description" content="Endüstriyel mutfaklar için davlumbaz ve havalandırma çözümleri. Projelendirme, üretim, montaj ve 7/24 servis.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+
+    
+    <link rel="stylesheet" href="~/css/base.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/dropdown.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/header.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/hero.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/sections.base.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/stage.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/product-shot.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/testimonials.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/reasons.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/cta-strip.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/about-contact.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/gallery.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/footer.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/extras.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/responsive.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/urun-detay.css" asp-append-version="true" />
+
+
+    @RenderSection("Styles", required: false)
+
+    
+    <style>
+      
+      @@media (min-width: 992px){
+        .nav{display:flex; align-items:center;}
+        .menu{ margin-left:auto; margin-right:clamp(12px,3vw,40px); }
+        .nav .brand{ margin-right:clamp(40px,6vw,120px); }
+      }
+
+      .mnav-sub--scroll{max-height:70vh;overflow:auto;padding-right:6px}
+      .mnav-sub a{display:block;padding:10px 12px}
+      .mnav-all{display:block;font-weight:600;border-bottom:1px solid #eee;margin-bottom:4px}
+
+      .cta-strip--dark{background:#1f2937;color:#fff}
+      .cta-strip__inner{display:flex;justify-content:center;align-items:center;gap:14px;padding:10px 0}
+      .cta-strip__phone{color:#fff;font-weight:800;text-decoration:none;white-space:nowrap}
+      .cta-strip__phone:hover{text-decoration:underline}
+
+      
+      .hd, .menu{ overflow: visible; }            
+      .dropdown-articles{ position: relative; }   
+      .dropdown-articles .dropbtn{ white-space: nowrap; }
+
+      .dropdown-articles .dropdown-content{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        z-index: 2000;
+        display: none;
+        min-width: 520px;                 
+        width: max-content;               
+        max-width: clamp(480px, 60vw, 760px);
+        padding: 8px 0;
+        background: #fff;
+        border: 1px solid #e5e7eb;
+        border-radius: 12px;
+        box-shadow: 0 14px 32px rgba(2,6,23,.18);
+        white-space: normal;              
+        overflow: visible;
+      }
+      .dropdown-articles:hover .dropdown-content,
+      .dropdown-articles:focus-within .dropdown-content{
+        display:block;
+      }
+      .dropdown-articles .dropdown-content a{
+        display:block;
+        padding:10px 16px;
+        line-height:1.35;
+        font-weight:600;
+        color:#111827;
+        text-decoration:none;
+        white-space: normal;
+        word-break: break-word;          
+      }
+      .dropdown-articles .dropdown-content a:hover{ background:#f3f4f6 }
+
+      @@media (max-width:640px){
+        .dropdown-articles .dropdown-content{
+          left:50%;
+          transform:translateX(-50%);
+          min-width:280px;
+          max-width: calc(100vw - 24px);
+        }
+      }
+    </style>
+</head>
+<body>
+
+
+<section class="topbar">
+  <div class="ct topbar__row">
+    <div class="topbar__left">
+      <a class="topbar__item"
+         href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x14d33ec8d1ef8f7d:0x844b026cc8aa1822?sa=X&ved=1t:8290&ictx=111"
+         target="_blank" rel="noopener" aria-label="Haritada aç">
+        <span class="topbar__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10z"></path>
+            <circle cx="12" cy="11" r="2.2"></circle>
+          </svg>
+        </span>
+        <span>Çamlıca Mah. 145. Cad. No.10/4 Yenimahalle/Ankara</span>
+      </a>
+
+      <a class="topbar__item" href="mailto:info@fairmekanik.com" aria-label="E-posta gönder">
+        <span class="topbar__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path>
+          </svg>
+        </span>
+        <span>info@fairmekanik.com</span>
+      </a>
+
+      <a class="topbar__item" href="tel:+905337301817" aria-label="Telefon et">
+        <span class="topbar__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-8.04-8.05A19.8 19.8 0 0 1 2.08 2 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.87.33 1.72.63 2.53a2 2 0 0 1-.45 2.11L8.1 9.5a16 16 0 0 0 7.4 7.4l1.14-1.14a2 2 0 0 1 2.11-.45c.81.3 1.66.51 2.53.63A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        </span>
+        <span>+90 533 730 18 17</span>
+      </a>
+    </div>
+
+    <div class="topbar__right">
+      <a class="topbar__soc" href="https://www.instagram.com/elektrostatikfiltrefair/" target="_blank" rel="noopener" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="3.5"></circle><circle cx="17" cy="7" r="1"></circle></svg>
+      </a>
+      <a class="topbar__soc" href="https://www.linkedin.com/company/fairmekanik" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M8 11v7M8 7h.01M12 18v-5a3 3 0 1 1 6 0v5"></path></svg>
+      </a>
+      <span class="topbar__lang" title="Türkçe">TR</span>
+      <span class="topbar__lang" title="English">GB</span>
+    </div>
+  </div>
+</section>
+
+<header class="hd @(ViewContext.RouteData.Values["page"]?.ToString()=="/Index" ? "hd--overlay" : "")">
+  <div class="ct nav">
+    
+    <a class="brand" asp-page="/Index" aria-label="Anasayfa">
+      <img src="~/img/fair-logo.png" alt="FAIR" class="brand-logo" />
+    </a>
+
+    
+    <nav class="menu" aria-label="Ana menü">
+      <a asp-page="/Index">ANA SAYFA</a>
+
+      
+      <div class="dropdown" tabindex="0">
+        <a class="dropbtn" href="/Urunler">ÜRÜNLER</a>
+        <div class="dropdown-content" role="menu">
+          <a href="/UrunDetay/ekoloji-unitesi-otomatik-yikamali">Ekoloji Ünitesi Otomatik Yıkamalı</a>
+          <a href="/UrunDetay/elektrostatik-filtre">Elektrostatik Filtre</a>
+          <a href="/UrunDetay/otomatik-yikamali-elektrostatik-filtre">Otomatik Yıkamalı Elektrostatik Filtre</a>
+          <a href="/UrunDetay/kanal-tipi-elektrostatik-filtre">Kanal Tipi Elektrostatik Filtre</a>
+          <a href="/UrunDetay/dumansiz-mangal">Dumansız Mangal</a>
+          <a href="/UrunDetay/bacasiz-davlumbaz">Bacasız Davlumbaz</a>
+          <a href="/UrunDetay/elektrostatik-filtre-temizlik-kimyasali">Elektrostatik Filtre Temizlik Kimyasalı</a>
+          <a href="/UrunDetay/elektrostatik-filtre-kontrol-panosu">Elektrostatik Filtre Kontrol Panosu</a>
+          <a href="/UrunDetay/kartus-tip-aktif-karbon-filtre">Kartuş Tip Aktif Karbon Filtre</a>
+          <a href="/UrunDetay/davlumbaz-egzoz-fani">Davlumbaz Egzoz Fanı</a>
+          <a href="/UrunDetay/davlumbazdan-isi-geri-kazanim-sistemi">Davlumbazdan Isı Geri Kazanım Sistemi</a>
+          <a href="/UrunDetay/davlumbaz-egzoz-sistemleri-otomasyonu">Davlumbaz Egzoz Sistemleri Otomasyonu</a>
+        </div>
+      </div>
+
+      <a asp-page="/Galeri">PORTFOLYO</a>
+
+      
+
+<div class="dropdown dropdown-articles" tabindex="0">
+  <button type="button" class="dropbtn">MAKALELER</button>
+  <div class="dropdown-content" role="menu">
+    <a href="/makale/elektrostatik-filtreli-ekoloji-unitesi">Elektrostatik Filtreli Ekoloji Ünitesi</a>
+    <a href="/makale/isi-geri-kazanim-sistemi-degisken-debili-havalandirma-sistemi">Isı Geri Kazanım Sistemi ve Değişken Debili Havalandırma Sistemi</a>
+<a href="/makale/mutfak-davlumbazlarindan-isi-geri-kazanim-ve-ozellikleri">
+  Mutfak Davlumbazlarından Isı Geri Kazanımı ve Isı Geri Kazanım Özellikleri
+</a>
+    <a href="/makale/elektrostatik-filtre-uygulamalari">Elektrostatik Filtre Uygulamaları</a>
+    <a href="/makale/endustriyel-mutfaklar-icin-davlumbaz-exhaust-hood-features">Endüstriyel Mutfaklar İçin Davlumbaz – Exhaust Hood Features for Industrial Kitchens</a>
+    <a href="/makale/ekoloji-unitesi-otomasyon-paneli">Ekoloji Ünitesi Otomasyon Paneli</a>
+    <a href="/makale/otomatik-yikama-sistemi">Otomatik Yıkama Sistemi</a>
+  </div>
+</div>
+
+
+<a href="/Hakkimizda">HAKKIMIZDA</a>
+      <a asp-page="/Iletisim">İLETİŞİM</a>
+
+      <span class="nav-divider" aria-hidden="true"></span>
+
+      <div class="nav-search">
+        <button class="search-toggle" type="button" aria-label="Ara" title="Ara">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/><line x1="16.65" y1="16.65" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <form class="search-form" method="get" action="/Search">
+          <input name="q" type="search" placeholder="Sitede ara..." aria-label="Sitede ara" />
+        </form>
+      </div>
+    </nav>
+
+    
+    <div class="nav-quick">
+      <a class="icon-btn" href="tel:+905337301817" aria-label="Telefon et">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="7" y="2" width="10" height="20" rx="2"></rect><line x1="10" y1="6" x2="14" y2="6"></line><circle cx="12" cy="18" r="1.3"></circle><path d="M5 6l-2 1M5 10l-2 1M19 6l2 1M19 10l2 1"></path>
+        </svg>
+      </a>
+      <a class="icon-btn" href="mailto:info@fairmekanik.com" aria-label="E-posta gönder">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+      </a>
+      <button class="icon-btn mobile-toggle" type="button" aria-label="Menüyü aç" aria-controls="mobileDrawer" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+
+<aside id="mobileDrawer" class="mobile-drawer" aria-hidden="true">
+  <nav class="mnav" aria-label="Mobil menü">
+    <a asp-page="/Index">Ana Sayfa</a>
+
+    <details open>
+      <summary>Ürünler</summary>
+      <div class="mnav-sub mnav-sub--scroll" role="menu">
+        <a href="/Urunler" class="mnav-all">Tüm Ürünler</a>
+        <a href="/UrunDetay/ekoloji-unitesi-otomatik-yikamali">Ekoloji Ünitesi Otomatik Yıkamalı</a>
+        <a href="/UrunDetay/elektrostatik-filtre">Elektrostatik Filtre</a>
+        <a href="/UrunDetay/otomatik-yikamali-elektrostatik-filtre">Otomatik Yıkamalı Elektrostatik Filtre</a>
+        <a href="/UrunDetay/kanal-tipi-elektrostatik-filtre">Kanal Tipi Elektrostatik Filtre</a>
+        <a href="/UrunDetay/dumansiz-mangal">Dumansız Mangal</a>
+        <a href="/UrunDetay/bacasiz-davlumbaz">Bacasız Davlumbaz</a>
+        <a href="/UrunDetay/elektrostatik-filtre-temizlik-kimyasali">Elektrostatik Filtre Temizlik Kimyasalı</a>
+        <a href="/UrunDetay/elektrostatik-filtre-kontrol-panosu">Elektrostatik Filtre Kontrol Panosu</a>
+        <a href="/UrunDetay/kartus-tip-aktif-karbon-filtre">Kartuş Tip Aktif Karbon Filtre</a>
+        <a href="/UrunDetay/davlumbaz-egzoz-fani">Davlumbaz Egzoz Fanı</a>
+        <a href="/UrunDetay/davlumbazdan-isi-geri-kazanim-sistemi">Davlumbazdan Isı Geri Kazanım Sistemi</a>
+        <a href="/UrunDetay/davlumbaz-egzoz-sistemleri-otomasyonu">Davlumbaz Egzoz Sistemleri Otomasyonu</a>
+      </div>
+    </details>
+
+  <details>
+  <summary>Makaleler</summary>
+  <div class="mnav-sub">
+    <a href="/makale/elektrostatik-filtreli-ekoloji-unitesi">Elektrostatik Filtreli Ekoloji Ünitesi</a>
+    <a href="/makale/isi-geri-kazanim-sistemi-degisken-debili-havalandirma-sistemi">Isı Geri Kazanım Sistemi ve Değişken Debili Havalandırma Sistemi</a>
+<a href="/makale/mutfak-davlumbazlarindan-isi-geri-kazanim-ve-ozellikleri">
+  Mutfak Davlumbazlarından Isı Geri Kazanımı ve Isı Geri Kazanım Özellikleri
+</a>
+
+    <a href="/makale/elektrostatik-filtre-uygulamalari">Elektrostatik Filtre Uygulamaları</a>
+    <a href="/makale/endustriyel-mutfaklar-icin-davlumbaz-exhaust-hood-features">Endüstriyel Mutfaklar İçin Davlumbaz – Exhaust Hood Features for Industrial Kitchens</a>
+    <a href="/makale/ekoloji-unitesi-otomasyon-paneli">Ekoloji Ünitesi Otomasyon Paneli</a>
+    <a href="/makale/otomatik-yikama-sistemi">Otomatik Yıkama Sistemi</a>
+  </div>
+</details>
+
+
+
+    <a asp-page="/Galeri">Portfolyo</a>
+<a href="/Hakkimizda">HAKKIMIZDA</a>
+    <a asp-page="/Iletisim">İletişim</a>
+  </nav>
+</aside>
+<div class="drawer-backdrop" hidden></div>
+
+<main class="main">
+  @RenderBody()
+</main>
+
+
+<section class="cta-strip cta-strip--dark">
+  <div class="ct cta-strip__inner">
+    <div class="cta-strip__left">
+      <span class="cta-strip__icon" aria-hidden="true">🔔</span>
+      <span>Ürün ve Hizmetlerimiz Hakkında Daha Fazla Bilgi Almak İçin <strong>Bizi Arayabilirsiniz:</strong></span>
+    </div>
+    <a class="cta-strip__phone" href="tel:+905337301817">+90 533 730 18 17</a>
+  </div>
+</section>
+
+<section class="about-contact">
+  <div class="ct ac">
+    
+    <div class="ac__col">
+      <h2>Hakkımızda</h2>
+      <p>30 yılı aşan tecrübemizle Fair Mekanik olarak hizmetinizdeyiz. Elektrostatik Filtre ve diğer alanlarda yaptığımız işi öncelikle mühendislik olarak görmeye, ilk günkü heyecanımızla devam ediyoruz. Kendimizi her aşamamızda ilk günkü heyecanı tekrar yaşıyoruz.</p>
+    </div>
+
+    
+    <div class="ac__col">
+      <h2>İletişim Bilgilerimiz</h2>
+
+      <ul class="ac-list">
+        <li class="ac-item">
+          <span class="ac-ico" aria-hidden="true">
+            
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none"
+                 stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 21s-6-5.2-6-10a6 6 0 1 1 12 0c0 4.8-6 10-6 10z"></path>
+              <circle cx="12" cy="11" r="2.2"></circle>
+            </svg>
+          </span>
+          <span class="ac-text">Çamlıca Mah. 145. Cad. No:10/4 Yenimahalle / Ankara</span>
+        </li>
+
+        <li class="ac-item">
+          <span class="ac-ico" aria-hidden="true">
+            
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none"
+                 stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-8.04-8.05A19.8 19.8 0 0 1 2.08 2 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.12.87.33 1.72.63 2.53a2 2 0 0 1-.45 2.11L8.1 9.5a16 16 0 0 0 7.4 7.4l1.14-1.14a2 2 0 0 1 2.11-.45c.81.3 1.66.51 2.53.63A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </span>
+          <span class="ac-text"><a href="tel:+903122301022">+90 312 230 10 22</a></span>
+        </li>
+
+        <li class="ac-item">
+          <span class="ac-ico" aria-hidden="true">
+            
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none"
+                 stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="7" y="2" width="10" height="20" rx="2"></rect>
+              <line x1="10" y1="6" x2="14" y2="6"></line>
+              <circle cx="12" cy="18" r="1.4"></circle>
+            </svg>
+          </span>
+          <span class="ac-text">
+            Türkiye <a href="tel:+905337301817">+90 533 730 18 17</a><br/>
+            Malta <a href="tel:+35699552266">+356 9955 2266</a>
+          </span>
+        </li>
+
+        <li class="ac-item">
+          <span class="ac-ico" aria-hidden="true">
+            
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none"
+                 stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+              <path d="m3 7 9 6 9-6"/>
+            </svg>
+          </span>
+          <span class="ac-text"><a href="mailto:info@fairmekanik.com">info@fairmekanik.com</a></span>
+        </li>
+      </ul>
+
+      <div class="ac-social">
+        <a class="ac-ico" href="https://www.instagram.com/elektrostatikfiltrefair/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+            <circle cx="12" cy="12" r="3.5"></circle>
+            <circle cx="17" cy="7" r="1"></circle>
+          </svg>
+        </a>
+        <a class="ac-ico" href="https://www.linkedin.com/company/fairmekanik" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6">
+            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+            <path d="M8 11v7M8 7h.01M12 18v-5a3 3 0 1 1 6 0v5"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<footer class="ft">
+  <div class="ct ft-inner">
+    <small>© Copyright 2019. Fair Mekanik</small>
+  </div>
+</footer>
+
+
+<button onclick="topFunction()" id="scrollTopBtn" title="Yukarı Çık">↑</button>
+
+
+<a href="https://wa.me/905337301817" target="_blank" class="whatsapp-float">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" />
+</a>
+
+<script src="~/js/site.js" asp-append-version="true" defer></script>
+@RenderSection("Scripts", required: false)
+
+
+<script>
+  
+  const mybutton = document.getElementById("scrollTopBtn");
+  window.addEventListener('scroll', () => {
+    const y = document.documentElement.scrollTop || document.body.scrollTop;
+    mybutton.style.display = y > 200 ? "block" : "none";
+  });
+  function topFunction(){ window.scrollTo({top:0, behavior:'smooth'}); }
+
+  
+  (function(){
+    const box = document.querySelector('.nav-search'); if(!box) return;
+    const toggle = box.querySelector('.search-toggle');
+    const form = box.querySelector('.search-form');
+    const input = box.querySelector('input[name="q"]');
+    function openS(){ box.classList.add('open'); input && input.focus(); }
+    function closeS(){ box.classList.remove('open'); input && input.blur(); }
+    toggle.addEventListener('click', e => { e.stopPropagation(); box.classList.contains('open')?closeS():openS(); });
+    document.addEventListener('click', e => { if(!box.contains(e.target)) closeS(); });
+    document.addEventListener('keydown', e => { if(e.key==='Escape') closeS(); });
+    form.addEventListener('submit', () => closeS());
+  })();
+
+  
+  (function(){
+    const btn = document.querySelector('.mobile-toggle');
+    const drawer = document.getElementById('mobileDrawer');
+    const backdrop = document.querySelector('.drawer-backdrop');
+    if(!btn || !drawer || !backdrop) return;
+    function openD(){ drawer.classList.add('open'); backdrop.hidden=false; document.body.classList.add('no-scroll'); btn.setAttribute('aria-expanded','true'); drawer.setAttribute('aria-hidden','false'); }
+    function closeD(){ drawer.classList.remove('open'); backdrop.hidden=true; document.body.classList.remove('no-scroll'); btn.setAttribute('aria-expanded','false'); drawer.setAttribute('aria-hidden','true'); }
+    btn.addEventListener('click', () => drawer.classList.contains('open')?closeD():openD());
+    backdrop.addEventListener('click', closeD);
+    document.addEventListener('keydown', e => { if(e.key==='Escape') closeD(); });
+    window.addEventListener('resize', () => { if(window.innerWidth>920) closeD(); });
+    drawer.querySelectorAll('a').forEach(a => a.addEventListener('click', closeD));
+  })();
+</script>
+
+<script>
+(function(){
+  
+  const DURATION = 420, EASING = 'cubic-bezier(.2,.7,.2,1)';
+  function px(n){ return n.toFixed(1)+'px'; }
+  function measureHeights(box){
+    const vp=box.querySelector('.desc-viewport'), intro=vp.querySelector('.intro');
+    const prev=vp.style.height; vp.style.height='auto';
+    const full=vp.scrollHeight, collapsed=intro ? intro.offsetHeight : Math.min(full,110);
+    vp.style.height=prev; box._collapsed=collapsed; box._full=full;
+  }
+  function setHeight(vp,h){ vp.style.transition=`height ${DURATION}ms ${EASING}`; vp.style.height=px(h); }
+  function openBox(box){ const vp=box.querySelector('.desc-viewport'); setHeight(vp,box._collapsed);
+    requestAnimationFrame(()=> setHeight(vp,box._full)); box.classList.add('is-open');
+    box.querySelector('.desc-btn')?.setAttribute('aria-expanded','true');
+    const onEnd=()=>{ vp.style.transition=''; vp.style.height='auto'; vp.removeEventListener('transitionend',onEnd); };
+    vp.addEventListener('transitionend', onEnd);
+  }
+  function closeBox(box){ const vp=box.querySelector('.desc-viewport'); vp.style.transition=''; vp.style.height=px(vp.scrollHeight);
+    requestAnimationFrame(()=> setHeight(vp,box._collapsed)); box.classList.remove('is-open');
+    box.querySelector('.desc-btn')?.setAttribute('aria-expanded','false');
+  }
+  function initBox(box){
+    const vp=box.querySelector('.desc-viewport'), btn=box.querySelector('.desc-btn'); if(!vp||!btn) return;
+    measureHeights(box); vp.style.height=px(box._collapsed); btn.setAttribute('aria-expanded','false');
+    btn.addEventListener('click', ()=>{ measureHeights(box); box.classList.contains('is-open')?closeBox(box):openBox(box); });
+    window.addEventListener('resize', ()=>{ const open=box.classList.contains('is-open'); measureHeights(box); if(!open){ vp.style.transition=''; vp.style.height=px(box._collapsed);} });
+  }
+  document.addEventListener('DOMContentLoaded', ()=>{ document.querySelectorAll('.descbox').forEach(initBox); });
+})();
+</script>
+
+</body>
+</html>

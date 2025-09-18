@@ -1,0 +1,59 @@
+@page "/Urunler/{slug}"
+@{
+    ViewData["Title"] = "Ürünler";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/urunler.css" asp-append-version="true" />
+}
+
+<section class="ct urunler-page">
+  <header class="page-head">
+    <h1 id="catTitle">Ürünler</h1>
+    <p class="muted">Kategori listesi</p>
+  </header>
+
+  <div id="grid" class="product-grid"></div>
+  <p id="err" class="err" style="display:none">Liste yüklenemedi.</p>
+</section>
+
+@section Scripts {
+<script>
+(function(){
+  const slug = (location.pathname.split('/').pop() || '').toLowerCase();
+  const grid = document.getElementById('grid');
+
+  
+  const map = { "endustriyel":"Endüstriyel Davlumbaz", "evtipi":"Ev Tipi Davlumbaz", "ekoloji":"Ekoloji Ünitesi" };
+  document.getElementById('catTitle').textContent = map[slug] || 'Ürünler';
+
+  function esc(s){return String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');}
+  const card = (p)=>`
+    <article class="product-card">
+      <div class="pc-body">
+        <h3 class="pc-title"><a href="/Urun?id=${p.id}">${esc(p.title)}</a></h3>
+        ${p.description ? `<p class="pc-desc">${esc(p.description)}</p>` : ''}
+      </div>
+      <div class="pc-actions">
+        <a class="btn btn--primary" href="/Urun?id=${p.id}">Detay</a>
+        ${p.url ? `<a class="btn btn--ghost" href="${esc(p.url)}">Bağlantı</a>` : ''}
+      </div>
+    </article>`;
+
+  async function load(){
+    try{
+      grid.innerHTML = '<div class="loading muted">Yükleniyor…</div>';
+      
+      const res = await fetch('/api/products?q='+encodeURIComponent(slug));
+      if(!res.ok) throw 0;
+      const list = await res.json();
+      grid.innerHTML = list.length ? list.map(card).join('') : '<div class="empty muted">Kayıt bulunamadı.</div>';
+    }catch(_){
+      grid.innerHTML = '';
+      document.getElementById('err').style.display = 'block';
+    }
+  }
+  load();
+})();
+</script>
+}

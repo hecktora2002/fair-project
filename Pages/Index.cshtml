@@ -1,0 +1,778 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Anasayfa";
+}
+
+
+<section id="homeHero" class="heroslide">
+  
+  <button class="hs-arrow hs-prev" type="button" aria-label="Önceki">
+    <svg viewBox="0 0 24 24" width="20" height="20"><polyline fill="none" stroke="currentColor" stroke-width="2" points="15 18 9 12 15 6"/></svg>
+  </button>
+  <button class="hs-arrow hs-next" type="button" aria-label="Sonraki">
+    <svg viewBox="0 0 24 24" width="20" height="20"><polyline fill="none" stroke="currentColor" stroke-width="2" points="9 18 15 12 9 6"/></svg>
+  </button>
+
+  <div class="hs-viewport">
+    <ul class="hs-track">
+      
+      <li class="hslide is-active" style="--bg:url('/img/hero-water.jpg')">
+        <div class="hs-inner ct">
+          <div class="hs-copy">
+            <h1 class="hs-title">
+              <span>OTOMATİK YIKAMALI</span>
+              <span class="accent">EKOLOJİ ÜNİTESİ</span>
+            </h1>
+            <p class="hs-sub">
+              90.000 m<sup>3</sup>/h debiye kadar,
+              <span class="accent">Eurovent sertifikalı</span><br/>çift cidarlı santral yapısında.
+            </p>
+            <a class="hs-btn" href="/UrunDetay/ekoloji-unitesi-otomatik-yikamali">Devamını Oku</a>
+          </div>
+          <div class="hs-media">
+            <img class="hs-product" src="~/img/Ekoloji-Unitesi-Otomatik-Yikamali.png" asp-append-version="true" alt="">
+          </div>
+        </div>
+      </li>
+
+      
+      <li class="hslide" style="--bg:url('/img/hero-steel.jpg')">
+        <div class="hs-inner ct">
+          <div class="hs-copy">
+            <h1 class="hs-title">
+              <span>Otomatik Yıkama</span><br/>
+              <span>Elektrostatik Filtre</span><br/>
+              <span>ve Diğer Benzersiz Özellikleriyle</span><br/>
+              <span class="accent">Ekoloji Ünitesi</span>
+            </h1>
+            <p class="hs-sub">Endüstriyel mutfaklarda maksimum performans ve yüksek verim için geliştirilmiştir.</p>
+            <a class="hs-btn" href="/UrunDetay/ekoloji-unitesi-otomatik-yikamali">İncele</a>
+          </div>
+          <div class="hs-media">
+            <img class="hs-product" src="~/img/ekol-unit-3.png" asp-append-version="true" alt="">
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+<section class="stats-bar" aria-label="Genel istatistikler">
+  <div class="ct stats-grid">
+    <div class="stat">
+      <div class="icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <circle cx="9"  cy="10" r="1.2" fill="#64748b" stroke="none"></circle>
+          <circle cx="15" cy="10" r="1.2" fill="#64748b" stroke="none"></circle>
+          <path d="M8 15c1.2 1 2.7 1.5 4 1.5s2.8-.5 4-1.5"></path>
+        </svg>
+      </div>
+      <div class="figure" data-count="34">0</div>
+      <div class="label">HAPPY CUSTOMER</div>
+    </div>
+
+    <div class="stat">
+      <div class="icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="1.7">
+          <path d="M3 7h13l5 5v5a2 2 0 0 1-2 2H3z"></path>
+          <path d="M16 7v6h6"></path>
+          <circle cx="7.5" cy="19.5" r="1.5"></circle>
+          <circle cx="17.5" cy="19.5" r="1.5"></circle>
+        </svg>
+      </div>
+      <div class="figure" data-count="34">0</div>
+      <div class="label">PRODUCT ORDER</div>
+    </div>
+
+    <div class="stat">
+      <div class="icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="1.7">
+          <path d="M3 9l9-4 9 4-9 4-9-4z"></path>
+          <path d="M3 15l9 4 9-4"></path>
+          <path d="M3 9v6l9 4 9-4V9"></path>
+        </svg>
+      </div>
+      <div class="figure" data-count="8">0</div>
+      <div class="label">PRODUCT TYPE</div>
+    </div>
+
+    <div class="stat">
+      <div class="icon">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#64748b" stroke-width="1.7">
+          <path d="M18 10a6 6 0 1 0-10.6 3.9L6 18l4.1-1.3A6 6 0 0 0 18 10z"></path>
+          <path d="M9.5 9.5a1.5 1.5 0 1 1 2 1.4c-.8.3-1.5.9-1.5 1.6M12 16h.01"></path>
+        </svg>
+      </div>
+      <div class="figure" data-count="22">0</div>
+      <div class="label">HELP REQUEST</div>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec products-strip" aria-label="Ürünler">
+  <div class="ct">
+    <div class="strip-head">
+      <h2>Ürünler</h2>
+      <div class="strip-actions">
+        <button class="strip-btn prev" type="button" aria-label="Sola kaydır">‹</button>
+        <button class="strip-btn next" type="button" aria-label="Sağa kaydır">›</button>
+      </div>
+    </div>
+
+    <div class="strip-viewport" id="prodStrip" tabindex="0">
+      <ul class="strip-track">
+        
+        <li class="prod card">
+          <a href="/UrunDetay/ekoloji-unitesi-otomatik-yikamali" class="prod-link">
+            <div class="thumb">
+              <img src="~/img/Ekoloji-Unitesi-Otomatik-Yikamali.png" asp-append-version="true" alt="Ekoloji Ünitesi Otomatik Yıkamalı">
+            </div>
+            <div class="meta"><strong class="title">Ekoloji Ünitesi Otomatik Yıkamalı</strong></div>
+          </a>
+        </li>
+
+        
+        <li class="prod card">
+          <a href="/UrunDetay/elektrostatik-filtre" class="prod-link">
+            <div class="thumb">
+              <img src="~/img/Elektrostatik-Filtre.png" asp-append-version="true" alt="Elektrostatik Filtre">
+            </div>
+            <div class="meta"><strong class="title">Elektrostatik Filtre</strong></div>
+          </a>
+        </li>
+
+        
+        <li class="prod card">
+          <a href="/UrunDetay/otomatik-yikamali-elektrostatik-filtre" class="prod-link">
+            <div class="thumb">
+              <img src="~/img/Otomatik-Yikamali-Elektrostatik-Filtre.png" asp-append-version="true" alt="Otomatik Yıkamalı Elektrostatik Filtre">
+            </div>
+            <div class="meta"><strong class="title">Otomatik Yıkamalı Elektrostatik Filtre</strong></div>
+          </a>
+        </li>
+
+        
+        <li class="prod card">
+          <a href="/UrunDetay/elektrostatik-filtre-kontrol-panosu" class="prod-link">
+            <div class="thumb">
+              <img src="~/img/Elektrostatik-Filtre-Ekoloji-Unitesi-Otomatik-Kontrol.png" asp-append-version="true" alt="Elektrostatik Filtre Kontrol Panosu">
+            </div>
+            <div class="meta"><strong class="title">Elektrostatik Filtre Kontrol Panosu</strong></div>
+          </a>
+        </li>
+
+        
+        <li class="prod card">
+          <a href="/UrunDetay/kartus-tip-aktif-karbon-filtre" class="prod-link">
+            <div class="thumb">
+              <img src="~/img/kartus-tip-1.png" asp-append-version="true" alt="Kartuş Tip Aktif Karbon Filtre">
+            </div>
+            <div class="meta"><strong class="title">Kartuş Tip Aktif Karbon Filtre</strong></div>
+          </a>
+        </li>
+
+
+
+        
+        <li class="prod card">
+          <a href="/UrunDetay/davlumbaz-egzoz-fani" class="prod-link">
+            <div class="thumb">
+              <img src="~/img/Davlumbaz-Egzoz-Fani.png" asp-append-version="true" alt="Davlumbaz Egzoz Fanı">
+            </div>
+            <div class="meta"><strong class="title">Davlumbaz Egzoz Fanı</strong></div>
+          </a>
+        </li>
+
+        
+        <li class="prod card">
+          <a href="/UrunDetay/davlumbazdan-isi-geri-kazanim-sistemi" class="prod-link">
+            <div class="thumb">
+              <img src="~/img/davlumbazdan-ısı-geri-kazanım.gif" asp-append-version="true" alt="Davlumbazdan Isı Geri Kazanım Sistemi">
+            </div>
+            <div class="meta"><strong class="title">Davlumbazdan Isı Geri Kazanım Sistemi</strong></div>
+          </a>
+        </li>
+
+        
+        <li class="prod card">
+          <a href="/UrunDetay/davlumbaz-egzoz-sistemleri-otomasyonu" class="prod-link">
+            <div class="thumb">
+              <img src="~/img/egsoz-sistemi.png" asp-append-version="true" alt="Davlumbaz Egzoz Sistemleri Otomasyonu">
+            </div>
+            <div class="meta"><strong class="title">Davlumbaz Egzoz Sistemleri Otomasyonu</strong></div>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<section class="stage js-stage alt" data-height="160vh">
+  <div class="pin">
+    <div class="stage-content two-col">
+      <div class="copy">
+        <h2 class="reveal">
+          <a class="prod-title-link" href="/UrunDetay/ekoloji-unitesi-otomatik-yikamali">
+            Ekoloji Ünitesi Otomatik Yıkamalı
+          </a>
+        </h2>
+
+        
+        <div class="descbox" id="desc-ekoloji">
+          <div class="desc-viewport">
+            <p class="muted reveal">
+              Elektrostatik filtrelerin verimleri diğer filtrelerden farklı olarak çok daha fazla parametreye bağlıdır.
+              Yüklenen elektriğin voltajını, DC kalitesini, iyonizer ve kollektör tasarımı gibi.
+              <span class="more-text">
+                Çalışma şartlarında elektrostatik filtreler havanın sıcaklığından, neminden, hızından,
+                partikül boyut ve geometrisinden, partikülün elektrik yüklenip yüklenmemesinden,
+                partikülün ne kadar polarize ve iyonize olabildiğinden, partikülün özgül ağırlığından vb. etkilenir.
+                Bunlara ilaveten elektrostatik filtrenin veriminde en önemli etken temizliğidir.
+                Elektrostatik filtre kirlendiğinde verimi hızla düşer. Sürekli temiz tutulması sağlanmalıdır.
+              </span>
+            </p>
+          </div>
+          <button class="desc-btn" type="button" data-for="desc-ekoloji" aria-expanded="false">
+            <span class="more">Devamını gör</span>
+            <span class="less">Daha az göster</span>
+          </button>
+        </div>
+        
+      </div>
+
+      <div class="shot" data-side="front"
+           data-href="/UrunDetay/ekoloji-unitesi-otomatik-yikamali">
+        <a class="shot-link" href="/UrunDetay/ekoloji-unitesi-otomatik-yikamali" aria-label="Ekoloji Ünitesi Otomatik Yıkamalı detay">
+          <img class="product-shot front"
+               src="~/img/Ekoloji-Unitesi-Otomatik-Yikamali.png" asp-append-version="true"
+               alt="Ekoloji Ünitesi Otomatik Yıkamalı" loading="lazy" decoding="async">
+          <img class="product-shot back"
+               src="~/img/ekol-unit-3.png" asp-append-version="true"
+               alt="" aria-hidden="true" loading="lazy" decoding="async">
+        </a>
+
+        <button class="flip-btn" type="button" aria-pressed="false" aria-label="Arka yüzü göster">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 6l-6 6 6 6M16 6l6 6-6 6"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="stage js-stage alt" data-height="160vh">
+  <div class="pin">
+    <div class="stage-content two-col">
+      <div class="copy">
+        <h2 class="reveal">
+          <a class="prod-title-link" href="/UrunDetay/elektrostatik-filtre">
+            Elektrostatik Filtre
+          </a>
+        </h2>
+
+        
+        <div class="descbox" id="desc-elektrostatik">
+          <div class="desc-viewport">
+            <p class="muted reveal">
+              Elektrostatik Filtreler davlumbaz egzoz havasını filtrelemek için düşük elektrik tüketimleri
+              ve tekrar tekrar yıkanabilmeleri nedeniyle en verimli sistemlerdir.
+              <span class="more-text">
+                – Davlumbaz için gerekli debi MTMD yayını olan DW/172 şartnamesine göre bir makine
+                mühendisi tarafından hesaplanır. Bu hesap imzalı bir şekilde ileride referans olması için saklanır.
+              </span>
+            </p>
+          </div>
+          <button class="desc-btn" type="button" data-for="desc-elektrostatik" aria-expanded="false">
+            <span class="more">Devamını gör</span>
+            <span class="less">Daha az göster</span>
+          </button>
+        </div>
+        
+      </div>
+
+      <div class="shot" data-side="front"
+           data-href="/UrunDetay/elektrostatik-filtre">
+        <a class="shot-link" href="/UrunDetay/elektrostatik-filtre" aria-label="Elektrostatik Filtre detay">
+          <img class="product-shot front"
+               src="~/img/Elektrostatik-Filtre.png" asp-append-version="true"
+               alt="Elektrostatik Filtre" loading="lazy" decoding="async">
+          <img class="product-shot back"
+               src="~/img/elektrostatik-filtre-3.png" asp-append-version="true"
+               alt="" aria-hidden="true" loading="lazy" decoding="async">
+        </a>
+
+        <button class="flip-btn" type="button" aria-pressed="false" aria-label="Arka yüzü göster">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 6l-6 6 6 6M16 6l6 6-6 6"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="stage js-stage dark" data-height="160vh">
+  <div class="pin">
+    <div class="stage-content two-col">
+      <div class="copy">
+        <h2 class="reveal">
+          <a class="prod-title-link" href="/UrunDetay/otomatik-yikamali-elektrostatik-filtre">
+            Otomatik Yıkamalı Elektrostatik Filtre
+          </a>
+        </h2>
+
+        
+        <div class="descbox" id="desc-oto-elektro">
+          <div class="desc-viewport">
+            <p class="muted reveal">
+              <span class="intro">
+                Otomatik Yıkamalı Elektrostatik Filtre hava içerisindeki partikülleri tutmakta çok etkilidirler.
+                ASHRAE elektrostatik filtrelerle tutulabilecek partikül boyutunu 0.1 mikron olarak vermiştir.
+                Sulu filtrelerde tutulabilecek boyut 2 mikrondur. Otomatik yıkamalı elektrostatik filtreyle
+                tutulabilecek partikülden 20 kat daha büyük.
+              </span>
+              <span class="rest">
+                Elektrostatik filtreler çok çok küçük partiküllerin tutulmasında en etkili filtrelerden birisi olmakla birlikte
+                yıkanarak tekrar kullanılabilmesiyle işletme maliyetlerinde de düşüş sağlamaktadır.
+              </span>
+            </p>
+          </div>
+          <button class="desc-btn" type="button" data-for="desc-oto-elektro" aria-expanded="false">
+            <span class="more">Devamını gör</span>
+            <span class="less">Daha az göster</span>
+          </button>
+        </div>
+        
+      </div>
+
+      <div class="shot" data-side="front"
+           data-href="/UrunDetay/otomatik-yikamali-elektrostatik-filtre">
+        <a class="shot-link" href="/UrunDetay/otomatik-yikamali-elektrostatik-filtre" aria-label="Otomatik Yıkamalı Elektrostatik Filtre detay">
+          <img class="product-shot front"
+               src="~/img/Otomatik-Yikamali-Elektrostatik-Filtre.png" asp-append-version="true"
+               alt="Otomatik Yıkamalı Elektrostatik Filtre" loading="lazy" decoding="async">
+          <img class="product-shot back"
+               src="~/img/otomatik-yikamali-elektros-3.png" asp-append-version="true"
+               alt="" aria-hidden="true" loading="lazy" decoding="async">
+        </a>
+
+        <button class="flip-btn" type="button" aria-pressed="false" aria-label="Arka yüzü göster">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.8"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 6l-6 6 6 6M16 6l6 6-6 6"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="stage js-stage alt" data-height="160vh">
+  <div class="pin">
+    <div class="stage-content two-col">
+      <div class="copy">
+        <h2 class="reveal">
+          <a class="prod-title-link" href="/UrunDetay/kartus-tip-aktif-karbon-filtre">
+            Kartuş Tip Aktif Karbon Filtre
+          </a>
+        </h2>
+
+        
+        <div class="descbox" id="desc-karbon">
+          <div class="desc-viewport">
+            <p class="muted reveal">
+              <span class="intro">
+                Elektrostatik filtre ve diğer filtreler gaz molekülü halindeki kokuları tutamazlar.
+                Bu nedenle elektrostatik filtreden sonra Kartuş Tip Aktif Karbon Filtre kullanılmalıdır.
+                Aktif karbon filtre minimum aşağıdaki özelliklere sahiptir.
+              </span>
+              <span class="rest">
+                <br/><br/>
+                Kartuş Tip Aktif Karbon Filtre;<br/><br/>
+                – Aktif karbon 4 mm çapında silindirik yapıda palet tiptir.<br/>
+                – İyodin numarası ( AWWA B 600-78 ) 900 mg/g.<br/>
+                – Dökme yoğunluğu ( ASTM D 2854 ) 500 – 600 kg/m3 aralığında.<br/>
+                – CCl4 adsorbsiyonu ( ASTM D 3467 ) %50.
+              </span>
+            </p>
+          </div>
+          <button class="desc-btn" type="button" data-for="desc-karbon" aria-expanded="false">
+            <span class="more">Devamını gör</span>
+            <span class="less">Daha az göster</span>
+          </button>
+        </div>
+        
+      </div>
+
+      <div class="shot" data-side="front"
+           data-href="/UrunDetay/kartus-tip-aktif-karbon-filtre">
+        <a class="shot-link" href="/UrunDetay/kartus-tip-aktif-karbon-filtre" aria-label="Kartuş Tip Aktif Karbon Filtre detay">
+          <img class="product-shot front"
+               src="~/img/kartus-tip-1.png" asp-append-version="true"  
+               alt="Kartuş Tip Aktif Karbon Filtre" loading="lazy" decoding="async">
+          <img class="product-shot back"
+               src="~/img/kartus-tip-3.png" asp-append-version="true"
+               alt="" aria-hidden="true" loading="lazy" decoding="async">
+        </a>
+
+        <button class="flip-btn" type="button" aria-pressed="false" aria-label="Arka yüzü göster">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="1.8"
+               stroke-linecap="round" stroke-linejoin="round">
+            <path d="M8 6l-6 6 6 6M16 6l6 6-6 6"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="testimonials">
+  <div class="ct">
+    <header class="testi__head">
+      <h2 class="testi__title">
+        <span class="testi__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4z"/>
+          </svg>
+        </span>
+        Müşteri Yorumları
+      </h2>
+
+      <nav class="testi__nav" aria-label="Yorumlar gezinme">
+        <button class="testi__btn" data-act="prev" aria-label="Önceki yorum">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <button class="testi__btn" data-act="next" aria-label="Sonraki yorum">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <div class="testi__progress" role="presentation">
+      <span class="testi__dot" style="--index:0"></span>
+    </div>
+
+    <div class="testi__viewport">
+      <article class="testi__item is-active" data-name="Hakan Kayaalp" data-title="Şampiyon Kokoreç">
+        <div class="testi__avatar">
+          <svg viewBox="0 0 64 64" width="88" height="88" aria-hidden="true">
+            <circle cx="32" cy="32" r="31" fill="#edf2f7" stroke="#e2e8f0"/>
+            <circle cx="32" cy="24" r="10" fill="#0ea5e9"/>
+            <rect x="14" y="36" width="36" height="20" rx="10" fill="#0f172a" />
+          </svg>
+        </div>
+        <div class="testi__meta">
+          <h3 class="testi__name">Hakan Kayaalp</h3>
+          <div class="testi__job">Şampiyon Kokoreç</div>
+        </div>
+        <p class="testi__text">Çok başarılı ve ilgili bir ekip</p>
+      </article>
+
+      <article class="testi__item" data-name="Vedat Aydoğan" data-title="Biga Köfte Salonu">
+        <div class="testi__avatar">
+          <svg viewBox="0 0 64 64" width="88" height="88" aria-hidden="true">
+            <circle cx="32" cy="32" r="31" fill="#edf2f7" stroke="#e2e8f0"/>
+            <circle cx="32" cy="24" r="10" fill="#10b981"/>
+            <rect x="14" y="36" width="36" height="20" rx="10" fill="#0f172a" />
+          </svg>
+        </div>
+        <div class="testi__meta">
+          <h3 class="testi__name">Vedat Aydoğan</h3>
+          <div class="testi__job">Biga Köfte Salonu</div>
+        </div>
+        <p class="testi__text">
+          3 seneden beri birlikte çalışıyoruz. Hizmetlerinden son derece memnunum.
+          Çok nadir yaşadığımız sorunlarda bile hızlı ve çözüm odaklı çalışıyorlar.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section class="reasons">
+  <div class="ct">
+    <header class="reasons__head">
+      <h2 class="reasons__title">
+        <span class="reasons__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2-3 4"></path>
+            <circle cx="12" cy="17" r="1"></circle>
+          </svg>
+        </span>
+        Neden Fair Mekanik?
+      </h2>
+
+      <nav class="reasons__nav" aria-label="Özellikler gezinme">
+        <button class="reasons__btn" data-act="prev" aria-label="Önceki">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <button class="reasons__btn" data-act="next" aria-label="Sonraki">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <div class="reasons__progress" role="presentation">
+      <span class="reasons__dot"></span>
+    </div>
+
+    <div class="reasons__viewport" id="reasonsViewport" aria-live="polite">
+      <article class="reason">
+        <div class="reason__icon">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"></circle>
+            <circle cx="9"  cy="10" r="1.2" fill="currentColor" stroke="none"></circle>
+            <circle cx="15" cy="10" r="1.2" fill="currentColor" stroke="none"></circle>
+            <path d="M8 15c1.2 1 2.7 1.5 4 1.5s2.8-.5 4-1.5"></path>
+          </svg>
+        </div>
+        <h3 class="reason__title">10 Yıllık Tecrübe</h3>
+        <p class="reason__text">Alanında uzman mühendislerden oluşan kadro.</p>
+      </article>
+
+      <article class="reason">
+        <div class="reason__icon">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 17H4a1 1 0 0 1-1-1V6h11v5h3l3 3v2a1 1 0 0 1-1 1h-1"></path>
+            <circle cx="7" cy="17" r="2"></circle>
+            <circle cx="17" cy="17" r="2"></circle>
+            <polyline points="14 6 14 11 18 11 21 14"></polyline>
+            <polyline points="9 12 11 10 13 12"></polyline>
+          </svg>
+        </div>
+        <h3 class="reason__title">%100 Yerli Üretim</h3>
+        <p class="reason__text">%100 yerli üretim.</p>
+      </article>
+
+      <article class="reason">
+        <div class="reason__icon">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 16V8l-9-5-9 5v8l9 5 9-5z"></path>
+            <path d="M3.3 7.3 12 12l8.7-4.7M12 22V12"></path>
+          </svg>
+        </div>
+        <h3 class="reason__title">1. Sınıf Ürün Kalitesi</h3>
+        <p class="reason__text">Kusursuz hizmet.</p>
+      </article>
+
+      <article class="reason">
+        <div class="reason__icon">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 12a8 8 0 0 1 16 0v6"></path>
+            <rect x="2" y="13" width="4" height="6" rx="2"></rect>
+            <rect x="18" y="13" width="4" height="6" rx="2"></rect>
+            <path d="M8 21h5a3 3 0 0 0 3-3v-1"></path>
+          </svg>
+        </div>
+        <h3 class="reason__title">7/24 Teknik Destek</h3>
+        <p class="reason__text">Hızlı destek.</p>
+      </article>
+
+      <article class="reason">
+        <div class="reason__icon">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 7l-9 9"></path>
+            <path d="M3 7l4-4 3 3-4 4-3-3zM14 13l4 4 3-3-4-4-3 3z"></path>
+          </svg>
+        </div>
+        <h3 class="reason__title">Yerinde ve Hızlı Kurulum</h3>
+        <p class="reason__text">Güvenilir kurulum.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section class="home-gallery">
+  <div class="ct">
+    <header class="hg__head">
+      <h2 class="hg__title">Galeri</h2>
+      <div class="hg__actions">
+        <button class="hg__btn" data-act="prev" aria-label="Önceki">‹</button>
+        <button class="hg__btn" data-act="next" aria-label="Sonraki">›</button>
+        <a class="hg__more" asp-page="/Galeri">Tümünü Gör</a>
+      </div>
+    </header>
+
+    <div class="hg__viewport">
+      <a class="hg__item" href="#" data-hg="0"><img src="~/img/gallery1.jpg" alt="Galeri 1" loading="lazy"></a>
+      <a class="hg__item" href="#" data-hg="1"><img src="~/img/gallery2.jpg" alt="Galeri 2" loading="lazy"></a>
+      <a class="hg__item" href="#" data-hg="2"><img src="~/img/gallery3.jpg" alt="Galeri 3" loading="lazy"></a>
+      <a class="hg__item" href="#" data-hg="3"><img src="~/img/gallery4.jpg" alt="Galeri 4" loading="lazy"></a>
+      <a class="hg__item" href="#" data-hg="4"><img src="~/img/gallery5.jpg" alt="Galeri 5" loading="lazy"></a>
+      <a class="hg__item" href="#" data-hg="5"><img src="~/img/gallery6.jpg" alt="Galeri 6" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+
+<div id="hgModal" class="hgmodal" aria-hidden="true">
+  <button class="hgmodal__close" aria-label="Kapat" type="button">×</button>
+  <button class="hgmodal__nav hgmodal__prev" aria-label="Önceki" type="button">‹</button>
+  <img class="hgmodal__img" id="hgModalImg" alt="Galeri görseli">
+  <button class="hgmodal__nav hgmodal__next" aria-label="Sonraki" type="button">›</button>
+</div>
+
+
+<script>
+  
+  document.addEventListener('click', function (e) {
+    const btn = e.target.closest('.flip-btn');
+    if (!btn) return;
+    const shot  = btn.closest('.shot');
+    const front = shot.querySelector('.product-shot.front');
+    const back  = shot.querySelector('.product-shot.back');
+    const showBack = back.hidden;
+    front.hidden = showBack; back.hidden = !showBack;
+    if (showBack && !back.classList.contains('in')) back.classList.add('in');
+    shot.classList.toggle('show-back', showBack);
+    btn.setAttribute('aria-pressed', showBack ? 'true' : 'false');
+    btn.setAttribute('aria-label', showBack ? 'Ön yüzü göster' : 'Arka yüzü göster');
+  });
+
+  
+  document.addEventListener('DOMContentLoaded', function(){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.25 });
+    document.querySelectorAll('.stage .shot .product-shot.front').forEach(img => io.observe(img));
+  });
+</script>
+
+<script>
+  
+  document.addEventListener('click', function (e) {
+    const shot = e.target.closest('.shot');
+    if (!shot || !shot.dataset.href) return;
+    if (e.target.closest('.flip-btn')) return; 
+    
+    if (!e.target.closest('a,button')) window.location.href = shot.dataset.href;
+  });
+</script>
+
+
+<script>
+  
+  (function(){
+    const boxes = document.querySelectorAll('.descbox');
+    boxes.forEach(box => {
+      const vp = box.querySelector('.desc-viewport');
+      const p  = vp.querySelector('p');
+      const rest = p.querySelector('.rest');
+      const btn  = box.querySelector('.desc-btn');
+
+      
+      rest.style.display = '';               
+      vp.style.maxHeight = 'none';
+      const fullH = p.scrollHeight;
+
+      
+      rest.style.display = 'none';
+      vp.style.maxHeight = '';
+      const collapsedH = p.scrollHeight;
+
+      
+      vp.style.maxHeight = collapsedH + 'px';
+      btn.setAttribute('aria-expanded', 'false');
+
+      function expand(){
+        
+        rest.style.display = '';
+        box.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+        
+        requestAnimationFrame(()=> { vp.style.maxHeight = p.scrollHeight + 'px'; });
+      }
+
+      function collapse(){
+        
+        box.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+        vp.style.maxHeight = collapsedH + 'px';
+        
+        const onEnd = (e) => {
+          if (e.propertyName !== 'max-height') return;
+          vp.removeEventListener('transitionend', onEnd);
+          rest.style.display = 'none';
+        };
+        vp.addEventListener('transitionend', onEnd);
+      }
+
+      btn.addEventListener('click', () => {
+        box.classList.contains('is-open') ? collapse() : expand();
+      });
+
+      
+      window.addEventListener('resize', () => {
+        const isOpen = box.classList.contains('is-open');
+
+        
+        rest.style.display = '';
+        vp.style.maxHeight = 'none';
+        const newFull = p.scrollHeight;
+
+        
+        rest.style.display = 'none';
+        vp.style.maxHeight = '';
+        const newCollapsed = p.scrollHeight;
+
+        
+        if (isOpen) {
+          rest.style.display = '';
+          vp.style.maxHeight = newFull + 'px';
+        } else {
+          vp.style.maxHeight = newCollapsed + 'px';
+        }
+      });
+    });
+  })();
+</script>
+
+<script>
+document.addEventListener("click", function(e){
+  const btn = e.target.closest(".desc-btn");
+  if(!btn) return;
+
+  const box = btn.closest(".descbox");
+  const viewport = box.querySelector(".desc-viewport");
+
+  box.classList.toggle("is-open");
+
+  if(box.classList.contains("is-open")){
+    viewport.style.maxHeight = viewport.scrollHeight + "px";
+  } else {
+    viewport.style.maxHeight = "100px";
+  }
+});
+</script>

@@ -1,0 +1,84 @@
+@page "/makale/ekoloji-unitesi-otomasyon-paneli"
+@{
+    ViewData["Title"] = "Ekoloji Ünitesi Otomasyon Paneli";
+}
+
+@section Styles{
+<style>
+
+.article{color:#0f172a;background:linear-gradient(180deg,#fbfdff 0%,#f7faf8 60%,#fbfdff 100%);padding:28px 0 44px}
+.article .ct{max-width:1000px;margin:auto;padding:0 22px}
+.head{margin:0 0 18px}
+.kicker{display:inline-block;color:#0f172a;opacity:.9;font-weight:700;letter-spacing:.3px;margin-bottom:6px}
+.head h1{margin:0;font-weight:900;letter-spacing:.2px;line-height:1.12;font-size:clamp(26px,2.6vw,36px)}
+.underline{height:3px;width:110px;border-radius:999px;background:#44D62C;margin-top:10px}
+
+
+.lead{font-size:clamp(16px,.35vw + 1rem,19px);color:#0f172a;line-height:1.7}
+.text p{margin:0 0 14px;line-height:1.75;font-size:clamp(15px,.28vw + .95rem,18px);color:#1f2937}
+
+
+.figure{margin:20px 0 18px}
+.card{
+  background:#fff;border:1px solid #e5e7eb;border-radius:16px;overflow:hidden;
+  box-shadow:0 16px 38px rgba(2,6,23,.08)
+}
+.card .ph{aspect-ratio:16/10;background:#f3f6fa}
+.card img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1);transition:transform .45s cubic-bezier(.22,.61,.36,1)}
+.card:hover img{transform:scale(1.02)}
+.cap{padding:10px 14px;color:#475569;font-size:.95rem}
+
+
+.reveal{opacity:0;transform:translateY(10px);animation:fadeUp .55s cubic-bezier(.22,.61,.36,1) forwards}
+@@keyframes fadeUp{to{opacity:1;transform:none}}
+@@media (prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}}
+</style>
+}
+
+<section class="article">
+  <div class="ct">
+    <header class="head reveal">
+      <span class="kicker">Makale</span>
+      <h1>Ekoloji Ünitesi Otomasyon Paneli</h1>
+      <div class="underline"></div>
+    </header>
+
+    <div class="text reveal" style="--d:80ms">
+      <p class="lead">
+        Ekoloji ünitelerimiz için geliştirilmiş olan otomasyon paneli sayesinde filtre çalışma ve arıza bilgileri,
+        fan çalışma ve arıza bilgisi, anlık tüketimi ve otomatik yıkamanın ayar ve arızaları <strong>7” LCD ekran</strong> üzerinden
+        takip edilir. Mutfakta görünür bir yere konulacak <strong>paslanmaz çelik 7” LCD panel</strong> ve
+        <strong>60 × 90 × 30 cm</strong> ölçülerinde kontrol panosundan oluşur.
+      </p>
+    </div>
+
+    <figure class="figure reveal" style="--d:120ms">
+      <div class="card">
+        <div class="ph">
+          <img src="~/img/Makale/1212-300x213.jpg" alt="Ekoloji Ünitesi Otomasyon Paneli – 7” LCD ekran ve pano" loading="lazy" decoding="async">
+        </div>
+        <figcaption class="cap">7” LCD kullanıcı paneli ve kontrol panosu</figcaption>
+      </div>
+    </figure>
+
+    <div class="text reveal" style="--d:160ms">
+      <p>
+        Ekran üzerinden fan hızı <em>slide bar</em> ile manuel ayarlanabilir ve daha sonra fan hızı egzoz sıcaklığına bağlı
+        olarak <strong>talep bazlı kontrole</strong> geçer. Sıcaklığa bağlı talep bazlı hız kontrolü <strong>fan tüketiminde %50 tasarruf</strong> sağlamaktadır.
+        Otomasyon paneli aynı zamanda <strong>taze hava fanı</strong> için de hız konumlandırmasını <strong>ModBus</strong> üzerinden yapar.
+        Ekoloji ünitesi egzoz fanı ve taze hava klima santrali fan hızı farklı çarpanlarla sürülerek mutfak içerisinde
+        <strong>basınç dengelemesi</strong> yapılır. Taze havayı işleme maliyetleri de değerlendirildiğinde talep bazlı hız kontrolü
+        yatırım maliyetini kısa sürede karşılar.
+      </p>
+      <p>
+        Otomasyon paneli aynı zamanda <strong>otomatik yıkamanın</strong> ayarlarının yapılmasını ve çalışma/arıza durumlarının kontrolünü de sağlar.
+        Dozajlama süresi, tekrar sayısı, çalışma saatleri, talep bazlı fan hız kontrolü tepki hızları bu panel üzerinden ayarlanabilir.
+        Otomatik yıkamanın <strong>su basınç ve sıcaklık</strong> arızaları, <strong>selenoid</strong> arızaları, <strong>deterjan bitti</strong> veya
+        <strong>deterjan pompası</strong> arızaları, <strong>sıcaklık sensörleri</strong> arızaları ekran üzerinden verilir.
+      </p>
+      <p>
+        <strong>Otomasyon panelimiz</strong> işletme maliyetlerini düşürmekle birlikte ekoloji ünitesi üzerinde tam hâkimiyet sağlamanızı mümkün kılar.
+      </p>
+    </div>
+  </div>
+</section>
